@@ -1,0 +1,1744 @@
+{
+  "extractedAt": "2026-12-25",
+  "store": {
+    "name": "Ruba boutique",
+    "arabicName": "بوتيك ربى",
+    "fullTitle": "بوتيك ربى Ruba boutique",
+    "announcement": "توصيل مجاني للطلبات فوق 200 ريال",
+    "tagline": "ربى بوتيك متجر يضم براندات مختارة بجودة عالية من العطور والعناية بالجسم ومنتجات الشعر",
+    "url": "https://rubabutiq.com/",
+    "sallaUrl": "https://salla.sa/rubabutiq",
+    "logo": "https://cdn.files.salla.network/other/64357463/c5687d12-f922-4a6d-aae3-fb47952bf6fd-original.webp",
+    "logoAlt": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/vXVxZE/XgY54648CV2Ih5knJ24WEjPPprf5h8YPUz3qksg0.png",
+    "currency": "SAR",
+    "currencySymbol": "ر.س",
+    "market": "المملكة العربية السعودية",
+    "contact": {
+      "whatsapp": "https://wa.me/966536992004",
+      "phone": "+966536992004",
+      "phoneDisplay": "0536992004",
+      "email": "Rubabutiq@gmail.com",
+      "instagram": "https://www.instagram.com/rubabutiq",
+      "tiktok": "https://www.tiktok.com/@rubabutiq"
+    },
+    "originalTheme": {
+      "bgPrimary": "#1d1f1f",
+      "bgSecondary": "#0e0f0f",
+      "accentPrimary": "#ecd9e5",
+      "accentDark": "#c6b3bf",
+      "accentReverse": "#6d5a66",
+      "font": "PingARLT"
+    }
+  },
+  "stats": {
+    "totalDiscovered": 41,
+    "totalExtracted": 41,
+    "totalFailed": 0,
+    "totalCategories": 9,
+    "totalBrands": 4,
+    "totalOffers": 10,
+    "totalBundles": 10,
+    "inStockCount": 40,
+    "outOfStockCount": 1
+  },
+  "categories": [
+    {
+      "id": "c2004938488",
+      "name": "عطور جيلان",
+      "displayName": "عطور JEYLAN",
+      "type": "brand",
+      "parentId": "c306891615",
+      "image": "https://cdn.files.salla.network/homepage/64357463/e57d282c-de03-4f85-bf8a-dc72af680bc9.webp",
+      "url": "https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488",
+      "productIds": [
+        "1184099075",
+        "385891291",
+        "1663858155",
+        "721318149",
+        "1894760918",
+        "2141613828",
+        "289214341",
+        "312939561",
+        "1248674404",
+        "2032245868"
+      ],
+      "productCount": 10
+    },
+    {
+      "id": "c1641589430",
+      "name": "لونيسا LUNESSA",
+      "displayName": "منتجات عناية لونيسا",
+      "type": "brand",
+      "parentId": "c1915393693",
+      "image": "https://cdn.files.salla.network/homepage/64357463/d019e63d-6caf-4acf-ab2a-f21685344b42.webp",
+      "url": "https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430",
+      "productIds": [
+        "573343574",
+        "1346814082",
+        "689020231",
+        "60875570",
+        "955085896",
+        "1726029028",
+        "606655576",
+        "1024362472",
+        "1564030150",
+        "1435155154",
+        "1371012894",
+        "1215382594"
+      ],
+      "productCount": 12
+    },
+    {
+      "id": "c1889637054",
+      "name": "حنا لها",
+      "displayName": "حنا لها",
+      "type": "brand",
+      "parentId": "c1096201511",
+      "image": "https://cdn.files.salla.network/homepage/64357463/11e7c657-a6b5-4eb0-ac6a-10cdc10eca27.webp",
+      "url": "https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054",
+      "productIds": [
+        "1425991113",
+        "583522322",
+        "719323354",
+        "301549913",
+        "1719862045",
+        "2112387585",
+        "564624273",
+        "1017602696",
+        "1062114478",
+        "383466096",
+        "1551517247",
+        "1768090396"
+      ],
+      "productCount": 12
+    },
+    {
+      "id": "c691279538",
+      "name": "سولفي SULVEE",
+      "displayName": "منتجات عناية سولڤي",
+      "type": "brand",
+      "parentId": "c1915393693",
+      "image": "https://cdn.files.salla.network/homepage/64357463/e70b432f-572b-4213-9dfb-1137f802926f.webp",
+      "url": "https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538",
+      "productIds": [
+        "1943526380",
+        "1143415446",
+        "1654408982"
+      ],
+      "productCount": 3
+    },
+    {
+      "id": "c306891615",
+      "name": "العطور",
+      "displayName": "العطور",
+      "type": "category",
+      "parentId": null,
+      "image": "https://cdn.files.salla.network/homepage/64357463/055cd4ce-06ad-450d-bec7-ae87f43a1ab2.webp",
+      "url": "https://rubabutiq.com/-/c306891615",
+      "sallaUrl": "https://salla.sa/rubabutiq/-/c306891615",
+      "productIds": [
+        "1564030150",
+        "1726029028",
+        "2032245868",
+        "312939561",
+        "289214341",
+        "1248674404",
+        "2141613828",
+        "1894760918",
+        "721318149",
+        "1663858155",
+        "385891291",
+        "60875570",
+        "1184099075",
+        "412882"
+      ],
+      "productCount": 14,
+      "note": "رابط تصنيف العطور المباشر في المتجر الأصلي يعطي خطأ 404؛ تم تجميع منتجات العطور المتاحة من المتجر هنا لضمان عدم ظهور صفحة فارغة."
+    },
+    {
+      "id": "c1096201511",
+      "name": "العناية بالشعر والجسم",
+      "displayName": "العناية بالشعر",
+      "type": "category",
+      "parentId": null,
+      "image": "https://cdn.files.salla.network/homepage/64357463/6217be50-2763-4f82-8086-b16beeae20af.webp",
+      "url": "https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511",
+      "productIds": [
+        "606655576",
+        "1062114478",
+        "383466096",
+        "1551517247",
+        "1768090396",
+        "1425991113",
+        "583522322",
+        "719323354",
+        "301549913",
+        "1719862045",
+        "2112387585",
+        "564624273",
+        "1017602696"
+      ],
+      "productCount": 13
+    },
+    {
+      "id": "c1915393693",
+      "name": "العناية بالجسم",
+      "displayName": "العناية بالجسم",
+      "type": "category",
+      "parentId": null,
+      "image": "https://cdn.files.salla.network/homepage/64357463/da185a4f-ed63-4c41-a1a9-4da42c392cbe.webp",
+      "url": "https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693",
+      "productIds": [
+        "573343574",
+        "1425991113",
+        "583522322",
+        "60875570",
+        "1435155154",
+        "1371012894",
+        "1215382594",
+        "301549913",
+        "2112387585",
+        "564624273",
+        "1017602696",
+        "1346814082",
+        "689020231",
+        "955085896",
+        "1726029028",
+        "606655576"
+      ],
+      "productCount": 16
+    },
+    {
+      "id": "c123519033",
+      "name": "بكجات",
+      "displayName": "بكجات",
+      "type": "category",
+      "parentId": null,
+      "image": "https://cdn.files.salla.network/homepage/64357463/629d85a8-1660-4812-9957-3ec7284a0283.webp",
+      "url": "https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033",
+      "productIds": [
+        "719323354",
+        "689020231",
+        "1943526380",
+        "1143415446",
+        "1654408982",
+        "955085896",
+        "301549913",
+        "1719862045"
+      ],
+      "productCount": 8
+    },
+    {
+      "id": "c2029002834",
+      "name": "عروض الشهر",
+      "displayName": "عروض الشهر",
+      "type": "category",
+      "parentId": null,
+      "image": "",
+      "url": "https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834",
+      "productIds": [
+        "1733955567",
+        "412882",
+        "173167725",
+        "1719862045",
+        "1184099075",
+        "689020231",
+        "1943526380",
+        "1143415446",
+        "1654408982"
+      ],
+      "productCount": 9
+    }
+  ],
+  "products": [
+    {
+      "id": "1768090396",
+      "name": "حناء بالزيوت الطبيعية 500ML",
+      "url": "https://rubabutiq.com/henna-hair-mask/p1768090396",
+      "sallaUrl": "https://salla.sa/rubabutiq/henna-hair-mask/p1768090396",
+      "price": 125.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/81d17971-be6f-4244-b6bd-6fc72fe4c887-1000x750-uVTYR6wGOSQBT8yB96IJ6eTXPL6HDk9PYAg1v0xV.png",
+        "https://cdn.salla.sa/vXVxZE/37067336-bf98-4330-a3b3-41b1bc15bf4e-1000x1000-9pQzi4IX9ZypVprIbIimwRJVztA2lYQOkM5vgbXF.jpg",
+        "https://cdn.salla.sa/vXVxZE/be6068e2-a815-4fe2-90a3-833e9be25037-500x375-uVTYR6wGOSQBT8yB96IJ6eTXPL6HDk9PYAg1v0xV.png"
+      ],
+      "description": "## Hennalaha\n\n#### 90\n\n125\n\n## 125\n\nمتوفر\n\nتم شراؤه 8 مرات\n\nماسك حناء طبيعي غني بمزيج من الأعشاب الفعالة لتغذية الشعر من الجذور حتى الأطراف.\n\nيعزز من قوة الشعر، يقلل التساقط، ويمنح فروة الرأس إحساس بالنظافة والانتعاش.\n\nمثالي للروتين الأسبوعي .\n\n  \n\nالمكونات:\n\nحناء طبيعية، أعشاب مغذية، زيوت عضوية.\n\n  \n\nطريقة الاستخدام:\n\n  \n\nالحجم :\n\n500 ml\n\n  \n\nطريقة الحفظ:\n\n- يُحفظ في مكان بارد وجاف، بعيدًا عن أشعة الشمس المباشرة أو الرطوبة.\n- يُفضل إغلاق العبوة بإحكام بعد كل استخدام للحفاظ على جودة المكونات.\n- في حال ظهور أي تحسس، يُرجى إيقاف الاستخدام فورًا.\n\n  \n\nالسعر\n\n## 90\n\n125\n\n## 125\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![حناء بالزيوت الطبيعية 500ML](https://cdn.salla.sa/vXVxZE/81d17971-be6f-4244-b6bd-6fc72fe4c887-1000x750-uVTYR6wGOSQBT8yB96IJ6eTXPL6HDk9PYAg1v0xV.png)\n\nحناء بالزيوت الطبيعية 500ML\n\n#### 125\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "ماسك حناء طبيعي ١٠٠٪ لتغذية وتقوية الشعر من الجذور، يعطي لمعة وكثافة",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1889637054",
+        "c1096201511"
+      ],
+      "categories": [
+        "حنا لها",
+        "العناية بالشعر والجسم"
+      ],
+      "brand": "حنا لها",
+      "brandId": "c1889637054",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [
+        "500 ml"
+      ],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1551517247",
+      "name": "سدر بالزيوت الطبيعية 500ML",
+      "url": "https://rubabutiq.com/sidr-hair-mask/p1551517247",
+      "sallaUrl": "https://salla.sa/rubabutiq/sidr-hair-mask/p1551517247",
+      "price": 133.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/6d8f5d57-0798-418c-98bc-f2eafdc73aa2-1000x750-BYnYIvFUsHLM0WpNWUcT4Ml5YjWuHazxk2PczyHC.png",
+        "https://cdn.salla.sa/vXVxZE/f5e10a7f-40dc-464f-b1a0-d83851261750-1000x1000-CfNDlTC8GNWeyBdPuRdHz8DyMo62y0j1yTYr5L0R.jpg",
+        "https://cdn.salla.sa/vXVxZE/b2b4ce57-be1b-4c86-b5c3-a2d070fc3eae-500x375-BYnYIvFUsHLM0WpNWUcT4Ml5YjWuHazxk2PczyHC.png"
+      ],
+      "description": "## Hennalaha\n\n#### 120\n\n133\n\n## 133\n\nمتوفر\n\nتم شراؤه 22 مرة\n\nسدر بالزيوت الطبيعية\n\n  \n\nالوصف:\n\n  \n\nماسك سدر طبيعي بتركيبة عميقة ، يساعد على تنظيف فروة الرأس، تقوية البصيلات، ومنح الشعر كثافة ولمعة صحية.\n\nمثالي للشعر الخفيف أو المتعب، ويُعتبر من أقدم أسرار العناية في الثقافة العربية.\n\n  \n\nالمكونات:\n\nسدر نقي، أعشاب مطحونة، زيوت طبيعية مغذية.\n\n  \n\nطريقة الاستخدام:\n\nيُخلط مع ماء دافئ أو زبادي للحصول على قوام كريمي، يُوضع على فروة الرأس والشعر ويُترك من ساعه الى ساعتين ، ثم يُغسل جيدًا بالشامبو والماء الفاتر.\n\n  \n\nالحجم:\n\n500 ml\n\n  \n\nطريقة الحفظ:\n\nيُحفظ في مكان بارد وجاف، بعيدًا عن أشعة الشمس المباشرة أو الرطوبة.\n\nيُفضل إغلاق العبوة بإحكام بعد كل استخدام للحفاظ على جودة المكونات.\n\n  \n\n- في حال ظهور أي تحسس، يُرجى إيقاف الاستخدام فورًا.\n\n  \n\n500ml\n\nالسعر\n\n## 120\n\n133\n\n## 133\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![سدر بالزيوت الطبيعية  500ML](https://cdn.salla.sa/vXVxZE/6d8f5d57-0798-418c-98bc-f2eafdc73aa2-1000x750-BYnYIvFUsHLM0WpNWUcT4Ml5YjWuHazxk2PczyHC.png)\n\nسدر بالزيوت الطبيعية 500ML\n\n#### 133\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "ماسك سدر طبيعي ينظف الفروة ويقوي الشعر، ويقلل التساقط",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1889637054",
+        "c1096201511"
+      ],
+      "categories": [
+        "حنا لها",
+        "العناية بالشعر والجسم"
+      ],
+      "brand": "حنا لها",
+      "brandId": "c1889637054",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [
+        "500 ml"
+      ],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "383466096",
+      "name": "مشاط طبيعي للشعر 500GM",
+      "url": "https://rubabutiq.com/hair-powder/p383466096",
+      "sallaUrl": "https://salla.sa/rubabutiq/hair-powder/p383466096",
+      "price": 90.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/fd295948-aedc-4bbb-8d6d-aadfe0d50d08-1000x750-syXdoEbJUvThCsEHcgkMnhTiZ5Jy0pWiQTnhvuEg.png",
+        "https://cdn.salla.sa/vXVxZE/8b81b5b0-12c2-4455-910b-0a5cec4e5249-1000x1000-iyywZ03g8kvco34XrMBeODNRpxDgZlVGQTJVI5p2.jpg",
+        "https://cdn.salla.sa/vXVxZE/e1f78ac8-5183-42a1-9266-74a8ce65bd81-500x375-syXdoEbJUvThCsEHcgkMnhTiZ5Jy0pWiQTnhvuEg.png"
+      ],
+      "description": "## Hennalaha\n\n#### 80\n\n90\n\n## 90\n\nمتوفر\n\nتم شراؤه 16 مرة\n\nمشاط ملكي طبيعي – بودرة أعشاب للشعر\n\n  \n\nخلطة بودرة غنية بالأعشاب الطبيعية، مصممة لتعزيز صحة الشعر وتنظيف فروة الرأس، مع ترك رائحة عطرية جميلة تدوم طويلاً.\n\nيُستخدم كقناع عميق يغذي البصيلات، يعالج التقصف، ويمنح الشعر نعومة ولمعان طبيعي.\n\n  \n\nفوائد المشاط الملكي للشعر:\n\n• يغذي فروة الرأس ويقوي البصيلات، مما يُعزز من النمو والكثافة.\n\n• يُقلل التشابك ويُسهل التسريح، مع مظهر ناعم وصحي.\n\n• يضفي لمعانًا طبيعيًا على الشعر.\n\n• يعطر الشعر برائحة عطرية ثابتة وطبيعية.\n\n• يُحفز على تطويل الشعر عند الاستمرار في استخدامه.\n\n• يُساعد في علاج التقصف وزيادة مرونة الشعر.\n\n• يُنظف فروة الرأس ويساعد على التخلص من القشرة.\n\n  \n\nطريقة الاستخدام:\n\n• اخلطي كمية مناسبة من المشاط مع الماء الدافئ حتى تحصلي على قوام متماسك.\n\n• ضعي الخليط على فروة الرأس والشعر بالتساوي، مع التدليك بلطف.\n\n• غطي الشعر بغطاء بلاستيكي واتركيه لمدة ساعتين.\n\n• اغسلي الشعر جيدًا بالماء الفاتر والشامبو المناسب.\n\n  \n\nطريقة الحفظ:\n\nيُحفظ في مكان جاف وبارد، بعيدًا عن الرطوبة وأشعة الشمس المباشرة.\n\n  \n\nتحذير:\n\nيُستخدم خارجيًا فقط. في حال حدوث تحسس، يُرجى التوقف عن الاستخدام فورًا\n\n  \n\n500gm\n\nالسعر\n\n## 80\n\n90\n\n## 90\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![مشاط طبيعي للشعر 500GM](https://cdn.salla.sa/vXVxZE/fd295948-aedc-4bbb-8d6d-aadfe0d50d08-1000x750-syXdoEbJUvThCsEHcgkMnhTiZ5Jy0pWiQTnhvuEg.png)\n\nمشاط طبيعي للشعر 500GM\n\n#### 90\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "بودرة مشاط طبيعية لتحفيز نمو الشعر وزيادة الكثافة",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1889637054",
+        "c1096201511"
+      ],
+      "categories": [
+        "حنا لها",
+        "العناية بالشعر والجسم"
+      ],
+      "brand": "حنا لها",
+      "brandId": "c1889637054",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1062114478",
+      "name": "زيت ترطيب وتقوية الشعر | للمساميه المنخفضه",
+      "url": "https://rubabutiq.com/%D8%B2%D9%8A%D8%AA-%D8%AA%D8%B1%D8%B7%D9%8A%D8%A8-%D8%A7%D9%84%D8%B4%D8%B9%D8%B1/p1062114478",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B2%D9%8A%D8%AA-%D8%AA%D8%B1%D8%B7%D9%8A%D8%A8-%D8%A7%D9%84%D8%B4%D8%B9%D8%B1/p1062114478",
+      "price": 112.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/4a829f8b-4843-45b6-9178-5cb032d57e9e-667.07376648754x1000-bP81S2yDZdCv36Qo4aGSW20xr0dc2SddWBjlfQmT.jpg",
+        "https://cdn.salla.sa/vXVxZE/7850850b-9351-4eb3-8b14-907bc6460138-333.53688324377x500-bP81S2yDZdCv36Qo4aGSW20xr0dc2SddWBjlfQmT.jpg"
+      ],
+      "description": "## زيت الترطيب\n\n#### 0\n\n112\n\n## 112\n\nمتوفر\n\nتم شراؤه 12 مرة\n\nزيت التقوية والترطيب للشعر منخفض المسامية\n\nالوصف :\n\nخليط طبيعي من زيوت مغذية مثل زيت النعناع و الكافيين -زيت بذور الكتان - زيت ورق اللاس - زيت المحلب - مصمم لتقوية جذور الشعر، تقليل التساقط، وتحفيز نمو شعر صحي وكثيف. يترك الشعر أنعم، أقوى، وأسهل في التصفيف من أول استخدام.\n\n  \n\nطريقة الاستخدام:\n\n  \n\n- رجي العبوة جيدًا قبل الاستخدام.\n- وزعي كمية مناسبة على فروة الرأس ودلكيها بلطف لمدة 3–5 دقائق.\n- اتركيه من ساعة إلى 4 ساعات قبل الغسيل.\n- يُستخدم 2 إلى 3 مرات في الأسبوع للحصول على أفضل نتيجة.\n\n  \n\n  \n\nنتائج زيت الشعر:\n\n  \n\n- يخفف من تساقط الشعر بشكل ملحوظ.\n- يعزز كثافة الشعر ويساعد على نموه بشكل أسرع.\n- يغذي الشعر من الجذور، ويقلل من النفشة، البهتان، والتقصف، فيتركه صحي، لامع، وناعم الملمس\n\n  \n\nالتحذيرات:\n\n  \n\n- للاستعمال الخارجي فقط.\n- تجنبي ملامسة العينين، وفي حال حدوث ذلك اغسلي جيدًا بالماء.\n- يُحفظ في مكان بارد وجاف، بعيدًا عن أشعة الشمس المباشرة.\n- توقفي عن الاستخدام في حال ظهور أي تهيج أو تحسس.\n\nالسعر\n\n## 0\n\n112\n\n## 112\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![زيت ترطيب وتقوية الشعر | للمساميه المنخفضه](https://cdn.salla.sa/vXVxZE/4a829f8b-4843-45b6-9178-5cb032d57e9e-667.07376648754x1000-bP81S2yDZdCv36Qo4aGSW20xr0dc2SddWBjlfQmT.jpg)\n\nزيت ترطيب وتقوية الشعر | للمساميه المنخفضه\n\n#### 112\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "زيت شعر مغذي بتركيبة طبيعية يساعد على تقوية الشعر من الجذور حتى الأطراف",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1889637054",
+        "c1096201511"
+      ],
+      "categories": [
+        "حنا لها",
+        "العناية بالشعر والجسم"
+      ],
+      "brand": "حنا لها",
+      "brandId": "c1889637054",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1017602696",
+      "name": "كريم جسم بالسدر",
+      "url": "https://rubabutiq.com/%D8%AA%D8%B1%D8%B7%D9%8A%D8%A8-%D8%A8%D8%AE%D9%84%D8%A7%D8%B5%D8%A9-%D8%A7%D9%84%D8%B3%D8%AF%D8%B1/p1017602696",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%AA%D8%B1%D8%B7%D9%8A%D8%A8-%D8%A8%D8%AE%D9%84%D8%A7%D8%B5%D8%A9-%D8%A7%D9%84%D8%B3%D8%AF%D8%B1/p1017602696",
+      "price": 75.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.files.salla.network/products/64357463/93e0a439-0f56-4477-b9a7-72dedc309167_507x900.webp"
+      ],
+      "description": "## Hennalaha\n\n#### 68\n\n75\n\n## 75\n\nمتوفر\n\nتم شراؤه 4 مرات\n\nكريم الجسم بالسدر – عناية عميقة ولمسة طبيعية\n\n  \n\nالوصف:\n\nكريم مغذي بتركيبة مستخلصة من السدر الطبيعي، مصمم لتهدئة البشرة الجافة والمجهدة. يمنحك ترطيبًا عميقًا، ويحافظ على مرونة الجلد، ويترك بشرتك ناعمة برائحة طبيعية منعشة مستوحاة من خيرات الطبيعة.\n\n  \n\n⸻\n\n  \n\nالاستخدامات:\n\n• ترطيب الجسم اليومي بعد الاستحمام\n\n• تهدئة الجلد بعد التعرض للشمس أو الجفاف\n\n• مثالي للمناطق الخشنة مثل الأكواع والركب\n\n  \n\n⸻\n\n  \n\nنتائج الاستخدام المنتظم:\n\n• بشرة ناعمة ومخمليّة\n\n• تقليل مظهر الجفاف والتشققات\n\n• توحيد ناعم في ملمس الجلد\n\n• إحساس بالنظافة والانتعاش بفضل السدر الطبيعي\n\n  \n\n⸻\n\n  \n\n⚠️ التحذيرات:\n\n• للاستخدام الخارجي فقط\n\n• يُحفظ في مكان بارد وجاف\n\n• توقفي عن الاستخدام في حال ظهور تحسس أو احمرار\n\n• يُحفظ بعيدًا عن متناول الأطفال\n\nالسعر\n\n## 68\n\n75\n\n## 75\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![كريم جسم بالسدر](https://cdn.files.salla.network/products/64357463/93e0a439-0f56-4477-b9a7-72dedc309167_507x900.webp)\n\nكريم جسم بالسدر\n\n#### 75\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "كريم جسم مغذي مستخلص من السدر الطبيعي",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1889637054",
+        "c1096201511",
+        "c1915393693"
+      ],
+      "categories": [
+        "حنا لها",
+        "العناية بالشعر والجسم",
+        "العناية بالجسم"
+      ],
+      "brand": "حنا لها",
+      "brandId": "c1889637054",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "564624273",
+      "name": "غسول جسم بالسدر والسالسليك اسيد",
+      "url": "https://rubabutiq.com/%D8%B4%D8%A7%D9%88%D8%B1-%D8%AC%D9%84-%D8%A8%D8%A7%D9%84%D8%B3%D8%AF%D8%B1-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A/p564624273",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B4%D8%A7%D9%88%D8%B1-%D8%AC%D9%84-%D8%A8%D8%A7%D9%84%D8%B3%D8%AF%D8%B1-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A/p564624273",
+      "price": 70.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/d751eff6-ddc4-4455-973d-c48b682d19d8-1000x750-bciFWNBQDuIQgLnGHMfcC7TgDBViXCSx0MxxNLIN.png",
+        "https://cdn.salla.sa/vXVxZE/65ab6e6a-acea-4967-a2aa-4f3a0fcaf378-500x375-bciFWNBQDuIQgLnGHMfcC7TgDBViXCSx0MxxNLIN.png"
+      ],
+      "description": "## Hennalaha\n\n#### 63\n\n70\n\n## 70\n\nمتوفر\n\nغسول الجسم بالسدر والسالسليك اسيد\n\n  \n\nالوصف:\n\nشاور جل بخلاصة السدر الطبيعي، ينظف البشرة بلطف ويمنحك إحساس منعش بعد كل استخدام. تركيبته خفيفة على الجلد وتساعد على إزالة الشوائب دون تجفيف البشرة، مع ترك رائحة طبيعية تبقى لفترة طويلة.\n\n  \n\n  \n\nالاستخدامات:\n\n• تنظيف الجسم اليومي\n\n• مثالي للاستحمام بعد يوم متعب أو تعرض للشمس\n\n• يناسب جميع أنواع البشرة، خصوصًا الجافة\n\n  \n\n  \n\nنتائج الاستخدام المنتظم:\n\n• بشرة نظيفة ومنتعشة\n\n• ملمس أنعم بعد كل غسلة\n\n• تقليل مظهر الجفاف والتقشر\n\n• رائحة طبيعية هادئة من السدر\n\n  \n\n⸻\n\n  \n\nالتحذيرات:\n\n• للاستخدام الخارجي فقط\n\n• يُحفظ في مكان بارد وجاف\n\n• يُتوقف عن الاستخدام في حال ظهور تحسس أو تهيّج\n\n• يُحفظ بعيدًا عن متناول الأطفال\n\nالسعر\n\n## 63\n\n70\n\n## 70\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![غسول جسم بالسدر والسالسليك اسيد](https://cdn.salla.sa/vXVxZE/d751eff6-ddc4-4455-973d-c48b682d19d8-1000x750-bciFWNBQDuIQgLnGHMfcC7TgDBViXCSx0MxxNLIN.png)\n\nغسول جسم بالسدر والسالسليك اسيد\n\n#### 70\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "غسول جسم بخلاصة السدر، والسالسليك اسيد ينظف بلطف ويهدّئ البشرة",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1889637054",
+        "c1096201511",
+        "c1915393693"
+      ],
+      "categories": [
+        "حنا لها",
+        "العناية بالشعر والجسم",
+        "العناية بالجسم"
+      ],
+      "brand": "حنا لها",
+      "brandId": "c1889637054",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "2112387585",
+      "name": "مقشر الجسم بالسدر والهالورونيك اسيد",
+      "url": "https://rubabutiq.com/%D9%85%D9%82%D8%B4%D8%B1-%D9%84%D9%84%D8%AC%D8%B3%D9%85/p2112387585",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D9%85%D9%82%D8%B4%D8%B1-%D9%84%D9%84%D8%AC%D8%B3%D9%85/p2112387585",
+      "price": 86.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/704c73e1-faf8-4da5-951e-be175845fd67-1000x749.75-blzd7o6XRfSpe4Bb5vq9PRgj2F9VKjBo5hyC3aHE.png",
+        "https://cdn.salla.sa/vXVxZE/3c248404-73c8-4971-ac35-19e4446c9b29-500x374.875-blzd7o6XRfSpe4Bb5vq9PRgj2F9VKjBo5hyC3aHE.png"
+      ],
+      "description": "## Hennalah\n\n#### 73\n\n86\n\n## 86\n\nمتوفر\n\nتم شراؤه 5 مرات\n\nالوصف:\n\nمقشر طبيعي للجسم غني بخلاصة السدر والهالورونيك اسيد يساعد في إزالة الجلد الميت وتنقية البشرة بلطف وترطيبها. تركيبته تحتوي على مكونات فعالة تعزز نعومة الجسم وتتركه منتعش، نظيف، وبرائحة طبيعية منعشة. مثالي للاستخدام قبل الاستحمام لتحفيز الدورة الدموية وتحسين امتصاص المرطبات بعده.\n\n  \n\nطريقة الاستخدام:\n\nيُستخدم على بشرة رطبة. خذي كمية مناسبة ودلكي الجسم بحركات دائرية لمدة دقيقتين، مع التركيز على المناطق الجافة أو الداكنة مثل الأكواع والركب. يُشطف بالماء الفاتر. يُستخدم 2–3 مرات في الأسبوع حسب الحاجة.\n\n  \n\nالنتائج:\n\n  \n\n- إزالة فعالة للخلايا الميتة.\n- بشرة أنعم وأكثر صفاء.\n- توحيد ملمس الجسم تدريجيًا.\n- إحساس بالنظافة والانتعاش يدوم.\n\n  \n\n  \n\nالتحذيرات:\n\n  \n\n- للاستخدام الخارجي فقط.\n- يُحفظ بعيدًا عن متناول الأطفال.\n- تجنبي ملامسة المقشر للمناطق الحساسة أو الجروح المفتوحة.\n- في حال حدوث تهيّج، يُنصح بإيقاف الاستخدام فورًا.\n\nالسعر\n\n## 73\n\n86\n\n## 86\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![مقشر الجسم بالسدر والهالورونيك اسيد](https://cdn.salla.sa/vXVxZE/704c73e1-faf8-4da5-951e-be175845fd67-1000x749.75-blzd7o6XRfSpe4Bb5vq9PRgj2F9VKjBo5hyC3aHE.png)\n\nمقشر الجسم بالسدر والهالورونيك اسيد\n\n#### 86\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "مقشر السدر للجسم من ربى بوتيك لتقشير الجلد الميت وتنعيم البشرة والعناية بالمناطق الخشنة .",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1889637054",
+        "c1096201511",
+        "c1915393693"
+      ],
+      "categories": [
+        "حنا لها",
+        "العناية بالشعر والجسم",
+        "العناية بالجسم"
+      ],
+      "brand": "حنا لها",
+      "brandId": "c1889637054",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1719862045",
+      "name": "بكج عناية الشعر",
+      "url": "https://rubabutiq.com/hair-care-package/p1719862045",
+      "sallaUrl": "https://salla.sa/rubabutiq/hair-care-package/p1719862045",
+      "price": 219.0,
+      "regularPrice": 244.0,
+      "discountPercent": 10,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.files.salla.network/other/64357463/886a914a-2c7c-4c16-b3d2-e0e62cf655dd-original.webp"
+      ],
+      "description": "## لشعر اكثر كثافه\n\n#### 219\n\n244\n\n## 244\n\nمتوفر\n\nتم شراؤه 4 مرات\n\nبكج العناية بالشعر:\n\n  \n\nعناية طبيعية متوارثة من الجذور تعيد لشعرك قوته، كثافته، ولمعانه.\n\n  \n\nالبكج يحتوي على:\n\nالحِنّة الطبيعية: تقوي الشعر وتزيد كثافته.\n\nالسدر: ينظف الفروة ويمنح الشعر لمعة صحية.\n\nالمشاط العشبي: يعطر الشعر ويخفف التساقط برائحة زكية تدوم.\n\n  \n\nكل ما يحتاجه شعرك في بكج واحد أوفر.\n\nتركيبة طبيعية 100% مستوحاة من تراثنا.\n\nنتائج من أول استخدام لشعر صحي وأنيق.\n\nالسعر\n\n## 219\n\n244\n\n## 244\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![بكج عناية الشعر](https://cdn.files.salla.network/other/64357463/886a914a-2c7c-4c16-b3d2-e0e62cf655dd-original.webp)\n\nبكج عناية الشعر\n\n#### 244\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "بكج عناية الشعر تركيبة طبيعية 100%تعيد لشعرك قوته وكثافته ولمعانه",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1889637054",
+        "c1096201511",
+        "c123519033",
+        "c2029002834"
+      ],
+      "categories": [
+        "حنا لها",
+        "العناية بالشعر والجسم",
+        "بكجات",
+        "عروض الشهر"
+      ],
+      "brand": "حنا لها",
+      "brandId": "c1889637054",
+      "isOffer": true,
+      "isBundle": true,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "301549913",
+      "name": "بكج التفتيح من تيليا",
+      "url": "https://rubabutiq.com/body-care-package/p301549913",
+      "sallaUrl": "https://salla.sa/rubabutiq/body-care-package/p301549913",
+      "price": 212.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.files.salla.network/other/64357463/9d9d8abe-9c66-4ad0-bd12-da2f76c7e583-original.webp"
+      ],
+      "description": "## بكج التفتيح\n\n#### 138\n\n212\n\n## 212\n\nمتوفر\n\nتم شراؤه 18 مرة\n\nبكج العناية الملكي :\n\n  \n\nثلاثية العناية للتفتيح المتكاملة لبشرة صحية وناعمة بلمسة من تراثنا.\n\nيحتوي البكج على:\n\n• مقشر الجسم بالسدر: لتجديد البشرة وإزالة الخلايا الميتة.\n\n• لوشن الجسم بالسدر: لترطيب عميق وملمس حريري.\n\n• سائل الاستحمام بالسدر: لتنظيف لطيف ورغوة منعشة.\n\n  \n\n  \n\nمكونات مستوحاة من السدر.\n\nيناسب جميع أنواع البشرة.\n\nعناية يومية متكاملة في روتين واحد.\n\nالسعر\n\n## 138\n\n212\n\n## 212\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![بكج التفتيح من تيليا](https://cdn.files.salla.network/other/64357463/9d9d8abe-9c66-4ad0-bd12-da2f76c7e583-original.webp)\n\nبكج التفتيح من تيليا\n\n#### 212\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "بكج العنايه بالجسم بخلاصة السدر الطبيعي للترطيب والتوحيد",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1889637054",
+        "c1096201511",
+        "c1915393693",
+        "c123519033"
+      ],
+      "categories": [
+        "حنا لها",
+        "العناية بالشعر والجسم",
+        "العناية بالجسم",
+        "بكجات"
+      ],
+      "brand": "حنا لها",
+      "brandId": "c1889637054",
+      "isOffer": false,
+      "isBundle": true,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1215382594",
+      "name": "سائل الاستحمام فيوريه",
+      "url": "https://rubabutiq.com/%D8%B4%D8%A7%D9%88%D8%B1-%D8%AC%D9%84-%D9%84%D9%84%D8%AC%D8%B3%D9%85/p1215382594",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B4%D8%A7%D9%88%D8%B1-%D8%AC%D9%84-%D9%84%D9%84%D8%AC%D8%B3%D9%85/p1215382594",
+      "price": 67.99,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/fc8bc57f-c124-456c-9717-878b7495e7f1-1000x750-xouEAwHrzCpuXFgrn1Moldc6JCCzJ8nIV4J9vgvO.jpg",
+        "https://cdn.salla.sa/vXVxZE/b3f7fa54-5de7-4035-b922-5d1f0612f354-500x375-xouEAwHrzCpuXFgrn1Moldc6JCCzJ8nIV4J9vgvO.jpg"
+      ],
+      "description": "## Lunessa\n\n#### 60\n\n67.99\n\n## 67.99\n\nمتوفر\n\nافضل جل استحمام فيوريه – لحظة انتعاش تبدأ بالأنوثة بتركيبة غنية تنظّف بلطف وتترك بشرتك ناعمة، مرطّبة، ومعطّرة برائحة زهرية تأسر الحواس، خالٍ من المواد الكيميائية الضارة، وآمن للاستخدام اليومي، يجمع بين العناية الفاخرة وجودة التصنيع المحلية.\n\n## الرائحة المميزة:\n\nافتتاحية: بزهر الكرز المنعش،\n\nوسط: ينساب ياسمين أبيض ناعم،\n\nقاعدة: لمسة بودرية ناعمة ومسك نظيف يدوم برقة.\n\n## مميزات جل شاور للجسم:\n\n- أفضل جل استحمام يمنح نظافة فائقة دون جفاف.\n- يترك البشرة ناعمة، رطبة، ومعطرة برائحة فاخرة.\n- افضل جل شاور للجسم خفيف على البشرة، مناسب للاستخدام اليومي.\n\n  \n\nالسعر\n\n## 60\n\n67.99\n\n## 67.99\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![سائل الاستحمام فيوريه](https://cdn.salla.sa/vXVxZE/fc8bc57f-c124-456c-9717-878b7495e7f1-1000x750-xouEAwHrzCpuXFgrn1Moldc6JCCzJ8nIV4J9vgvO.jpg)\n\nسائل الاستحمام فيوريه\n\n#### 67.99\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "شاور جل بتركيبه لطيفه للجسم تنظف بعمق دون ان تسبب جفاف مناسب للاستخدام اليومي ولجميع انواع البشره",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1641589430",
+        "c1915393693"
+      ],
+      "categories": [
+        "لونيسا LUNESSA",
+        "العناية بالجسم"
+      ],
+      "brand": "منتجات عناية لونيسا",
+      "brandId": "c1641589430",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1371012894",
+      "name": "كريم الجسم فيوريه",
+      "url": "https://rubabutiq.com/%D9%83%D8%B1%D9%8A%D9%85-%D9%85%D8%B1%D8%B7%D8%A8-%D9%84%D9%84%D8%AC%D8%B3%D9%85/p1371012894",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D9%83%D8%B1%D9%8A%D9%85-%D9%85%D8%B1%D8%B7%D8%A8-%D9%84%D9%84%D8%AC%D8%B3%D9%85/p1371012894",
+      "price": 66.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/b067f10c-7c0c-42f2-94a5-c4d8843cccdb-1000x1000-pWMHQ0M1SjrQlt0V5ynie7y6ZMD2cvaTShSxIEVa.jpg",
+        "https://cdn.salla.sa/vXVxZE/664c001a-ecab-494a-8f6a-fb840bac3f5e-500x500-pWMHQ0M1SjrQlt0V5ynie7y6ZMD2cvaTShSxIEVa.jpg"
+      ],
+      "description": "## Lunessa\n\n#### 57\n\n66\n\n## 66\n\nمتوفر\n\nكريم الجسم فيوريه لترطيب الجسم – نعومة حريرية برائحة أنثوية مستوحاة من ساكورا ديور بتركيبة خفيفة تمتصها البشرة بسرعة، تغمر جسمك بترطيب عميق وملمس ناعم كالحرير، يجمع بين الفعالية والرقي، برائحة زهرية نظيفة تدوم وتمنحك إحساسًا راقيًا لا يُنسى.\n\n## الرائحة:\n\nرائحة الكرز الياباني مع الورد والياسمين والمسك الأبيض\n\n##\n\n##\n\nمواصفات كريم مرطب للجسم:\n\n- اسم المنتج: كريم الجسم فيوريه\n- التصنيف: [م](https://lunessacos.com/%25D9%2585%25D9%2586%25D8%25AA%25D8%25AC%25D8%25A7%25D8%25AA-%25D8%25A7%25D9%2584%25D8%25B9%25D9%2586%25D8%25A7%25D9%258A%25D8%25A9-%25D8%25A8%25D8%25A7%25D9%2584%25D8%25AC%25D8%25B3%25D9%2585/c613773776)نتجات الجسم\n\n## مميزات كريم مرطب للجسم:\n\n- أفضل كريم مرطب للجسم .\n- يمنح البشرة ترطيبًا فائقًا وملمسًا حريريًا.\n- عطر ثابت يدوم طوال اليوم.\n- خفيف وسريع الامتصاص دون أن يترك ملمس دهني.\n- لافضل النتائج يستخدم مع مقشر الجسم فيوريه .\n\nالسعر\n\n## 57\n\n66\n\n## 66\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![كريم الجسم فيوريه](https://cdn.salla.sa/vXVxZE/b067f10c-7c0c-42f2-94a5-c4d8843cccdb-1000x1000-pWMHQ0M1SjrQlt0V5ynie7y6ZMD2cvaTShSxIEVa.jpg)\n\nكريم الجسم فيوريه\n\n#### 66\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "كريم غني ملمس حريري وترطيب يدوم طول اليوم خلي بشرتك تتكلم بنعومة مع luneesa",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1641589430",
+        "c1915393693"
+      ],
+      "categories": [
+        "لونيسا LUNESSA",
+        "العناية بالجسم"
+      ],
+      "brand": "منتجات عناية لونيسا",
+      "brandId": "c1641589430",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [
+        "رائحة الكرز الياباني مع الورد والياسمين والمسك الأبيض"
+      ],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1435155154",
+      "name": "مقشر الجسم فيوريه",
+      "url": "https://rubabutiq.com/%D9%85%D9%82%D8%B4%D8%B1-%D9%84%D9%84%D8%AC%D8%B3%D9%85/p1435155154",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D9%85%D9%82%D8%B4%D8%B1-%D9%84%D9%84%D8%AC%D8%B3%D9%85/p1435155154",
+      "price": 64.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/db26e358-58af-4acd-b63c-4bcad9dca72c-1000x1000-kV7Y488NDg3rcRPPIeMyp60rZPbupjtOcbhiQo7U.jpg",
+        "https://cdn.salla.sa/vXVxZE/0eaf50df-88f3-4385-9c27-0d6673d3d1d6-500x500-kV7Y488NDg3rcRPPIeMyp60rZPbupjtOcbhiQo7U.jpg"
+      ],
+      "description": "## Lunessa\n\n#### 58\n\n64\n\n## 64\n\nمتوفر\n\nمقشر للجسم فيوريه – تألق طبيعي يبدأ من العناية، أفضل كريم مقشر للجسم بتركيبة طبيعية لطيفة تزيل خلايا الجلد الميت بلطف،مصنوع من مكونات آمنة ولطيفة على البشرة، وخالية من أي مواد ضارة،\n\n## تفاصيل الرائحة:\n\n- افتتاحية: نفحات زهر الكرز المنعشة\n- وسط: بياسمين أبيض ناعم\n- قاعدة: لمسة بودرية نظيفة تخلّي ريحة جسمك هادية وأنيقة تستمر بعد الاستحمام.\n\n## مميزات مقشر للجسم:\n\n- مقشر للجسم يمنح إشراقة فورية ولمعان صحي.\n- يزيل الجلد الميت بلطافة دون أن يسبب تهيج.\n- يحتوي على مكونات طبيعية وآمنة 100%.\n- أفضل كريم مقشر للجسم يمنح البشرة نعومة ولمسة مخملية.\n- مناسب للاستخدام المنتظم (مرتين إلى ثلاث مرات أسبوعيًا).\n- عطر أنثوي ثابت وناعم.\n- لرائحة ثابتة يستخدم مع كريم الجسم فيوريه من نفس المجموعة .\n\nالسعر\n\n## 58\n\n64\n\n## 64\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![مقشر الجسم فيوريه](https://cdn.salla.sa/vXVxZE/db26e358-58af-4acd-b63c-4bcad9dca72c-1000x1000-kV7Y488NDg3rcRPPIeMyp60rZPbupjtOcbhiQo7U.jpg)\n\nمقشر الجسم فيوريه\n\n#### 64\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "ودعي البهتان ! Lunessa جابت لك مقشر ييفتح ويخلي بشرتك انعم",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1641589430",
+        "c1915393693"
+      ],
+      "categories": [
+        "لونيسا LUNESSA",
+        "العناية بالجسم"
+      ],
+      "brand": "منتجات عناية لونيسا",
+      "brandId": "c1641589430",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [
+        "- افتتاحية: نفحات زهر الكرز المنعشة"
+      ],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1564030150",
+      "name": "عطر الشعر",
+      "url": "https://rubabutiq.com/%D8%B9%D8%B7%D8%B1-%D8%B4%D8%B9%D8%B1-%D9%85%D8%B3%D8%AA%D9%88%D8%AD%D9%89-%D9%85%D9%86-%D8%AC%D9%8A%D8%B1%D9%84%D8%A7%D9%86/p1564030150",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D8%B7%D8%B1-%D8%B4%D8%B9%D8%B1-%D9%85%D8%B3%D8%AA%D9%88%D8%AD%D9%89-%D9%85%D9%86-%D8%AC%D9%8A%D8%B1%D9%84%D8%A7%D9%86/p1564030150",
+      "price": 84.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/f1cb77bb-9a1c-4fc8-a6a5-9aa1c656e116-1000x1000-Q5uwNTQFVYESK4FeWugxrP9KeCvjJ3He180jQrTz.jpg",
+        "https://cdn.salla.sa/vXVxZE/f61a65f9-bb50-4030-be99-ac012e6dbef1-500x500-Q5uwNTQFVYESK4FeWugxrP9KeCvjJ3He180jQrTz.jpg"
+      ],
+      "description": "## Lunessa\n\n#### 71\n\n84\n\n## 84\n\nمتوفر\n\nتم شراؤه 9 مرات\n\nعطر شعر مستوحى من جيرلان انثوي تركيبة خفيفة تمنح شعرك رائحة أنثوية فاخرة تدوم طويلاً، بانتعاش المسك والورود يمنحك عطرا يجمع بين النعومة والجرأة ليترك أثرًا ساحرًا أينما كنتِ.\n\n## المكونات الرئيسية عطر شعر:\n\n- المقدمة: الحمضيات والورود\n- القلب: المسك والأروماتك\n- القاعدة: الفانيلا .\n\n## التحذيرات من عطر شعر:\n\n- للاستعمال الخارجي فقط.\n- تجنبي ملامسة العينين أو الجلد المتهيج.\n- يُحفظ بعيدًا عن متناول الأطفال.\n- في حال حدوث تهيج أو حساسية توقفي عن الاستخدام فورًا.\n- قابل للاشتعال، يُحفظ بعيدًا عن مصادر الحرارة أو اللهب المباشر.\n\nالتخزين:\n\nيُخزن في مكان جاف وبارد، بعيدًا عن أشعة الشمس المباشرة.\n\n  \n\n  \n\nالسعر\n\n## 71\n\n84\n\n## 84\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![عطر الشعر](https://cdn.salla.sa/vXVxZE/f1cb77bb-9a1c-4fc8-a6a5-9aa1c656e116-1000x1000-Q5uwNTQFVYESK4FeWugxrP9KeCvjJ3He180jQrTz.jpg)\n\nعطر الشعر\n\n#### 84\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "اجعلي رائحة شعرك جزءًا من جاذبيتك اضيفي هير ميست لونيسا الى روتينك اليومي واشعري بالفرق",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1641589430",
+        "c306891615"
+      ],
+      "categories": [
+        "لونيسا LUNESSA",
+        "العطور"
+      ],
+      "brand": "منتجات عناية لونيسا",
+      "brandId": "c1641589430",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1024362472",
+      "name": "مقوي للأظافر ـ تقوية وترميم الأظافر من lunessa",
+      "url": "https://rubabutiq.com/%D9%85%D9%82%D9%88%D9%8A-%D8%A7%D9%84%D8%A3%D8%B8%D8%A7%D9%81%D8%B1/p1024362472",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D9%85%D9%82%D9%88%D9%8A-%D8%A7%D9%84%D8%A3%D8%B8%D8%A7%D9%81%D8%B1/p1024362472",
+      "price": 44.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/f3d322cc-0a65-4fce-99c5-83e9efc0377d-1000x1000-N3AzbJLmPK6eBwbJQwCzkqNc5Cp1aBlu39h0OS0n.jpg",
+        "https://cdn.salla.sa/vXVxZE/29887e13-f87d-4e77-be43-81b4337d034c-500x500-N3AzbJLmPK6eBwbJQwCzkqNc5Cp1aBlu39h0OS0n.jpg"
+      ],
+      "description": "## مرمم ومقوي 2 في 1\n\n#### 0\n\n44\n\n## 44\n\nمتوفر\n\nتم شراؤه 6 مرات\n\nامنحي أظافرك العناية التي تستحقها مع مقوي الاظافر الطبيعي مصنوع من مكونات اورجانيك 100%، تعمل على تقوية الأظافر الضعيفة والهشة وتحميها من التكسر والتقشر. ويرطب منطقة الكيوتيكل مثالي للاستخدام اليومي ويضفي لمسة لامعة صحية لأظافرك.\n\n## مواصفات مقوي الاظافر :\n\nيساعد على تطويل الاظافر بشكل صحي وسريع\n\n\\*يرطب الجلد المحيط بالاظفر\n\nيحسن مظهر الاظافر ويمنحها لمعان طبيعي\n\nمميزات مقوي الاظافر:\n\n- تركيبة طبيعية عضوية 100%، آمنة ولطيفة على الأظافر.\n- مناسب لجميع أنواع الأظافر، خاصة الضعيفة والهشة.\n- سهل الاستخدام، يجف بسرعة دون تكتل.\n- nail strengthening خالٍ من الفورمالديهايد والتولوين والمواد السامة.\n\nالسعر\n\n## 0\n\n44\n\n## 44\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![مقوي للأظافر ـ تقوية وترميم الأظافر من lunessa](https://cdn.salla.sa/vXVxZE/f3d322cc-0a65-4fce-99c5-83e9efc0377d-1000x1000-N3AzbJLmPK6eBwbJQwCzkqNc5Cp1aBlu39h0OS0n.jpg)\n\nمقوي للأظافر ـ تقوية وترميم الأظافر من lunessa\n\n#### 44\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "مقوي للأظافر ومرمم طبيعي للجلد حول الأظفر متوفر الأن في ruba boutique",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1641589430"
+      ],
+      "categories": [
+        "لونيسا LUNESSA"
+      ],
+      "brand": "منتجات عناية لونيسا",
+      "brandId": "c1641589430",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "606655576",
+      "name": "زيت تكثيف الشعر",
+      "url": "https://rubabutiq.com/%D8%B2%D9%8A%D8%AA-%D8%AA%D9%83%D8%AB%D9%8A%D9%81-%D8%A7%D9%84%D8%B4%D8%B9%D8%B1/p606655576",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B2%D9%8A%D8%AA-%D8%AA%D9%83%D8%AB%D9%8A%D9%81-%D8%A7%D9%84%D8%B4%D8%B9%D8%B1/p606655576",
+      "price": 120.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/69256414-a202-4acc-a781-38dcbaa3d4b6-1000x1000-8TB3aTBhsP54XRM1wcRb0Hg8GfPFrSLsP4jpfGzZ.jpg",
+        "https://cdn.salla.sa/vXVxZE/8b4e8c2b-1be6-461f-8d28-aee61d9e2b46-500x500-8TB3aTBhsP54XRM1wcRb0Hg8GfPFrSLsP4jpfGzZ.jpg"
+      ],
+      "description": "## تكثيف بالزيوت السبعه\n\n#### 0\n\n120\n\n## 120\n\nمتوفر\n\nزيت تكثيف الشعر فاخر يجمع بين سبعة زيوت نباتية فعّالة: زيت الجوجوبا، زيت بذور الكتان، زيت ورق اللّاس، زيت الخروع، زيت المحلب، زيت جوز الهند العضوي، وزيت الخردل. تركيبة متوازنة صُممت خصيصًا لتكثيف الشعر، تغذيته بعمق، وتحفيز نموه بشكل صحي مناسب لمختلف أنواع الشعر، آمن للاستخدام اليومي حتى للأطفال والحوامل والمرضعات، ولا يؤثر على البروتين أو الصبغات ولا يغيّر لونها.\n\n## فوائد زيت تكثيف الشعر:\n\n- يخفف من تساقط الشعر ويقوي الجذور.\n- يساعد على تكثيف الشعر وزيادة طوله تدريجيًا.\n- يغذي الشعر من العمق فيقلل النفشة والبهتان والتقصف.\n- يمنح الشعر مظهرًا أكثر حيوية ولمعانًا طبيعيًا وملمسًا ناعمًا.\n\n## طريقة الاستخدام زيت تكثيف الشعر\n\n- يستخدم على شعر نظيف من مرة إلى مرتين أسبوعيًا مع ترك فاصل يومين على الأقل بين كل استخدام.\n- بعد غسل الشعر يفضل تجنب تعرضه لحرارة عالية للحفاظ على النتائج.\n\nلماذا تختارين زيت لونيسا؟\n\n- تكثيف الشعر: تركيبة مركزة تعمل على ملء الفراغات وزيادة كثافة الشعر.\n- مواد طبيعية لتقوية البصيلات ويحد من التساقط بنسبة كبيرة.\n- تحفيز النمو: يساعد على تطويل الشعر بشكل أسرع وصحي.\n- ترطيب عميق: يقضي على الجفاف والهيشان ويمنح الشعر ملمسًا حريريًا.\n- مكونات طبيعية 100% :امن لجميع أنواع الشعر وخالٍ من المواد الكيميائية الضارة.\n- هدية مميزة: يأتي في علبة أنيقة مع مشط خشبي لتدليك الفروة وتوزيع الزيت بشكل مثالي.\n\n### مدة الاستخدام حسب نوع الشعر\n\n- الشعر الدهني أو الخفيف: نصف ساعة تقريبًا (30 دقيقة).\n- الشعر الجاف أو الكثيف: ساعة واحدة تقريبًا (60 دقيقة).\n\nتنبيه: الالتزام بالمدة المحددة للحصول على أفضل النتائج\n\n  \n\nالسعر\n\n## 0\n\n120\n\n## 120\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![زيت تكثيف الشعر](https://cdn.salla.sa/vXVxZE/69256414-a202-4acc-a781-38dcbaa3d4b6-1000x1000-8TB3aTBhsP54XRM1wcRb0Hg8GfPFrSLsP4jpfGzZ.jpg)\n\nزيت تكثيف الشعر\n\n#### 120\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "امنحي شعرك العناية التي يستحقها مع زيت الشعر من lunessa متوفر في ruba boutique",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1641589430",
+        "c1096201511",
+        "c1915393693"
+      ],
+      "categories": [
+        "لونيسا LUNESSA",
+        "العناية بالشعر والجسم",
+        "العناية بالجسم"
+      ],
+      "brand": "منتجات عناية لونيسا",
+      "brandId": "c1641589430",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1726029028",
+      "name": "معطر الجسم فيوريه",
+      "url": "https://rubabutiq.com/%D9%85%D8%B9%D8%B7%D8%B1-%D8%A7%D9%84%D8%AC%D8%B3%D9%85-%D9%84%D9%84%D9%86%D8%B3%D8%A7%D8%A1/p1726029028",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D9%85%D8%B9%D8%B7%D8%B1-%D8%A7%D9%84%D8%AC%D8%B3%D9%85-%D9%84%D9%84%D9%86%D8%B3%D8%A7%D8%A1/p1726029028",
+      "price": 66.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/9d63f8f6-2607-452e-aea9-7c9e1badee84-1000x1000-pdb3dTUSsM73y1PoMWzPYaJxKNOP7cj5mwaejbZy.jpg",
+        "https://cdn.salla.sa/vXVxZE/9f774c45-aa1b-41e0-9a6b-3067de39e7a5-500x500-pdb3dTUSsM73y1PoMWzPYaJxKNOP7cj5mwaejbZy.jpg"
+      ],
+      "description": "## مستوحى من ساكورا ديور\n\n#### 54\n\n66\n\n## 66\n\nمتوفر\n\nمعطر الجسم للنساء من فيوريه –مستوحى من عطر ساكورا ديور رذاذ أنوثة يدوم بتركيبة خفيفة ورائحة زهرية نظيفة، يمنحك إحساسًا دائمًا بالانتعاش والنعومة\n\n## الرائحة:\n\nرائحة الكرز الياباني مع الورد والياسمين والمسك الأبيض\n\n  \n\n  \n\n## مميزات معطر الجسم للنساء:\n\n- رائحة زهرية هادئة تدوم لساعات.\n- تركيبة خفيفة لا تسبب تهيجًا للبشرة.\n- معطر الجسم للنساء مثالي للاستخدام اليومي أو بعد الاستحمام.\n- جزء من مجموعة فيوريه الكاملة للعناية الشخصية.\n\nالسعر\n\n## 54\n\n66\n\n## 66\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![معطر الجسم فيوريه](https://cdn.salla.sa/vXVxZE/9d63f8f6-2607-452e-aea9-7c9e1badee84-1000x1000-pdb3dTUSsM73y1PoMWzPYaJxKNOP7cj5mwaejbZy.jpg)\n\nمعطر الجسم فيوريه\n\n#### 66\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "رشة وحدة من عطر الجسم lunessa تترك رائحة انثويه اطلبيه من ruba boutique",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1641589430",
+        "c1915393693",
+        "c306891615"
+      ],
+      "categories": [
+        "لونيسا LUNESSA",
+        "العناية بالجسم",
+        "العطور"
+      ],
+      "brand": "منتجات عناية لونيسا",
+      "brandId": "c1641589430",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [
+        "رائحة الكرز الياباني مع الورد والياسمين والمسك الأبيض"
+      ],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "955085896",
+      "name": "بكج التوت البري",
+      "url": "https://rubabutiq.com/%D8%A8%D9%83%D8%AC-%D9%87%D8%AF%D8%A7%D9%8A%D8%A7-%D9%84%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D9%87/p955085896",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%A8%D9%83%D8%AC-%D9%87%D8%AF%D8%A7%D9%8A%D8%A7-%D9%84%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D9%87/p955085896",
+      "price": 109.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/15c2ede8-4231-4dea-a83c-1c7eddb409ab-1000x750-Hu9e11WQLMNhk0CnKiOl6fwcoThDtEAM9FCVBe47.jpg",
+        "https://cdn.salla.sa/vXVxZE/25f2a34c-8345-44ce-829d-04b4eba493d1-500x375-Hu9e11WQLMNhk0CnKiOl6fwcoThDtEAM9FCVBe47.jpg"
+      ],
+      "description": "## Lunessa\n\n#### 80\n\n109\n\n## 109\n\nمتوفر\n\nدلّلي حواسك مع مجموعة بيرلا المتكاملة وهي منتجات عناية بالجسم, برائحة التوت البري الغنية والمنعشة، المصممة لتمنحك نعومة وترطيبًا وانتعاشًا يدوم طوال اليوم، منتجات الجسم المصنوعة بحب لتمنحك تجربة استثنائية آمنة وصحية،\n\n## تتكوّن المجموعة من:\n\n- شاور جل 250 مل: ينظف بلطف ويمنحك رغوة ناعمة تترك بشرتك منتعشة ونضرة.\n- لوشن مرطب 250 مل: يغمر بشرتك بترطيب عميق ونعومة حريرية لا تُقاوَم.\n- بودي ميست 130 مل: رذاذ عطري خفيف برائحة التوت البري لاستخدام يومي منعش.\n- سبراي ماء ورد 100 مل: يوازن ترطيب البشرة وينعشها بلحظة فاخرة من الانتعاش.\n\n##\n\n## مميزات منتجات عناية بالجسم :\n\n- آمنة لجميع أنواع البشرة، حتى الحساسة منها.\n- منتجات عناية بالجسم ترطيب فائق وانتعاش يدوم.\n- عطر ثابت ومنعش برائحة التوت البري.\n- تغليف أنيق يجعلها مثالية كهدية.\n\n  \n\nالسعر\n\n## 80\n\n109\n\n## 109\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![بكج التوت البري](https://cdn.salla.sa/vXVxZE/15c2ede8-4231-4dea-a83c-1c7eddb409ab-1000x750-Hu9e11WQLMNhk0CnKiOl6fwcoThDtEAM9FCVBe47.jpg)\n\nبكج التوت البري\n\n#### 109\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "بكج بيرلا للعنايه بالجسم يمنحك ترطيب عميق تناسب الاستخدام اليومي وللاهداء",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1641589430",
+        "c1915393693",
+        "c123519033"
+      ],
+      "categories": [
+        "لونيسا LUNESSA",
+        "العناية بالجسم",
+        "بكجات"
+      ],
+      "brand": "منتجات عناية لونيسا",
+      "brandId": "c1641589430",
+      "isOffer": false,
+      "isBundle": true,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "2032245868",
+      "name": "عطر قريسا | قريس شارنيل",
+      "url": "https://rubabutiq.com/%D8%B9%D8%B7%D8%B1-%D8%AC%D8%B1%D9%8A%D8%B3/p2032245868",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D8%B7%D8%B1-%D8%AC%D8%B1%D9%8A%D8%B3/p2032245868",
+      "price": 140.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/45f55eb0-898a-4983-9f23-790f78d5932a-1000x1000-Hm5JMAStfEVZttUP0wOQPFvlxa7J4jjz8WROTa07.jpg",
+        "https://cdn.salla.sa/vXVxZE/7fa96541-2d12-4d41-9922-1fbb4362c457-500x500-Hm5JMAStfEVZttUP0wOQPFvlxa7J4jjz8WROTa07.jpg"
+      ],
+      "description": "## JEYLAN\n\n#### 96\n\n140\n\n## 140\n\nمتوفر\n\nتم شراؤه 11 مرة\n\nعطر قريسا | مستوحى من قريس شارنيل\n\n  \n\nعطر شرقي دافئ بطابع أنيق يناسب الرجال والنساء، صُمم لعشّاق الروائح العميقة والمتوازنة.\n\n  \n\nالأفتتاحية :\n\nتبدأ رائحته بنفحات منعشة ومميزة من الهيل مع لمسة ناعمة من التين وعمق الشاي الأسود، افتتاحية ذكية تعطي إحساسًا راقيًا من أول رشة.\n\n  \n\nالقلب :\n\nفي قلب العطر، يبرز مزيج فاخر من السوسن ونجيل الهند من بوربون ليضيف إحساسًا مخمليًا وفخمًا يدوم ويترك أثرًا واضحًا.\n\n  \n\nالقاعدة :\n\nأما القاعدة، فتستقر على نغمات دافئة وجذابة من خشب الصندل وحبوب التونكا، تمنح العطر ثباتًا وأناقة تدوم لساعات.\n\n  \n\n🔹 التصنيف: شرقي حار\n\n🔹 مناسب لـ: للجنسين\n\n🔹 الحجم: 50 مل\n\n🔹 تركيز: Eau de perfume\n\nالسعر\n\n## 96\n\n140\n\n## 140\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![عطر  قريسا | قريس شارنيل](https://cdn.salla.sa/vXVxZE/45f55eb0-898a-4983-9f23-790f78d5932a-1000x1000-Hm5JMAStfEVZttUP0wOQPFvlxa7J4jjz8WROTa07.jpg)\n\nعطر قريسا | قريس شارنيل\n\n#### 140\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "عطر جريس الرجالي برائحة انيقه تدوم اكتشف عطرا يعكس الفخامه من ربى بوتيك",
+      "salesCountText": "",
+      "categoryIds": [
+        "c2004938488",
+        "c306891615"
+      ],
+      "categories": [
+        "عطور جيلان",
+        "العطور"
+      ],
+      "brand": "عطور JEYLAN",
+      "brandId": "c2004938488",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [
+        "50 مل"
+      ],
+      "sku": "",
+      "rating": 5.0,
+      "reviewCount": 0
+    },
+    {
+      "id": "312939561",
+      "name": "عطر نوري اكس | توم فورد",
+      "url": "https://rubabutiq.com/%D8%B9%D8%B7%D8%B1-%D9%86%D9%88%D8%B1%D9%8A-%D8%A7%D9%83%D8%B3/p312939561",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D8%B7%D8%B1-%D9%86%D9%88%D8%B1%D9%8A-%D8%A7%D9%83%D8%B3/p312939561",
+      "price": 133.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/b809ea80-8ced-439b-9299-7b18ac8231b2-1000x1000-h3joiRebti1CEswgnQxwuF01v0ClIk5dB3DSm0kJ.jpg",
+        "https://cdn.salla.sa/vXVxZE/c77e6c3d-75f9-42b5-82ae-42437a54b659-1000x1000-jsYv0pmZf1KhvBcYLhjfeQvwLfEgGKoZXUNFa3sp.jpg",
+        "https://cdn.salla.sa/vXVxZE/815d4a4b-4eb3-4f46-b809-0c2377b67570-500x500-h3joiRebti1CEswgnQxwuF01v0ClIk5dB3DSm0kJ.jpg"
+      ],
+      "description": "## JEYLAN\n\n#### 96\n\n133\n\n## 133\n\nمتوفر\n\nعطر نوري اكس | توم فورد اكستريم\n\n  \n\nعطر مستوحى من Tom Ford Noir Extreme\n\nعطر شرقي دافئ وفاخر بطابع رجولي أنيق، مخصص للذوق العالي ومحبي الروائح العميقة ذات الحضور القوي. عطر يعكس الجاذبية والغموض بأسلوب راقٍ وواضح.\n\n  \n\nالافتتاحية:\n\nتبدأ الرائحة بنفحات متبلة دافئة من الهيل وجوزة الطيب مع لمسة حمضية خفيفة تضيف حيوية وأناقة من أول رشة.\n\n  \n\nالقلب:\n\nفي القلب، يبرز مزيج كريمي غني من الكولفي الهندي مع الأزهار البيضاء، يمنح العطر نعومة فاخرة وعمقًا ملفتًا.\n\n  \n\nالقاعدة:\n\nتستقر الرائحة على قاعدة دافئة من الفانيليا والعنبر مع الأخشاب، ثبات عالي وأثر جذاب يدوم لساعات طويلة.\n\n  \n\n🔹 التصنيف: شرقي دافئ\n\n🔹 مناسب لـ: رجالي\n\n🔹 الطابع: فخم – جذاب – مسائي\n\n🔹 التركيز: Eau de parfume\n\nالسعر\n\n## 96\n\n133\n\n## 133\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![عطر نوري اكس | توم فورد](https://cdn.salla.sa/vXVxZE/b809ea80-8ced-439b-9299-7b18ac8231b2-1000x1000-h3joiRebti1CEswgnQxwuF01v0ClIk5dB3DSm0kJ.jpg)\n\nعطر نوري اكس | توم فورد\n\n#### 133\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "عطر نوري اكس | توم فورد اكستريم عطر مستوحى من Tom Ford Noir Extremeعطر شرقي دافئ وفاخر بطابع رجولي أنيق، مخصص للذوق العالي ومحبي الروائح العميقة ذات الحضور القو",
+      "salesCountText": "",
+      "categoryIds": [
+        "c2004938488",
+        "c306891615"
+      ],
+      "categories": [
+        "عطور جيلان",
+        "العطور"
+      ],
+      "brand": "عطور JEYLAN",
+      "brandId": "c2004938488",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "289214341",
+      "name": "عطر ستيلو | مكس خاص",
+      "url": "https://rubabutiq.com/%D8%B9%D8%B7%D8%B1-%D8%B3%D8%AA%D9%8A%D9%84%D9%88-%D8%A7%D9%86%D8%AB%D9%88%D9%8A-%D9%81%D8%A7%D8%AE%D8%B1/p289214341",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D8%B7%D8%B1-%D8%B3%D8%AA%D9%8A%D9%84%D9%88-%D8%A7%D9%86%D8%AB%D9%88%D9%8A-%D9%81%D8%A7%D8%AE%D8%B1/p289214341",
+      "price": 112.99,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/8cd2e34d-c771-42e9-9a88-d2ed88c522a4-1000x1000-rx6aZ0MNxnY0FIUuk3FXsC3FwJuGIEnLQDgbXN71.jpg",
+        "https://cdn.salla.sa/vXVxZE/527afe35-b163-44fd-9624-2ce794b30274-1000x1000-gDb6c7XvVUnJJLnlKEpDRuAB8OOqkRquQqDCgnM3.jpg",
+        "https://cdn.salla.sa/vXVxZE/6da00aae-7d9e-44de-a9d9-09b3e59e626b-500x500-rx6aZ0MNxnY0FIUuk3FXsC3FwJuGIEnLQDgbXN71.jpg"
+      ],
+      "description": "## JEYLAN\n\n#### 96\n\n112.99\n\n## 112.99\n\nمتوفر\n\nعطر ستيلو | مكس فاخر\n\n  \n\nعطر مكس فاخر مستوحى من\n\nStellar Times × Niche Royal Rouge × Good Girl\n\n  \n\nعطر أنثوي جريء وفاخر بطابع شرقي زهري دافئ، يجمع بين الإشراق الناعم والعمق الحسي. مكس متوازن يبرز الأنوثة بأسلوب راقٍ ولافت.\n\n  \n\nالافتتاحية:\n\nنفحات مشرقة من الزهور البيضاء مع لمسة حمضية خفيفة تعطي إحساسًا ناعمًا ومضيئًا من أول رشة.\n\n  \n\nالقلب:\n\nقلب غني ومخملي من الورد والفانيليا مع لمسة كريمية أنيقة تضيف عمقًا وجاذبية واضحة.\n\n  \n\nالقاعدة:\n\nتستقر الرائحة على العنبر والمسك مع نفحات حلوة دافئة، ثبات ممتاز وأثر أنثوي يدوم.\n\n  \n\n🔹 التصنيف: شرقي زهري دافئ\n\n🔹 مناسب لـ: نسائي\n\n🔹 الطابع: فخم – أنثوي – جذاب\n\n🔹 التركيز: Eau de parfume\n\n  \n\nالسعر\n\n## 96\n\n112.99\n\n## 112.99\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![عطر ستيلو | مكس خاص](https://cdn.salla.sa/vXVxZE/8cd2e34d-c771-42e9-9a88-d2ed88c522a4-1000x1000-rx6aZ0MNxnY0FIUuk3FXsC3FwJuGIEnLQDgbXN71.jpg)\n\nعطر ستيلو | مكس خاص\n\n#### 112.99\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "عطر ستيلو مكس انثوي فاخر برائحة ناعمه تعكس الانوثه بثبات وفوحان طوال اليوم",
+      "salesCountText": "",
+      "categoryIds": [
+        "c2004938488",
+        "c306891615"
+      ],
+      "categories": [
+        "عطور جيلان",
+        "العطور"
+      ],
+      "brand": "عطور JEYLAN",
+      "brandId": "c2004938488",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1248674404",
+      "name": "عطر لامبير | مكس الفخامة",
+      "url": "https://rubabutiq.com/%D8%B9%D8%B7%D8%B1-%D9%84%D8%A7%D9%85%D8%A8%D9%8A%D8%B1/p1248674404",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D8%B7%D8%B1-%D9%84%D8%A7%D9%85%D8%A8%D9%8A%D8%B1/p1248674404",
+      "price": 119.89,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/99d5e746-7ce0-4781-b8f8-54d389c1acae-1000x1000-jT8OiK5vwwiPqy1wJnk1baWfy3fycsXFnAZ5iwBB.jpg",
+        "https://cdn.salla.sa/vXVxZE/ecdbbbc3-56da-4111-a1db-dc193888cfd4-1000x1000-SD4v9WcjqOCg1NUmZCK9IKLUzKL8zEGlxUSi9Vvk.jpg",
+        "https://cdn.salla.sa/vXVxZE/8e8c4b58-1e53-421e-97e2-9085ad1bdaa2-500x500-jT8OiK5vwwiPqy1wJnk1baWfy3fycsXFnAZ5iwBB.jpg"
+      ],
+      "description": "## JEYLAN\n\n#### 96\n\n119.89\n\n## 119.89\n\nمتوفر\n\nلامبير | مستوحى من لومال لو\n\n  \n\nعطر مكس بين بو إمبريال ولومال لو\n\nعطر خشبي عطري دافئ بطابع أنيق، يجمع بين الانتعاش الطبيعي والعمق الرجولي الناعم. خيار مثالي للي يحبون الروائح ذات الحضور الواضح بدون مبالغة.\n\n  \n\nالافتتاحية:\n\nنفحات منعشة من الريحان والأكوردات العشبية تعطي إحساسًا نظيفًا وحيويًا من أول رشة.\n\n  \n\nالقلب:\n\nمزيج متوازن من نجيل الهند والأخشاب العطرية بلمسة كريمية ناعمة تضيف عمقًا وأناقة تدوم.\n\n  \n\nالقاعدة:\n\nتستقر الرائحة على الفانيليا والعنبر مع لمسة خشبية دافئة تمنح العطر ثباتًا عاليًا وأثرًا جذابًا.\n\n  \n\n🔹 التصنيف: خشبي عطري دافئ\n\n🔹 مناسب لـ: للجنسين (يميل للرجالي)\n\n🔹 التركيز: Eau de parfume\n\nالسعر\n\n## 96\n\n119.89\n\n## 119.89\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![عطر لامبير | مكس الفخامة](https://cdn.salla.sa/vXVxZE/99d5e746-7ce0-4781-b8f8-54d389c1acae-1000x1000-jT8OiK5vwwiPqy1wJnk1baWfy3fycsXFnAZ5iwBB.jpg)\n\nعطر لامبير | مكس الفخامة\n\n#### 119.89\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "عطر لامبير الرجالي انيق بطابع دافىء ورائحة وثبات تدوم طوال اليوم",
+      "salesCountText": "",
+      "categoryIds": [
+        "c2004938488",
+        "c306891615"
+      ],
+      "categories": [
+        "عطور جيلان",
+        "العطور"
+      ],
+      "brand": "عطور JEYLAN",
+      "brandId": "c2004938488",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "2141613828",
+      "name": "عطر اكوافيل | روبوتو كافالي",
+      "url": "https://rubabutiq.com/%D8%B9%D8%B7%D8%B1-%D8%A7%D9%83%D9%88%D8%A7-%D9%86%D8%B3%D8%A7%D8%A6%D9%8A/p2141613828",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D8%B7%D8%B1-%D8%A7%D9%83%D9%88%D8%A7-%D9%86%D8%B3%D8%A7%D8%A6%D9%8A/p2141613828",
+      "price": 112.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/9bb57a1d-bbac-4357-a508-6bf2fe606c3a-1000x1000-C1N50GpnbwBzazZJ2SM7lctfvyPg0ZfI7l7nueeO.jpg",
+        "https://cdn.salla.sa/vXVxZE/57db47b0-0cb1-4304-ab93-88dd929710c0-1000x1000-UaQeNzVgpZ5LeIX5A59E2whFDrI3ZwvpT1G2uNer.jpg",
+        "https://cdn.salla.sa/vXVxZE/c93432e8-3cbd-4d73-9389-b4db71ea3a4b-500x500-C1N50GpnbwBzazZJ2SM7lctfvyPg0ZfI7l7nueeO.jpg"
+      ],
+      "description": "## JEYLAN\n\n#### 96\n\n112\n\n## 112\n\nمتوفر\n\nعطر اكوافيل | من روبوتو كافالي اكوا\n\n  \n\nعطر مستوحى من Acqua Roberto Cavalli\n\nعطر أنثوي منعش وأنيق بطابع زهري مائي، يعكس إحساس النقاء والهدوء مع لمسة أنوثة راقية. خيار مثالي للاستخدام اليومي وللأجواء الدافئة.\n\n  \n\nالافتتاحية:\n\nنفحات حمضية منعشة وخفيفة تعطي إحساسًا نظيفًا ومشرقًا من أول رشة.\n\n  \n\nالقلب:\n\nقلب زهري ناعم من الزهور البيضاء بلمسة مائية واضحة، رائحة أنثوية هادئة وغير مزعجة.\n\n  \n\nالقاعدة:\n\nتستقر الرائحة على المسك والأخشاب الخفيفة، تمنح العطر ثباتًا لطيفًا وأثرًا ناعمًا يدوم.\n\n  \n\n🔹 التصنيف: زهري مائي منعش\n\n🔹 مناسب لـ: نسائي\n\n🔹 الطابع: ناعم – نظيف – يومي\n\n🔹 التركيز: Eau de parfume\n\n  \n\nالسعر\n\n## 96\n\n112\n\n## 112\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![عطر اكوافيل | روبوتو كافالي](https://cdn.salla.sa/vXVxZE/9bb57a1d-bbac-4357-a508-6bf2fe606c3a-1000x1000-C1N50GpnbwBzazZJ2SM7lctfvyPg0ZfI7l7nueeO.jpg)\n\nعطر اكوافيل | روبوتو كافالي\n\n#### 112\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "عطر اكوافيل مستوحى من روبوتو كافالي رائحة ناعمه ومنعشه بثبات و فوحان متوازن مناسب للاستخدام اليومي",
+      "salesCountText": "",
+      "categoryIds": [
+        "c2004938488",
+        "c306891615"
+      ],
+      "categories": [
+        "عطور جيلان",
+        "العطور"
+      ],
+      "brand": "عطور JEYLAN",
+      "brandId": "c2004938488",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1894760918",
+      "name": "عطر كيوري | كوير قيرلان",
+      "url": "https://rubabutiq.com/%D8%B9%D8%B7%D8%B1-%D9%83%D9%8A%D9%88%D8%B1%D9%8A-%D9%84%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D9%86/p1894760918",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D8%B7%D8%B1-%D9%83%D9%8A%D9%88%D8%B1%D9%8A-%D9%84%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D9%86/p1894760918",
+      "price": 99.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/2cc74a4c-5394-439e-b235-2ce47cf9588f-1000x1000-9kqLFI0xP9Ysz10kT00n80TeXxtxxprs9rFrhKPL.jpg",
+        "https://cdn.salla.sa/vXVxZE/f0bf71ae-2027-4fa4-9a72-303e3ac670df-1000x1000-vw3NGrpoyq1XEW5drs7oiNFzzx2KFkisQ5FSQIjH.jpg",
+        "https://cdn.salla.sa/vXVxZE/311de1b1-7e63-4eab-be97-ffb7dcb2f248-500x500-9kqLFI0xP9Ysz10kT00n80TeXxtxxprs9rFrhKPL.jpg"
+      ],
+      "description": "## JEYLAN\n\n#### 96\n\n99\n\n## 99\n\nمتوفر\n\nعطر كيوري | قيرلان كيور\n\n  \n\nعطر مستوحى من Cuir Béluga\n\nعطر دافئ وناعم بطابع جلدي-فانيلي راقٍ، متوازن وأنيق لعشّاق الروائح المخملية الهادئة. إحساس فاخر بدون حدّة، حضور ثابت وذكي.\n\n  \n\nالافتتاحية:\n\nلمسة فانيليا ناعمة ونظيفة تعطي دفء أنيق من أول رشة.\n\n  \n\nالقلب:\n\nجلد مخملي مع العنبر ولمسات بودرية خفيفة، إحساس راقٍ وناعم يبان بالتدريج.\n\n  \n\nالقاعدة:\n\nمسك دافئ مع لمسة لوز خفيفة، ثبات هادئ وأثر مريح يدوم.\n\n  \n\n🔹 التصنيف: جلدي فانيلي دافئ\n\n🔹 مناسب لـ: للجنسين\n\n🔹 الطابع: ناعم – فخم – هادئ\n\n🔹 التركيز: Eau de parfume\n\n  \n\nالسعر\n\n## 96\n\n99\n\n## 99\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![عطر كيوري | كوير قيرلان](https://cdn.salla.sa/vXVxZE/2cc74a4c-5394-439e-b235-2ce47cf9588f-1000x1000-9kqLFI0xP9Ysz10kT00n80TeXxtxxprs9rFrhKPL.jpg)\n\nعطر كيوري | كوير قيرلان\n\n#### 99\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "عطر كيوري مستوحى بطابع دافئ وناعم رائحة راقية تعكس الفخامة والذوق العالي مناسب للاستخدام اليومي والمساء ومناسب للجنسين",
+      "salesCountText": "",
+      "categoryIds": [
+        "c2004938488",
+        "c306891615"
+      ],
+      "categories": [
+        "عطور جيلان",
+        "العطور"
+      ],
+      "brand": "عطور JEYLAN",
+      "brandId": "c2004938488",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": 4.0,
+      "reviewCount": 0
+    },
+    {
+      "id": "721318149",
+      "name": "عطر ارونكا | تونكا ارابيك",
+      "url": "https://rubabutiq.com/%D8%B9%D8%B7%D8%B1-%D8%A7%D8%B1%D9%88%D9%86%D9%83%D8%A7-%D9%84%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D9%86/p721318149",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D8%B7%D8%B1-%D8%A7%D8%B1%D9%88%D9%86%D9%83%D8%A7-%D9%84%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D9%86/p721318149",
+      "price": 99.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/862fed98-ce8a-4b1d-ba38-b151b29aee7f-1000x1000-HjSCKtCuRScxHUxeqBvmyHooN98gWRoE8QRIchs6.jpg",
+        "https://cdn.salla.sa/vXVxZE/b0a081c6-838e-49be-ae0b-dd19154baf3b-1000x1000-uB4mD5vFpVwMIWAV6Rj9PEYx0ufeqlNP1qJRHOni.jpg",
+        "https://cdn.salla.sa/vXVxZE/62232f13-bc8d-4446-b7c6-21ab633a3493-500x500-HjSCKtCuRScxHUxeqBvmyHooN98gWRoE8QRIchs6.jpg"
+      ],
+      "description": "## JEYLAN\n\n#### 96\n\n99\n\n## 99\n\nمتوفر\n\nعطر ارونكا | مستوحى من Arabians Tonka\n\n  \n\nعطر شرقي دافئ وقوي بطابع فاخر، مخصص لعشّاق الروائح الغنية ذات الحضور العالي. مزيج واضح من الحلاوة والعمق يعطي أثرًا جريئًا وثابتًا.\n\n  \n\nالافتتاحية:\n\nنفحات حلوة دافئة مع لمسة ورد خفيفة تعطي بداية جذابة من أول رشة.\n\n  \n\nالقلب:\n\nتونكا وفانيليا ممزوجة بالعنبر ولمسة عود تضيف عمقًا شرقيًا غنيًا وواضحًا.\n\n  \n\nالقاعدة:\n\nمسك دافئ وأكوردات أروماتك ناعمة تمنح العطر ثباتًا عاليًا وفوحانًا يدوم لساعات طويلة.\n\n  \n\n🔹 التصنيف: شرقي حلو دافئ\n\n🔹 مناسب لـ: للجنسين (يميل لمحبي الروائح القوية)\n\n🔹 الطابع: فخم – جريء – ثابت\n\n🔹 التركيز: Eau de parfume\n\nالسعر\n\n## 96\n\n99\n\n## 99\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![عطر ارونكا | تونكا ارابيك](https://cdn.salla.sa/vXVxZE/862fed98-ce8a-4b1d-ba38-b151b29aee7f-1000x1000-HjSCKtCuRScxHUxeqBvmyHooN98gWRoE8QRIchs6.jpg)\n\nعطر ارونكا | تونكا ارابيك\n\n#### 99\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "عطر ارونكا عطر شرقي دافىء فاخر يناسب الجنسين برائحة شرقيه وثبات يدوم مناسب للمناسبات من ربى بوتيك",
+      "salesCountText": "",
+      "categoryIds": [
+        "c2004938488",
+        "c306891615"
+      ],
+      "categories": [
+        "عطور جيلان",
+        "العطور"
+      ],
+      "brand": "عطور JEYLAN",
+      "brandId": "c2004938488",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1663858155",
+      "name": "روبيلا | مكس بينك",
+      "url": "https://rubabutiq.com/%D8%B9%D8%B7%D8%B1-%D8%B1%D9%88%D8%A8%D9%8A%D9%84%D8%A7/p1663858155",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D8%B7%D8%B1-%D8%B1%D9%88%D8%A8%D9%8A%D9%84%D8%A7/p1663858155",
+      "price": 129.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/a07a038f-5c07-4f05-8440-7d72b6e352a6-1000x1000-PJrVjMJ0qmbx0Lzupa3QOOCsMWw1BeTXecGMAmYd.jpg",
+        "https://cdn.salla.sa/vXVxZE/dfae9c73-2d1e-4369-9145-22d402286975-1000x1000-lSdstEfrKW4XLsriQzqa0slFZHtH2EkJ63NDnvaB.jpg",
+        "https://cdn.salla.sa/vXVxZE/0d3094ce-beba-47ae-9d05-d0d504774616-500x500-PJrVjMJ0qmbx0Lzupa3QOOCsMWw1BeTXecGMAmYd.jpg"
+      ],
+      "description": "## JEYLAN\n\n#### 96\n\n129\n\n## 129\n\nمتوفر\n\nتم شراؤه 6 مرات\n\nعطر روبيلا | مكس عطور فاخرة\n\n  \n\nعطر مكس فاخر مستوحى من\n\nSi Passione Intense × Erba Pura × Baccarat Rouge 540\n\n  \n\nعطر أنثوي قوي وجذاب بطابع فاكهي-زهري دافئ، يجمع بين الحلاوة الفاخرة والعمق الشرقي. مكس واضح الحضور، يلفت الانتباه ويترك أثرًا لا يُنسى.\n\n  \n\nالافتتاحية:\n\nنفحات فاكهية مشرقة وحلوة تعطي بداية جذابة وممتلئة بالحيوية.\n\n  \n\nالقلب:\n\nقلب زهري أنثوي مع لمسة فانيليا ناعمة، يوازن بين النعومة والجرأة بأسلوب أنيق.\n\n  \n\nالقاعدة:\n\nقاعدة دافئة وغنية من العنبر والأخشاب مع لمسة مسكية، تمنح العطر ثباتًا عاليًا وفوحانًا قويًا.\n\n  \n\n🔹 التصنيف: فاكهي زهري دافئ\n\n🔹 مناسب لـ: نسائي\n\n🔹 الطابع: فخم – جريء – ملفت\n\n🔹 التركيز: eau de parfume\n\n  \n\nالسعر\n\n## 96\n\n129\n\n## 129\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![روبيلا | مكس بينك](https://cdn.salla.sa/vXVxZE/a07a038f-5c07-4f05-8440-7d72b6e352a6-1000x1000-PJrVjMJ0qmbx0Lzupa3QOOCsMWw1BeTXecGMAmYd.jpg)\n\nروبيلا | مكس بينك\n\n#### 129\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "عطر انثوي يجمع بين عطور عالمية فاخره برائحة بارده وناعمه تدوم طوال اليوم من ربى بوتيك",
+      "salesCountText": "",
+      "categoryIds": [
+        "c2004938488",
+        "c306891615"
+      ],
+      "categories": [
+        "عطور جيلان",
+        "العطور"
+      ],
+      "brand": "عطور JEYLAN",
+      "brandId": "c2004938488",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "385891291",
+      "name": "عطر تيليا | مارك انطوان",
+      "url": "https://rubabutiq.com/%D8%B9%D8%B7%D8%B1-%D8%AA%D9%8A%D9%84%D9%8A%D8%A7/p385891291",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D8%B7%D8%B1-%D8%AA%D9%8A%D9%84%D9%8A%D8%A7/p385891291",
+      "price": 115.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/a97fea95-868b-423d-b4e0-fb4a778202d1-1000x1000-Rlb8ynZm8Ho2Cu9z99Sh6kw9Fjbj62q6SJJCwmFc.jpg",
+        "https://cdn.salla.sa/vXVxZE/1ae1f156-ef4b-40e9-91ef-0552efa5bd54-500x500-Rlb8ynZm8Ho2Cu9z99Sh6kw9Fjbj62q6SJJCwmFc.jpg"
+      ],
+      "description": "## JEYLAN\n\n#### 96\n\n115\n\n## 115\n\nمتوفر\n\nتم شراؤه 6 مرات\n\nعطر تيليا | مارك انطوان تيليا\n\n  \n\nعطر مستوحى من Tilia – Marc-Antoine Barrois\n\nزهري دافئ ومشرق ناعم لكن حضوره واضح. إحساسه يعطي دفء شمسي وأناقة هادئة، كأنه عطر نظيف ومترف بنفس الوقت. خيار مثالي للي يحبون الروائح الزهرية الراقية بدون حدّة.\n\n  \n\nالافتتاحية:\n\nزهور صفراء مشرقة مع لمسة طبيعية منعشة تعطي إحساسًا دافئًا من أول رشة.\n\n  \n\nالقلب:\n\nزهور بيضاء ناعمة ولمسة عسل خفيفة تضيف حلاوة أنثوية راقية بدون مبالغة.\n\n  \n\nالقاعدة:\n\nنغمات عشبية خضراء مع دفء لطيف يثبت العطر ويخليه مريح وأنيق.\n\n  \n\n🔹 التصنيف: زهري دافئ\n\n🔹 مناسب لـ: للجنسين (يميل للأنثوي)\n\n🔹 الإحساس: ناعم – مشرق – أنيق\n\n🔹 التركيز: Eau de Parfum\n\nالسعر\n\n## 96\n\n115\n\n## 115\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![عطر تيليا | مارك انطوان](https://cdn.salla.sa/vXVxZE/a97fea95-868b-423d-b4e0-fb4a778202d1-1000x1000-Rlb8ynZm8Ho2Cu9z99Sh6kw9Fjbj62q6SJJCwmFc.jpg)\n\nعطر تيليا | مارك انطوان\n\n#### 115\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "عطر نسائي كأنه عطر نظيف ومترف بنفس الوقت. خيار مثالي للي يحبون الروائح الزهرية الراقية بدون حدّة.",
+      "salesCountText": "",
+      "categoryIds": [
+        "c2004938488",
+        "c306891615"
+      ],
+      "categories": [
+        "عطور جيلان",
+        "العطور"
+      ],
+      "brand": "عطور JEYLAN",
+      "brandId": "c2004938488",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1654408982",
+      "name": "بوكس ساكورا",
+      "url": "https://rubabutiq.com/%D8%A8%D9%88%D9%83%D8%B3-%D8%B3%D8%A7%D9%83%D9%88%D8%B1%D8%A7/p1654408982",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%A8%D9%88%D9%83%D8%B3-%D8%B3%D8%A7%D9%83%D9%88%D8%B1%D8%A7/p1654408982",
+      "price": 199.0,
+      "regularPrice": 299.0,
+      "discountPercent": 33,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/d51169e6-bad1-4a72-80b3-2fab0887379b-1000x1000-FSbjEegsWAUpN4p8QIWYv5PAHdaFmfPlRPBE3yVF.jpg",
+        "https://cdn.salla.sa/vXVxZE/494fb7d3-0871-4cc0-adf2-32713af8907a-1000x1000-FJiqEi8HtJ45AfJSQD9UbPr57HP8KJRAyCNJq0Us.jpg",
+        "https://cdn.salla.sa/vXVxZE/28f7d448-12b9-4359-a5ca-6a6bdaff80fb-500x500-FSbjEegsWAUpN4p8QIWYv5PAHdaFmfPlRPBE3yVF.jpg"
+      ],
+      "description": "## SOLVEE\n\n#### 199\n\n299\n\n## 299\n\nمتوفر\n\nتم شراؤه 4 مرات\n\nبوكس SOLVEE – ساكورا\n\n  \n\nرائحة نظيفة، وردية، منعشة\n\n  \n\nبوكس SOLVEE– ساكورا مستوحى من رائحة الأزهار الوردية الخفيفة مع لمسة منعشة ونظيفة.\n\nرائحة ناعمة جدًا، أنيقة، غير مزعجة، تعكس إحساس النظافة والانتعاش.\n\n  \n\nيحتوي على:\n\n\\* مقشر للجسم\n\n\\* كريم جسم\n\n\\* زيت جسم\n\n\\* عطر للجسم\n\n  \n\nالطابع العطري:\n\nزهري – منعش – مسكي خفيف\n\nالإحساس: ناعم، نظيف، راقي\n\nمناسب لـ: النهار، الاستخدام اليومي، محبي الروائح الهادئة\n\nالسعر\n\n## 199\n\n299\n\n## 299\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![بوكس ساكورا](https://cdn.salla.sa/vXVxZE/d51169e6-bad1-4a72-80b3-2fab0887379b-1000x1000-FSbjEegsWAUpN4p8QIWYv5PAHdaFmfPlRPBE3yVF.jpg)\n\nبوكس ساكورا\n\n#### 299\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "بوكس SLOVEE الفاخر برائحة ساكورا تصميم انيق وجودة عالية خيار مثالي للهدايا النسائية",
+      "salesCountText": "",
+      "categoryIds": [
+        "c691279538",
+        "c123519033",
+        "c2029002834"
+      ],
+      "categories": [
+        "سولفي SULVEE",
+        "بكجات",
+        "عروض الشهر"
+      ],
+      "brand": "منتجات عناية سولڤي",
+      "brandId": "c691279538",
+      "isOffer": true,
+      "isBundle": true,
+      "options": [],
+      "sku": "",
+      "rating": 5.0,
+      "reviewCount": 0
+    },
+    {
+      "id": "1143415446",
+      "name": "بوكس روز فانيلا",
+      "url": "https://rubabutiq.com/%D8%A8%D9%88%D9%83%D8%B3-%D8%B1%D9%88%D8%B2-%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7/p1143415446",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%A8%D9%88%D9%83%D8%B3-%D8%B1%D9%88%D8%B2-%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7/p1143415446",
+      "price": 199.0,
+      "regularPrice": 299.0,
+      "discountPercent": 33,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/0afb5639-74f5-4b49-8c7a-9d2973787f85-1000x1000-XX6UOczvcAUeNJSWk8JVCwSchLd2hUfiT3Jpt62p.jpg",
+        "https://cdn.salla.sa/vXVxZE/3572a94d-2b21-4948-843c-c21bf429c1ca-1000x1000-FRUhJ9EuOCuYOpeAxv0GM2JsX1cOUJ9qkgSik1Db.jpg",
+        "https://cdn.salla.sa/vXVxZE/e23417a0-a421-4037-ab33-becfeab94b05-500x500-XX6UOczvcAUeNJSWk8JVCwSchLd2hUfiT3Jpt62p.jpg"
+      ],
+      "description": "## SOLVEE\n\n#### 199\n\n299\n\n## 299\n\nمتوفر\n\nبوكس SOLVEE | روز فانيلا\n\n  \n\nرائحة أنثوية دافئة وحسية\n\n  \n\nبوكس SOLVEE– روز فانيلا يجمع بين نعومة الورد وحلاوة الفانيليا بلمسة مخملية راقية.\n\nرائحة ناعمة، دافئة، وأنثوية بوضوح، تعطي إحساس فخم وهادئ في نفس الوقت.\n\n  \n\nيحتوي على:\n\n\\* مقشر للجسم\n\n\\* كريم جسم\n\n\\* زيت جسم\n\n\\* عطر للجسم\n\n  \n\nالطابع العطري:\n\nزهري – فانيليا – مسكي\n\nالإحساس: ناعم، دافئ، أنثوي\n\nمناسب لـ: الاستخدام اليومي، الهدايا، الأجواء الهادئة\n\nالسعر\n\n## 199\n\n299\n\n## 299\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![بوكس روز فانيلا](https://cdn.salla.sa/vXVxZE/0afb5639-74f5-4b49-8c7a-9d2973787f85-1000x1000-XX6UOczvcAUeNJSWk8JVCwSchLd2hUfiT3Jpt62p.jpg)\n\nبوكس روز فانيلا\n\n#### 299\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "بوكسSOLVEE الفاخر برائحة روز فانيلا تصميم انيق وجوده عاليه خيار مثالي للاهداء",
+      "salesCountText": "",
+      "categoryIds": [
+        "c691279538",
+        "c123519033",
+        "c2029002834"
+      ],
+      "categories": [
+        "سولفي SULVEE",
+        "بكجات",
+        "عروض الشهر"
+      ],
+      "brand": "منتجات عناية سولڤي",
+      "brandId": "c691279538",
+      "isOffer": true,
+      "isBundle": true,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1943526380",
+      "name": "بوكس تيوبروز",
+      "url": "https://rubabutiq.com/%D8%A8%D9%88%D9%83%D8%B3-%D8%AA%D9%8A%D9%88%D8%A8%D8%B1%D9%88%D8%B2/p1943526380",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%A8%D9%88%D9%83%D8%B3-%D8%AA%D9%8A%D9%88%D8%A8%D8%B1%D9%88%D8%B2/p1943526380",
+      "price": 199.0,
+      "regularPrice": 299.0,
+      "discountPercent": 33,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/ac7e3840-dcc8-47a7-aae5-45d52c4911f3-1000x1000-VUMi44HcuV62Uhoacd9X400hKaqai7DT0VGjvpsO.jpg",
+        "https://cdn.salla.sa/vXVxZE/99ebf9b0-cb9b-4405-9d9d-a9e5d3a5ae5b-1000x1000-jDMuVwXU9qfjF99CA8C2Mpz5MKDzpuR6HpJNGgwc.jpg",
+        "https://cdn.salla.sa/vXVxZE/a48dbfe0-63d6-4043-8cbe-6912ee65fca0-500x500-VUMi44HcuV62Uhoacd9X400hKaqai7DT0VGjvpsO.jpg"
+      ],
+      "description": "## SOLVEE\n\n#### 199\n\n299\n\n## 299\n\nمتوفر\n\nبوكس SOLVEE - برائحة تيوبروز\n\n  \n\nرائحة زهرية عميقة وفاخرة\n\n  \n\nبوكس SOLVEE– تيوبروز يتميز برائحة زهرية قوية و أنيقة، فيها عمق ودفء مع لمسة فانيليا ومسكية ناعمة.\n\nرائحة فخمة بحضور واضح بدون ما تكون مزعجة.\n\n  \n\nيحتوي على:\n\n\\* مقشر للجسم\n\n\\* كريم جسم\n\n\\* زيت جسم\n\n\\* عطر للجسم\n\n  \n\nالطابع العطري:\n\nزهور بيضاء – مسك – فانيليا\n\nالإحساس: فخم، دافئ، أنثوي جريء\n\nمناسب لـ: المساء، المناسبات، محبات الروائح القوية\n\nالسعر\n\n## 199\n\n299\n\n## 299\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![بوكس تيوبروز](https://cdn.salla.sa/vXVxZE/ac7e3840-dcc8-47a7-aae5-45d52c4911f3-1000x1000-VUMi44HcuV62Uhoacd9X400hKaqai7DT0VGjvpsO.jpg)\n\nبوكس تيوبروز\n\n#### 299\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "بوكس SOLVEE الفاخر برائحة تيوبروز تصميم انيق وجودة عاليه خيار مثالي للهدايا",
+      "salesCountText": "",
+      "categoryIds": [
+        "c691279538",
+        "c123519033",
+        "c2029002834"
+      ],
+      "categories": [
+        "سولفي SULVEE",
+        "بكجات",
+        "عروض الشهر"
+      ],
+      "brand": "منتجات عناية سولڤي",
+      "brandId": "c691279538",
+      "isOffer": true,
+      "isBundle": true,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "60875570",
+      "name": "لمسة مخملية للشعر والجسم",
+      "url": "https://rubabutiq.com/%D9%84%D9%85%D8%B3%D8%A9-%D9%85%D8%AE%D9%85%D9%84%D9%8A%D8%A9-%D9%84%D9%84%D8%B4%D8%B9%D8%B1/p60875570",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D9%84%D9%85%D8%B3%D8%A9-%D9%85%D8%AE%D9%85%D9%84%D9%8A%D8%A9-%D9%84%D9%84%D8%B4%D8%B9%D8%B1/p60875570",
+      "price": 85.0,
+      "regularPrice": 99.0,
+      "discountPercent": 14,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/9e296e7d-1be2-44b5-9b21-90f87eda0feb-1000x750-K6PSBWvaQNvVSInJhfAAzPZzS6FZ10wDZgcOShoQ.jpg",
+        "https://cdn.salla.sa/vXVxZE/f1d5b0a8-a15f-458f-a05b-4cc8a1c9034f-500x375-K6PSBWvaQNvVSInJhfAAzPZzS6FZ10wDZgcOShoQ.jpg"
+      ],
+      "description": "المسلة المخملية للشعر ومناطق النبض\n\n  \n\nلمسة عطرية ناعمة تضيف أنوثة وانتعاش يدوم.\n\nالمسلة المخملية مصممة للاستخدام على الشعر ومناطق النبض بالجسم، بقوام خفيف غير دهني يمنحك رائحة جميلة بدون ثقل أو تلاصق.\n\n  \n\nالرائحة:\n\nوردية منعشة، ناعمة ومريحة، تعطي إحساس نظافة وأنوثة طوال اليوم.\n\n  \n\nمميزات المنتج:\n\n• مناسبة للشعر بدون أن تسبب جفاف\n\n• مثالية لمناطق النبض (الرقبة، المعصم، خلف الأذن)\n\n• [لمسة مخملية](https://rubabutiq.com/%D9%84%D9%85%D8%B3%D8%A9-%D9%85%D8%AE%D9%85%D9%84%D9%8A%D8%A9-%D9%84%D9%84%D8%B4%D8%B9%D8%B1/p60875570) بقوام مخملي خفيف وسريع الامتصاص\n\n• رائحة ثابتة ولطيفة غير مزعجة\n\n• مناسبة للاستخدام اليومي\n\n  \n\nطريقة الاستخدام:\n\nضعي كمية خفيفة على اطراف الشعر بعد التصفيف أو على مناطق النبض حسب الرغبة، ويمكن إعادة الاستخدام خلال اليوم.\n\n  \n\nمناسب لـ:\n\nالاستعمال اليومي، بعد الاستحمام، أو قبل الخروج.\n\n  \n\nالتحذيرات :\n\nيستخدم بعد الحرارة .\n\nعند ملامسة العينين يغسل فورا بالماء .\n\nالسعر\n\n## 85\n\n99\n\n## 85\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![لمسة مخملية للشعر والجسم](https://cdn.salla.sa/vXVxZE/9e296e7d-1be2-44b5-9b21-90f87eda0feb-1000x750-K6PSBWvaQNvVSInJhfAAzPZzS6FZ10wDZgcOShoQ.jpg)\n\nلمسة مخملية للشعر والجسم\n\n#### 85\n\n99\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "لمسة مخملية للشعر ومناطق النبض بقوام خفيف ورائحة ورديه منعشه طوال اليوم",
+      "salesCountText": "تم شراؤه 4 مرات",
+      "categoryIds": [
+        "c1641589430",
+        "c1915393693",
+        "c306891615"
+      ],
+      "categories": [
+        "لونيسا LUNESSA",
+        "العناية بالجسم",
+        "العطور"
+      ],
+      "brand": "منتجات عناية لونيسا",
+      "brandId": "c1641589430",
+      "isOffer": true,
+      "isBundle": false,
+      "options": [
+        "وردية منعشة، ناعمة ومريحة، تعطي إحساس نظافة وأنوثة طوال اليوم."
+      ],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "573343574",
+      "name": "كريم اليدين بعامل الحماية من الشمس +SPF",
+      "url": "https://rubabutiq.com/%D9%88%D8%A7%D9%82%D9%8A-%D8%B4%D9%85%D8%B3-%D9%84%D9%84%D9%8A%D8%AF%D9%8A%D9%86/p573343574",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D9%88%D8%A7%D9%82%D9%8A-%D8%B4%D9%85%D8%B3-%D9%84%D9%84%D9%8A%D8%AF%D9%8A%D9%86/p573343574",
+      "price": 62.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/b1e59d77-6f5a-4bae-ba0a-88cba033f793-634.93840985442x1000-OOMYNDcAM5PA4BiP4BKuzBmVRacEJ2tBjQ1NjV9J.png",
+        "https://cdn.salla.sa/vXVxZE/2b2669d2-8640-4655-a6f8-037374a8a124-317.46920492721x500-OOMYNDcAM5PA4BiP4BKuzBmVRacEJ2tBjQ1NjV9J.png"
+      ],
+      "description": "وصف المنتج\n\nكريم يدين مرطب مع عامل حماية من الشمس SPF، بتركيبة خفيفة سريعة الامتصاص يمنحك ترطيب عميق وحماية يومية من أشعة الشمس الضارة UVA/UVB. يساعد على الحفاظ على نعومة اليدين وتوحيد لون البشرة وتقليل ظهور التصبغات الناتجة عن الشمس، مع ملمس مخملي غير دهني مناسب للاستخدام اليومي.\n\n  \n\n⸻\n\n  \n\nالمزايا\n\n• ترطيب يدوم لساعات مع إحساس ناعم وخفيف.\n\n• يحمي اليدين من أشعة الشمس بعامل حماية SPF.\n\n• يساعد على تقليل التصبغات وتوحيد لون البشرة.\n\n• سريع الامتصاص ولا يترك ملمس دهني.\n\n• مناسب لجميع أنواع البشرة، حتى الحساسة.\n\n  \n\n⸻\n\n  \n\nطريقة الاستخدام\n\n  \n\n1\\. ضعي كمية مناسبة على اليدين النظيفة.\n\n2\\. دلّكي بلطف حتى يتم الامتصاص بالكامل.\n\n3\\. يُستخدم يوميًا، ويُعاد تطبيقه بعد غسل اليدين أو التعرض للشمس.\n\n  \n\n⸻\n\n  \n\nالتحذيرات\n\n• للاستخدام الخارجي فقط.\n\n• تجنب ملامسة العينين.\n\n• يُحفظ بعيدًا عن متناول الأطفال.\n\n• في حال حدوث تهيج أو حساسية، يُوقف الاستخدام.\n\n• يُحفظ في مكان بارد وجاف بعيدًا عن أشعة الشمس المباشرة.\n\nالسعر\n\n## 53\n\n62\n\n## 62\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![كريم اليدين بعامل الحماية من الشمس +SPF](https://cdn.salla.sa/vXVxZE/b1e59d77-6f5a-4bae-ba0a-88cba033f793-634.93840985442x1000-OOMYNDcAM5PA4BiP4BKuzBmVRacEJ2tBjQ1NjV9J.png)\n\nكريم اليدين بعامل الحماية من الشمس +SPF\n\n#### 62\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "كريم لليدين بعامل حماية من الشمس",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1641589430",
+        "c1915393693"
+      ],
+      "categories": [
+        "لونيسا LUNESSA",
+        "العناية بالجسم"
+      ],
+      "brand": "منتجات عناية لونيسا",
+      "brandId": "c1641589430",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1184099075",
+      "name": "بكج عطور ميني",
+      "url": "https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-%D9%85%D9%8A%D9%86%D9%8A-%D9%85%D8%B3%D8%AA%D9%88%D8%AD%D8%A7%D8%A9/p1184099075",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D8%B7%D9%88%D8%B1-%D9%85%D9%8A%D9%86%D9%8A-%D9%85%D8%B3%D8%AA%D9%88%D8%AD%D8%A7%D8%A9/p1184099075",
+      "price": 96.0,
+      "regularPrice": 100.0,
+      "discountPercent": 4,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.files.salla.network/other/64357463/00065482-46b3-4dd7-b45c-80e49b39df1b-original.webp",
+        "https://cdn.files.salla.network/other/64357463/87ca30db-5e22-4231-aaa7-aa907f1d5245-original.webp"
+      ],
+      "description": "## مستوحاة من عطور عالميه\n\n#### 96\n\n100\n\n## 100\n\nمتوفر\n\nتم شراؤه 8 مرات\n\n9 عطور مستوحاة من عطور عالمية\n\n  \n\nعطور ميني مميزة تحتوي على 9 عطور ميني فاخرة مناسبة للهدايا والتوزيعات .\n\nخيار جميل لمن يبحث عن توزيعات عطرية أنيقة يمكن تنسيقها حسب الرغبة.\n\n  \n\nالعطور 10 مل\n\n  \n\nروائح نسائية\n\nرجالية\n\nمناسبة للجنسين\n\nالسعر\n\n## 96\n\n100\n\n## 100\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![بكج عطور ميني](https://cdn.files.salla.network/other/64357463/00065482-46b3-4dd7-b45c-80e49b39df1b-original.webp)\n\nبكج عطور ميني\n\n#### 100\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "عطور ميني مستوحاة من براندات عالمية تناسب جميع الاذواق والمناسبات",
+      "salesCountText": "",
+      "categoryIds": [
+        "c2004938488",
+        "c2029002834",
+        "c306891615"
+      ],
+      "categories": [
+        "عطور جيلان",
+        "عروض الشهر",
+        "العطور"
+      ],
+      "brand": "عطور JEYLAN",
+      "brandId": "c2004938488",
+      "isOffer": true,
+      "isBundle": true,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1346814082",
+      "name": "واقي شمس للوجه spf 50+",
+      "url": "https://rubabutiq.com/%D9%88%D8%A7%D9%82%D9%8A-%D8%B4%D9%85%D8%B3-%D9%84%D9%84%D9%88%D8%AC%D9%87-spf-50/p1346814082",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D9%88%D8%A7%D9%82%D9%8A-%D8%B4%D9%85%D8%B3-%D9%84%D9%84%D9%88%D8%AC%D9%87-spf-50/p1346814082",
+      "price": 81.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/70bb1946-dc95-4afb-8aac-d151c633c10a-640.85899971743x1000-cpB091hhb9rQZoOyp4RkjrqcLpIxQS4k8mB1b6qA.png",
+        "https://cdn.salla.sa/vXVxZE/f5f514b3-daf6-4623-b47d-48f4e4c06efb-320.42949985872x500-cpB091hhb9rQZoOyp4RkjrqcLpIxQS4k8mB1b6qA.png"
+      ],
+      "description": "واقي الشمس SPF 50+ حماية عالية\n\n  \n\nواقي الشمس من Lunessa يوفر حماية قوية للبشرة من أشعة الشمس الضارة UVA + UVB مع تركيبة خفيفة على البشرة .\n\n  \n\nتم تطويره بتركيبة مضادة للأكسدة تساعد على حماية البشرة من أضرار الشمس والعوامل البيئية، كما يساعد على تقليل اللمعان والحفاظ على مظهر بشرة ناعمة ومتوازنة طوال اليوم.\n\n  \n\nمناسب للاستخدام اليومي ويعمل بشكل مثالي تحت المكياج بفضل قوامه الخفيف وسرعة امتصاصه.\n\n  \n\nالمميزات\n\n• حماية عالية SPF 50+\n\n• حماية من أشعة UVA و UVB\n\n• تركيبة مضادة للأكسدة\n\n• مناسب للاستخدام اليومي\n\n• مناسب قبل المكياج\n\n  \n\nطريقة الاستخدام:\n\n  \n\nضعي كمية مناسبة من واقي الشمس على الوجه والرقبة قبل التعرض للشمس بـ 15 دقيقة.\n\nيعاد تطبيقه كل ساعتين أو بعد التعرق أو غسل الوجه للحفاظ على الحماية.\n\n  \n\nالسعر\n\n## 68\n\n81\n\n## 81\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![واقي شمس للوجه spf 50+](https://cdn.salla.sa/vXVxZE/70bb1946-dc95-4afb-8aac-d151c633c10a-640.85899971743x1000-cpB091hhb9rQZoOyp4RkjrqcLpIxQS4k8mB1b6qA.png)\n\nواقي شمس للوجه spf 50+\n\n#### 81\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "واقي الشمس SPF 50+ حماية عاليةواقي الشمس من Lunessa يوفر حماية قوية للبشرة من أشعة الشمس الضارة UVA + UVB مع تركيبة خفيفة على البشرة .تم تطو",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1641589430",
+        "c1915393693"
+      ],
+      "categories": [
+        "لونيسا LUNESSA",
+        "العناية بالجسم"
+      ],
+      "brand": "منتجات عناية لونيسا",
+      "brandId": "c1641589430",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "689020231",
+      "name": "مجموعة العناية برائحة ساكورا ديور",
+      "url": "https://rubabutiq.com/%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/p689020231",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/p689020231",
+      "price": 157.0,
+      "regularPrice": 239.0,
+      "discountPercent": 34,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.files.salla.network/other/64357463/ab7f409b-b04c-4251-8ef5-802f690f0cdc-original.webp"
+      ],
+      "description": "مجموعة عناية للجسم برائحة ساكورا ديور – من لونيسا\n\n  \n\nاستمتعي بروتين عناية متكامل للجسم برائحة ساكورا ديور الوردية المنعشة، يمنحك ترطيبًا عميقًا ونعومة فائقة مع عطر يدوم طوال اليوم.\n\nمجموعة مثالية للعناية اليومية وتفتيح ملمس البشرة وتعطيرها.\n\n  \n\nمحتويات المجموعة:\n\n  \n\n- [مقشر جسم 350 جرام](https://rubabutiq.com/%D9%85%D9%82%D8%B4%D8%B1-%D9%88%D9%85%D8%A8%D9%8A%D8%B6-%D9%84%D9%84%D8%AC%D8%B3%D9%85/p1435155154) لإزالة الجلد الميت وتنعيم البشرة\n- [كريم جسم مكثف 250 جرام](https://rubabutiq.com/%D9%83%D8%B1%D9%8A%D9%85-%D9%85%D8%B1%D8%B7%D8%A8-%D9%84%D9%84%D8%AC%D8%B3%D9%85/p1371012894) لترطيب عميق ولمسة مخملية\n- [عطر جسم 200 مل](https://rubabutiq.com/%D9%85%D8%B9%D8%B7%D8%B1-%D8%A7%D9%84%D8%AC%D8%B3%D9%85-%D9%84%D9%84%D9%86%D8%B3%D8%A7%D8%A1/p1726029028) برائحة وردية منعشة وثابتة\n- شاور جل 250 مل\n\n  \n\n  \n\nمميزات المجموعة:\n\n  \n\n- ترطيب وتنعيم للجسم\n- رائحة أنثوية منعشة تدوم\n- مناسبة لجميع أنواع البشرة\n- تكفي للاستخدام اليومي لمدة شهر\n\n  \n\n  \n\n  \n\nالسعر\n\n## 157\n\n239\n\n## 239\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![مجموعة العناية برائحة ساكورا ديور](https://cdn.files.salla.network/other/64357463/ab7f409b-b04c-4251-8ef5-802f690f0cdc-original.webp)\n\nمجموعة العناية برائحة ساكورا ديور\n\n#### 239\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "مجموعة عناية متكاملة للجسم برائحة ساكورا ديور من ربى بوتيك ، ترطيب عميق، نعومة فائقة، وعطر وردي منعش يدوم. مثالية للاستخدام اليومي",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1641589430",
+        "c1915393693",
+        "c123519033",
+        "c2029002834"
+      ],
+      "categories": [
+        "لونيسا LUNESSA",
+        "العناية بالجسم",
+        "بكجات",
+        "عروض الشهر"
+      ],
+      "brand": "منتجات عناية لونيسا",
+      "brandId": "c1641589430",
+      "isOffer": true,
+      "isBundle": true,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1425991113",
+      "name": "زبدة الجسم بزبدة الشيا والكاكاو",
+      "url": "https://rubabutiq.com/%D8%B2%D8%A8%D8%AF%D8%A9-%D8%AA%D8%B1%D8%B7%D9%8A%D8%A8/p1425991113",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B2%D8%A8%D8%AF%D8%A9-%D8%AA%D8%B1%D8%B7%D9%8A%D8%A8/p1425991113",
+      "price": 99.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/products/zVY7ygcQ3yPS3MwiI35aJLOVfMktmfWTK3UyVO5J.jpg"
+      ],
+      "description": "## ترطيب عميق\n\n#### 84\n\n99\n\n## 99\n\nمتوفر\n\nزبدة الجسم المرطبة العميقة\n\n  \n\nزبدة جسم غنية بتركيبة مركزة من زبدة الكاكاو، زبدة الشيا، لتمنح بشرتك ترطيبًا عميقًا يدوم طويلًا، مع تغذية تساعد على ترميم الجلد وتحسين ملمسه ودعم مرونة الجلد وتوحيد اللون .\n\n  \n\n  \n\nمناسبة للاستخدام اليومي، خاصة للمناطق الجافة مثل اليدين، المرفقين، الركبتين والجسم بالكامل\n\n  \n\nالفوائد:\n\n• ترطيب عميق يدوم لساعات\n\n• يساعد على ترميم الجلد الجاف والمتعب\n\n• يساعد على توحيد لون البشرة\n\n• يمنح البشرة ملمسًا ناعمًا ومظهرًا صحيًا\n\n  \n\nالمكونات الرئيسية:\n\n• زبدة الكاكاو\n\n• زبدة الشيا\n\n  \n\nطريقة الاستخدام:\n\nضعي كمية مناسبة من زبدة الجسم على بشرة نظيفة، ثم دلكيها بلطف حتى تمتص بالكامل.\n\nيُفضل استخدامها بعد الاستحمام أو بعد اللوشن لزيادة الترطيب.\n\nالسعر\n\n## 84\n\n99\n\n## 99\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![زبدة الجسم بزبدة الشيا والكاكاو](https://cdn.salla.sa/vXVxZE/products/zVY7ygcQ3yPS3MwiI35aJLOVfMktmfWTK3UyVO5J.jpg)\n\nزبدة الجسم بزبدة الشيا والكاكاو\n\n#### 99\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "زبدة جسم مرطبة تحتوي على زبدة الشيا وزبدة الكاكاو مع حمض الهيالورونيك لترطيب عميق وتغذية البشرة الجافة، تساعد على ترميم الجلد",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1889637054",
+        "c1096201511",
+        "c1915393693"
+      ],
+      "categories": [
+        "حنا لها",
+        "العناية بالشعر والجسم",
+        "العناية بالجسم"
+      ],
+      "brand": "حنا لها",
+      "brandId": "c1889637054",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "583522322",
+      "name": "بودرة الجسم",
+      "url": "https://rubabutiq.com/%D8%A8%D9%88%D8%AF%D8%B1%D8%A9-%D8%AC%D8%B3%D9%85-%D9%85%D8%B9%D8%B7%D8%B1%D8%A9/p583522322",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%A8%D9%88%D8%AF%D8%B1%D8%A9-%D8%AC%D8%B3%D9%85-%D9%85%D8%B9%D8%B7%D8%B1%D8%A9/p583522322",
+      "price": 88.99,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/1041ace7-b164-4e1d-8680-a2abe8cbca95-746.66666666667x1000-fuCCDHCItWZEAZ64pzNznDmaD0sjfmas1GMrLGYN.jpg",
+        "https://cdn.salla.sa/vXVxZE/ab618bc1-707d-4838-9d57-46cfcf0c8732-373.33333333333x500-fuCCDHCItWZEAZ64pzNznDmaD0sjfmas1GMrLGYN.jpg"
+      ],
+      "description": "بودرة جسم ناعمة تمنح بشرتك لمسة مخملية ورائحة أنثوية تدوم لساعات. تساعد على امتصاص الرطوبة وتترك البشرة ناعمة ومنتعشة طوال اليوم، لتكمل روتين العناية بالجسم وتعزز ثبات العطر على البشرة.\n\n  \n\nوصف الرائحة\n\nرائحة أنثوية ناعمة مستوحاة من الزيوت العطرية الفاخرة، تبدأ بنفحات منعشة وخفيفة، ثم تتحول إلى قلب زهري أنيق يضيف إحساسًا بالنظافة والانتعاش .\n\n  \n\nطريقة الاستخدام\n\nبعد الاستحمام، ضعي اللوشن أو الزيت المرطب على الجسم واتركيه يمتص قليلًا، ثم وزعي كمية خفيفة من بودرة الجسم على المناطق المرغوبة مثل الرقبة، الصدر، والذراعين. تساعد هذه الخطوة على تثبيت الرائحة وإعطاء البشرة ملمسًا حريريًا يدوم طوال اليوم\n\nالمرفقات\n\nإضافة ملاحظة\n\nالسعر\n\n## 75\n\n88.99\n\n## 88.99\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![بودرة الجسم](https://cdn.salla.sa/vXVxZE/1041ace7-b164-4e1d-8680-a2abe8cbca95-746.66666666667x1000-fuCCDHCItWZEAZ64pzNznDmaD0sjfmas1GMrLGYN.jpg)\n\nبودرة الجسم\n\n#### 88.99\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "بودرة جسم معطرة تمنح بشرتك نعومة ولمسة مخملية مع رائحة انثويه تدوم لساعات .",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1889637054",
+        "c1096201511",
+        "c1915393693"
+      ],
+      "categories": [
+        "حنا لها",
+        "العناية بالشعر والجسم",
+        "العناية بالجسم"
+      ],
+      "brand": "حنا لها",
+      "brandId": "c1889637054",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "719323354",
+      "name": "عينات مجموعة السدر للجسم",
+      "url": "https://rubabutiq.com/%D8%B9%D9%8A%D9%86%D8%A7%D8%AA-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D8%AF%D8%B1-%D9%84%D9%84%D8%AC%D8%B3%D9%85/p719323354",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D9%8A%D9%86%D8%A7%D8%AA-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D8%AF%D8%B1-%D9%84%D9%84%D8%AC%D8%B3%D9%85/p719323354",
+      "price": 59.0,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.salla.sa/vXVxZE/908b6fd0-bf2c-4587-8be4-38c42571c92a-666.93037974684x1000-OYlbms7bjY9SEq2t9aoW3XbFW8ZJsRTsvxJXHAqX.jpg",
+        "https://cdn.salla.sa/vXVxZE/10078ab1-3842-40e2-b7ac-1f0da77ec5db-333.46518987342x500-OYlbms7bjY9SEq2t9aoW3XbFW8ZJsRTsvxJXHAqX.jpg"
+      ],
+      "description": "مجموعة عينات فاخرة من منتجات الجسم مستخلصة من السدر الطبيعي، تمنحك تجربة عناية متكاملة للبشرة .\n\nتحتوي المجموعة على أربع عينات تساعدك على تجربة المنتجات في تنظيف البشرة، تقشيرها وترطيبها .\n\n  \n\nالسدر معروف بخصائصه المغذية والمهدئة للبشرة، مما يجعله خيارًا مثاليًا للعناية اليومية والحصول على بشرة ناعمة وصحية.\n\n  \n\nالمجموعة تحتوي على:\n\n  \n\n• سائل استحمام بالسدر\n\n• مقشر جسم بالسدر\n\n• كريم جسم بالسدر\n\n• بودرة جسم معطرة\n\n  \n\nمثالية للتجربة قبل شراء الحجم الكامل أو للسفر.\n\n  \n\nالسعر\n\n## 30\n\n59\n\n## 59\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![عينات مجموعة السدر للجسم](https://cdn.salla.sa/vXVxZE/908b6fd0-bf2c-4587-8be4-38c42571c92a-666.93037974684x1000-OYlbms7bjY9SEq2t9aoW3XbFW8ZJsRTsvxJXHAqX.jpg)\n\nعينات مجموعة السدر للجسم\n\n#### 59\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "مجموعة عينات فاخرة من منتجات الجسم مستخلصة من السدر الطبيعي، تمنحك تجربة عناية متكاملة للبشرة .تحتوي المجموعة على أربع عينات تساعدك على تجربة المنتجات في تنظيف",
+      "salesCountText": "",
+      "categoryIds": [
+        "c1889637054",
+        "c1096201511",
+        "c123519033"
+      ],
+      "categories": [
+        "حنا لها",
+        "العناية بالشعر والجسم",
+        "بكجات"
+      ],
+      "brand": "حنا لها",
+      "brandId": "c1889637054",
+      "isOffer": false,
+      "isBundle": true,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "1733955567",
+      "name": "عناية اليد والاظافر",
+      "url": "https://rubabutiq.com/%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D8%AF%D9%8A%D9%86/p1733955567",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D8%AF%D9%8A%D9%86/p1733955567",
+      "price": 79.0,
+      "regularPrice": 93.0,
+      "discountPercent": 15,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.files.salla.network/products/64357463/24f9f5d4-ff81-4565-974d-c74c85b91f58-original.webp"
+      ],
+      "description": "اختيار يجمع العناية باليدين والأظافر :\n\nكريم اليدين SPF+30\n\nيرطب اليدين ويساعد على حمايتهما من اضرار اشعة الشمس ويساعد على توحيد مفاصل اليد .\n\nمع مقوي ومرمم الاظافر الزيتي الذي يساعد على تقوية وترميم الاظفرمن التشققات ومنع تكسره وترميم جلد حول الاظفر\n\nالسعر\n\n## 79\n\n93\n\n## 93\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![عناية اليد والاظافر](https://cdn.files.salla.network/products/64357463/24f9f5d4-ff81-4565-974d-c74c85b91f58-original.webp)\n\nعناية اليد والاظافر\n\n#### 93\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "كريم واقي من الشمس ومرمم الاظافر عناية متكاملة للحفاظ على مظهر اليدين بشكل صحي وجميل",
+      "salesCountText": "",
+      "categoryIds": [
+        "c2029002834"
+      ],
+      "categories": [
+        "عروض الشهر"
+      ],
+      "brand": "",
+      "brandId": "",
+      "isOffer": true,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "412882",
+      "name": "عبق نجد",
+      "url": "https://rubabutiq.com/%D8%B9%D8%A8%D9%82-%D9%86%D8%AC%D8%AF/p412882",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D8%A8%D9%82-%D9%86%D8%AC%D8%AF/p412882",
+      "price": 95.0,
+      "regularPrice": 153.0,
+      "discountPercent": 38,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.files.salla.network/other/64357463/2c734ed7-28e7-4a69-83fd-c4a68361f681-original.webp"
+      ],
+      "description": "## ثنائي عطري لشعر يفوح حضورا\n\n#### 95\n\n153\n\n## 153\n\nمتوفر\n\n  \n\n  \n\nثنائي عطري صمم ليمنح شعرك اللمسة الاخيره التي تكمل اطلالتك : لمسة مخملية لاطراف الشعر ومناطق النبض بالجسم برائحة\n\n  \n\nفرمونيه وعطر الشعر المستوحى من قيرلان برائحة بودريه انثويه\n\nالسعر\n\n## 95\n\n153\n\n## 153\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![عبق نجد](https://cdn.files.salla.network/other/64357463/2c734ed7-28e7-4a69-83fd-c4a68361f681-original.webp)\n\nعبق نجد\n\n#### 153\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "ثنائي عطري فاخر للشعر يجمع بين لمسة مخملية وعطر الشعر ليمنح شعرك نعومة ورائحة انثويه تدوم",
+      "salesCountText": "",
+      "categoryIds": [
+        "c2029002834",
+        "c306891615"
+      ],
+      "categories": [
+        "عروض الشهر",
+        "العطور"
+      ],
+      "brand": "",
+      "brandId": "",
+      "isOffer": true,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "173167725",
+      "name": "مجموعة تيليا للعناية العميقة",
+      "url": "https://rubabutiq.com/%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%AA%D9%8A%D9%84%D9%8A%D8%A7-%D9%84%D9%84%D8%AA%D9%81%D8%AA%D9%8A%D8%AD/p173167725",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%AA%D9%8A%D9%84%D9%8A%D8%A7-%D9%84%D9%84%D8%AA%D9%81%D8%AA%D9%8A%D8%AD/p173167725",
+      "price": 224.0,
+      "regularPrice": 280.0,
+      "discountPercent": 20,
+      "currency": "SAR",
+      "inStock": true,
+      "images": [
+        "https://cdn.files.salla.network/other/64357463/df5d6385-1001-49bf-afc1-d87ac33f0866-original.webp"
+      ],
+      "description": "## روتين متكامل\n\n#### 224\n\n280\n\n## 280\n\nمتوفر\n\nمجموعة تيليا للعناية بالجسم :\n\nروتين عناية متكامل يجمع لك خطوات التنظيف والتقشير والترطيب في مجموعة واحدة , ويساعد على تفتيح مظهر البشرة وتوحيد لونها ليمنحها نعومة و إشراقة وانتعاشا مع رائحة تيليا المميزه\n\n  \n\nتحتوي المجموعة على :\n\n- سائل استحمام\n- مقشر جسم\n- كريم جسم\n- زبدة جسم\n- بودرة للجسم\n\nالسعر\n\n## 224\n\n280\n\n## 280\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![مجموعة تيليا للعناية العميقة](https://cdn.files.salla.network/other/64357463/df5d6385-1001-49bf-afc1-d87ac33f0866-original.webp)\n\nمجموعة تيليا للعناية العميقة\n\n#### 280\n\n[تواصل معنا](https://wa.me/966536992004)",
+      "shortDescription": "مجموعة تيليا للعناية بالجسم, روتين متكامل يمنحك النظافة والنعومة",
+      "salesCountText": "",
+      "categoryIds": [
+        "c2029002834"
+      ],
+      "categories": [
+        "عروض الشهر"
+      ],
+      "brand": "",
+      "brandId": "",
+      "isOffer": true,
+      "isBundle": true,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    },
+    {
+      "id": "107151351",
+      "name": "طلبية خاصة متجر جديد",
+      "url": "https://rubabutiq.com/%D8%B7%D9%84%D8%A8%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%85%D8%AA%D8%AC%D8%B1-%D8%AC%D8%AF%D9%8A%D8%AF/p107151351",
+      "sallaUrl": "https://salla.sa/rubabutiq/%D8%B7%D9%84%D8%A8%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%85%D8%AA%D8%AC%D8%B1-%D8%AC%D8%AF%D9%8A%D8%AF/p107151351",
+      "price": 531.55,
+      "regularPrice": null,
+      "discountPercent": null,
+      "currency": "SAR",
+      "inStock": false,
+      "images": [
+        "https://cdn.assets.salla.network/prod/stores/themes/default/assets/images/placeholder.png"
+      ],
+      "description": "السعر\n\n## 0\n\n531.55\n\n## 531.55\n\n- تقييمات المنتج\n\nتقييمات المنتج\n\n![طلبية خاصة متجر جديد](https://cdn.assets.salla.network/prod/stores/themes/default/assets/images/placeholder.png)\n\nطلبية خاصة متجر جديد\n\n#### 531.55\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)",
+      "shortDescription": "ربى بوتيك متجر يضم براندات مختارة بجودة عاليه من العطور و العنايه بالجسم ومنتجات الشعر",
+      "salesCountText": "",
+      "categoryIds": [],
+      "categories": [],
+      "brand": "",
+      "brandId": "",
+      "isOffer": false,
+      "isBundle": false,
+      "options": [],
+      "sku": "",
+      "rating": null,
+      "reviewCount": 0
+    }
+  ],
+  "failedProducts": [],
+  "policies": {
+    "about": {
+      "title": "من نحن",
+      "url": "https://rubabutiq.com/about-us/page-663136469",
+      "content": "بدأت من شغف بالجمال , وكبرت لتصبح وجهة تجمع لك العناية والعطور في مكان واحد .\n\nفي ربى بوتيك نختار منتجاتنا بعناية ونحرص على تقديم منتجات موثوقة ومصرح بها , وجودة تستحق ان تكون جزءا من روتينك اليومي .\n\nهنا ستجدين تشكيلة من منتجات العناية بالشعر والجسم الى جانب العطور المركبة والمستوحاة .\n\n  \n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)"
+    },
+    "storePolicy": {
+      "title": "سياسة البوتيك",
+      "url": "https://rubabutiq.com/store-policy/page-1268792282",
+      "content": "- الطلبات والدفع\n\n  \n\nجميع الطلبات تتم عبر المتجر الإلكتروني، مع توفر وسائل دفع متعددة حسب المتاح وقت الطلب، وقد تشمل الدفع الإلكتروني أو التقسيط.\n\n  \n\n- الشحن والتوصيل\n\n  \n\nيتم تجهيز الطلبات بعناية وشحنها داخل المملكة العربية السعودية. مدة التوصيل تختلف حسب المدينة وشركة الشحن، ولا نتحمل مسؤولية التأخير الناتج عن شركة الشحن.\n\n  \n\n- الاستبدال والاسترجاع\n\n  \n\nنظرًا لطبيعة المنتجات، لا يمكن استبدال أو استرجاع المنتجات المستخدمة أو المفتوحة.\n\nفي حال وصول المنتج تالفًا أو بخطأ، يرجى التواصل معنا خلال 48 ساعة من الاستلام مع إرفاق صور واضحة.\n\n  \n\n- الحساسية والمسؤولية\n\n  \n\nنوصي باختبار المنتج على جزء صغير من الجلد قبل الاستخدام الكامل. ربى بوتيك غير مسؤول عن أي تحسس ناتج عن سوء الاستخدام أو عدم قراءة المكونات.\n\n  \n\n- التواصل وخدمة العملاء\n\n  \n\nلأي استفسار أو مشكلة، يمكن التواصل معنا عبر وسائل التواصل المتاحة في المتجر، وسيتم الرد في أقرب وقت ممكن.\n\n  \n\n- حقوق الملكية\n\n  \n\nجميع المحتويات، الصور، والتصاميم المعروضة في ربى بوتيك محفوظة ولا يجوز استخدامها أو نسخها دون إذن مسبق.\n\n[تواصل معنا](https://wa.me/966536992004)"
+    },
+    "shipping": {
+      "title": "سياسة الشحن والتوصيل",
+      "url": "https://rubabutiq.com/shipping-policy/page-630020827",
+      "content": "سياسة الشحن والتوصيل – Ruba boutique\n\n  \n\nنحرص على تقديم تجربة تسوّق موثوقة وسلسة، ونسعى دائمًا لشحن طلباتك بأسرع وقت ممكن. نرجو الاطلاع على سياسة الشحن التالية لتكون تجربتك معنا واضحة من البداية وحتى وصول الشحنةإليك.\n\n  \n\n⸻\n\n  \n\nطرق الشحن ومعالجة الطلبات\n\n•بعد تسجيل الطلب، يبقى قيد المراجعة لمدة تصل إلى 24 ساعة قبل تأكيده وشحنه. هذه المدة لا تُحتسب من وقت التوصيل.\n\n•الطلبات المسجلة في نهاية الأسبوع (الخميس أو الجمعة) تُراجع وتُجهّز مساء يوم السبت.\n\n  \n\n⸻\n\n  \n\nمدة التوصيل\n\n•داخل المملكة العربية السعودية:\n\nيتم التوصيل خلال 5 إلى 7 أيام عمل في الحالات العادية، وقد تمتد إلى 7 – 10 أيام خلال مواسم العروض أو فترات الضغط.\n\n•لدول الخليج:\n\nيتم التوصيل خلال 8 إلى 12 يوم عمل، وقد تمتد إلى 15 – 20 يومًا خلال الفترات المزدحمة.\n\n  \n\n⸻\n\n  \n\nتتبع الطلب\n\n•بعد شحن الطلب، يتم إرسال رسالة نصية من منصة Salla تحتوي على رابط تتبع مباشر.\n\n•نرجو متابعة حالة الشحنة أولًا بأول عبر الرابط لضمان استلامها في الوقت المناسب.\n\n  \n\n⸻\n\n  \n\nفي حال وجود أي تأخير أو استفسار، يسعدنا تواصلك عبر خدمة العملاء، وسنكون دائمًا على استعداد لخدمتك.\n\n  \n\nشكرًا لاختيارك، ونتمنى لك تجربة عناية ترضيك وتشبِهك.\n\n[تواصل معنا](https://wa.me/966536992004)\n\n- [عطور JEYLAN](https://rubabutiq.com/%D8%B9%D8%B7%D9%88%D8%B1-jeylan/c2004938488)\n- [بكجات](https://rubabutiq.com/%D8%A8%D9%83%D8%AC%D8%A7%D8%AA/c123519033)\n- [العناية بالشعر والجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1096201511)\n  - [حنا لها](https://rubabutiq.com/%D8%AD%D9%86%D8%A7-%D9%84%D9%87%D8%A7/c1889637054)\n- [العناية بالجسم](https://rubabutiq.com/%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D8%B3%D9%85/c1915393693)\n  - [لونيسا LUNESSA](https://rubabutiq.com/%D9%84%D9%88%D9%86%D9%8A%D8%B3%D8%A7-lunessa/c1641589430)\n  - [سولفي SULVEE](https://rubabutiq.com/%D8%B3%D9%88%D9%84%D9%81%D9%8A-sulvee/c691279538)\n- [عروض الشهر](https://rubabutiq.com/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D9%87%D8%B1/c2029002834)\n- [الماركات التجارية](https://rubabutiq.com/brands)"
+    },
+    "returns": {
+      "title": "سياسة الاسترجاع والاستبدال",
+      "url": "https://rubabutiq.com/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%AC%D8%A7%D8%B9-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A8%D8%AF%D8%A7%D9%84/page-593924019",
+      "content": "سياسة الاسترجاع والاستبدال – متجر Ruba boutique\n\n  \n\nامتثالًا لأنظمة وزارة التجارة وحمايةً لحقوق العميل، نوضح لكم سياسة الاسترجاع والاستبدال التالية:\n\n  \n\nيحق للعميل:\n\n  \n\nاسترجاع كامل المبلغ المدفوع إذا كان المنتج تالفًا أو مختلفًا عن الوصف المعروض في المتجر.\n\n  \n\nاستبدال المنتج في حال وجود عيب مصنعي أو خلل في الجودة.\n\n  \n\nاسترجاع المبلغ إلى نفس وسيلة الدفع المستخدمة بعد قبول الطلب وخلال مدة لا تتجاوز 14 يوم عمل.\n\n  \n\nلا يمكن الاسترجاع أو الاستبدال في الحالات التالية:\n\n  \n\nإذا تم استخدام المنتج أو فتحه، ما لم يكن به خلل.\n\n  \n\nالمنتجات المصنوعة حسب الطلب أو الشخصية (مثل المطبوعات الخاصة).\n\n  \n\nمرور أكثر من 7 أيام على استلام المنتج.\n\n  \n\nإذا لم يكن المنتج في حالته الأصلية (غير مستخدم، مع الغلاف الأصلي، والفاتورة).\n\n  \n\nشروط إعادة المنتج:\n\n  \n\nيجب إعادة المنتج في تغليفه الأصلي وبنفس حالته عند الاستلام.\n\n  \n\nيتحمل العميل تكلفة الشحن والإرجاع إلا في حال كان الخطأ من المتجر (منتج خاطئ أو تالف).\n\n  \n\nيجب التنسيق مع خدمة العملاء قبل الشحن.\n\n  \n\nخطوات طلب الاسترجاع أو الاستبدال:\n\n  \n\nالتواصل مع خدمة العملاء عبر الوتساب اسفل المتجر .\n\n  \n\nإرسال صورة واضحة للمنتج وسبب الاسترجاع.\n\n  \n\nسيتم تقييم الطلب وإبلاغك بحالة الموافقة خلال 2-3 أيام عمل.\n\n[تواصل معنا](https://wa.me/966536992004)"
+    }
+  },
+  "faqs": [
+    {
+      "question": "هل المنتجات تناسب جميع الأشخاص ؟",
+      "answer": "كل منتج موضح استخدامه ومكوناته، وننصح دائماً بالاطلاع عليها واختبار الحساسية عند الحاجة."
+    },
+    {
+      "question": "ابي روتين للجسم، وش المنتجات الأساسية ؟",
+      "answer": "ابدأي بالشاور جل للتنظيف، استخدمي المقشر المناسب مرتين إلى ثلاث بالأسبوع وبعد الاستحمام رطبي بكريم جسم، ونصيحتي لا تستغني عن زبدة الجسم!"
+    },
+    {
+      "question": "لو ميزانيتي محدودة وأبي منتجات عناية كيف أختار ؟",
+      "answer": "أنصحك بالمقشر المناسب لك من أي مجموعة وزبدة الجسم من تيليا لأنها تساعد على التوحيد والترطيب."
+    },
+    {
+      "question": "متى توصلني الشحنة بعد إتمام الطلب ؟",
+      "answer": "حسب شركة الشحن: في الرياض مندوب خاص خلال 24 ساعة، أو أرامكس من 3-7 أيام لجميع مناطق المملكة."
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "viewports": {
+    "iPhone_14": {
+      "home": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 4171,
+        "imgTotal": 48,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "products": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2636,
+        "imgTotal": 28,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "category_perfumes": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2106,
+        "imgTotal": 29,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "brands": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2233,
+        "imgTotal": 36,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "offers": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2114,
+        "imgTotal": 22,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "product_detail": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2974,
+        "imgTotal": 13,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "about": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2347,
+        "imgTotal": 3,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "contact": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 1578,
+        "imgTotal": 2,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "policy_returns": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2138,
+        "imgTotal": 2,
+        "imgBrokenCount": 0,
+        "passed": true
+      }
+    },
+    "Android_Pixel": {
+      "home": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 4171,
+        "imgTotal": 48,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "products": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2636,
+        "imgTotal": 28,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "category_perfumes": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2106,
+        "imgTotal": 29,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "brands": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2233,
+        "imgTotal": 36,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "offers": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2114,
+        "imgTotal": 22,
+        "imgBrokenCount": 0,
+        "passed": true
+      }
+    },
+    "Tablet_iPad": {
+      "home": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 4271,
+        "imgTotal": 48,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "products": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2736,
+        "imgTotal": 28,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "category_perfumes": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2206,
+        "imgTotal": 29,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "brands": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2333,
+        "imgTotal": 36,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "offers": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2214,
+        "imgTotal": 22,
+        "imgBrokenCount": 0,
+        "passed": true
+      }
+    },
+    "Desktop_1440": {
+      "home": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 4345,
+        "imgTotal": 48,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "products": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2810,
+        "imgTotal": 28,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "category_perfumes": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2280,
+        "imgTotal": 29,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "brands": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2407,
+        "imgTotal": 36,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "offers": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2288,
+        "imgTotal": 22,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "product_detail": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 3148,
+        "imgTotal": 13,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "about": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2521,
+        "imgTotal": 3,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "contact": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 1752,
+        "imgTotal": 2,
+        "imgBrokenCount": 0,
+        "passed": true
+      },
+      "policy_returns": {
+        "dir": "rtl",
+        "overflow": false,
+        "textLen": 2312,
+        "imgTotal": 2,
+        "imgBrokenCount": 0,
+        "passed": true
+      }
+    }
+  },
+  "functional": {
+    "search_live_results": true,
+    "official_salla_link_valid": true,
+    "cart_drawer_opens": true,
+    "drawer_auto_closes_on_nav": true,
+    "sort_price_asc_first": "مقوي للأظافر ـ تقوية وترميم الأظافر من lunessa",
+    "wishlist_toggle_works": true
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "summary": {
+    "viewportRouteChecksPassed": "28/28",
+    "functionalChecksPassed": "6/6",
+    "consoleErrorCount": 0,
+    "pageErrorCount": 0,
+    "overallStatus": "PASS"
+  }
+}
