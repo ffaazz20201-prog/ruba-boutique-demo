@@ -4,18 +4,21 @@
   --font-sans: "IBM Plex Sans Arabic", "Tajawal", system-ui, -apple-system, sans-serif;
   --font-display: "Tajawal", "IBM Plex Sans Arabic", sans-serif;
   --font-serif: "Amiri", Georgia, serif;
+  --font-en-serif: "Cormorant Garamond", Georgia, serif;
 
-  --color-obsidian: #11100F;
-  --color-charcoal: #1D1B19;
-  --color-cream: #FAF7F2;
-  --color-sand: #F2ECE2;
-  --color-gold: #C5A065;
-  --color-gold-light: #DFC291;
-  --color-gold-dark: #946F39;
-  --color-blush: #EADCE3;
-  --color-blush-deep: #C9A9B8;
-  --color-ink: #1F1B18;
-  --color-taupe: #6E655D;
+  /* Warm Quiet-Luxury Ivory, Travertine, Espresso Mocha & Brushed Gold */
+  --color-ivory: #F8F3EB;
+  --color-cream: #FBF8F3;
+  --color-sand: #EDE4D6;
+  --color-mocha: #3B2E26;
+  --color-espresso: #2A1F18;
+  --color-gold: #B08D57;
+  --color-gold-light: #D8BC8A;
+  --color-gold-dark: #8C6A37;
+  --color-blush: #E9D6DC;
+  --color-rose: #A66E7A;
+  --color-ink: #2A1F18;
+  --color-taupe: #726356;
 }
 
 @layer base {
@@ -23,7 +26,7 @@
     direction: rtl;
     scroll-behavior: smooth;
     font-family: var(--font-sans);
-    background-color: var(--color-cream);
+    background-color: var(--color-ivory);
     color: var(--color-ink);
     overflow-x: clip;
   }
@@ -31,6 +34,7 @@
   body {
     overflow-x: clip;
     max-width: 100vw;
+    background-color: var(--color-ivory);
   }
 
   h1, h2, h3, h4 {
@@ -42,33 +46,37 @@
   font-family: var(--font-serif);
 }
 
+.font-en-serif {
+  font-family: var(--font-en-serif);
+}
+
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
 
 /* Luxury Scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 7px;
+  height: 7px;
 }
 ::-webkit-scrollbar-track {
-  background: #F2ECE2;
+  background: #F4EDE2;
 }
 ::-webkit-scrollbar-thumb {
-  background: #C9BBA8;
+  background: #CFC1AD;
   border-radius: 999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #C5A065;
+  background: #B08D57;
 }
 
-/* Cinematic Ken Burns Hero Zoom */
+/* Cinematic Ken Burns Slow Zoom */
 @keyframes kenBurns {
   0% {
     transform: scale(1.0) translate3d(0, 0, 0);
   }
   100% {
-    transform: scale(1.11) translate3d(-1.5%, -1%, 0);
+    transform: scale(1.09) translate3d(-1.2%, -0.8%, 0);
   }
 }
 
@@ -76,7 +84,7 @@
   animation: kenBurns 14s ease-out forwards;
 }
 
-/* Smooth Fade-Up Entrance */
+/* Smooth Editorial Fade-Up */
 @keyframes fadeUp {
   from {
     opacity: 0;
@@ -90,6 +98,21 @@
 
 .animate-fade-up {
   animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Intro Splash Hairline Progress */
+@keyframes loaderBar {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.animate-loader-bar {
+  width: 65%;
+  animation: loaderBar 1.15s cubic-bezier(0.4, 0, 0.2, 1) infinite;
 }
 
 /* Hero Slide Progress Bar */
@@ -107,7 +130,7 @@
   animation: progressFill 7s linear forwards;
 }
 
-/* Seamless Luxury Marquee (LTR track inside RTL container for consistent CSS transform) */
+/* Seamless Marquee Ticker */
 @keyframes marqueeScroll {
   0% {
     transform: translateX(0);
@@ -120,20 +143,27 @@
 .animate-marquee {
   display: flex;
   width: max-content;
-  animation: marqueeScroll 32s linear infinite;
+  animation: marqueeScroll 30s linear infinite;
 }
 
-.marquee-wrap:hover .animate-marquee {
+.animate-marquee-fast {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 24s linear infinite;
+}
+
+.marquee-wrap:hover .animate-marquee,
+.marquee-wrap:hover .animate-marquee-fast {
   animation-play-state: paused;
 }
 
-/* Gentle Float for Luxury Spotlight Cards */
+/* Gentle Float — pauses smoothly on hover for effortless clicking */
 @keyframes floatSlow {
   0%, 100% {
     transform: translateY(0px);
   }
   50% {
-    transform: translateY(-6px);
+    transform: translateY(-5px);
   }
 }
 
@@ -141,7 +171,10 @@
   animation: floatSlow 5.5s ease-in-out infinite;
 }
 
-/* Hide scrollbars on horizontal carousels & chip strips */
+.animate-float-slow:hover {
+  animation-play-state: paused;
+}
+
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
@@ -153,9 +186,11 @@
 @media (prefers-reduced-motion: reduce) {
   .animate-ken-burns,
   .animate-marquee,
+  .animate-marquee-fast,
   .animate-float-slow,
   .animate-fade-up,
-  .animate-progress-fill {
+  .animate-progress-fill,
+  .animate-loader-bar {
     animation: none !important;
   }
 }

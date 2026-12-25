@@ -14,7 +14,7 @@ export const Footer: React.FC = () => {
   const { navigate } = useStore();
 
   return (
-    <footer className="bg-[#141312] text-[#E8E0D5] border-t border-[#B8925A]/25 mt-20">
+    <footer className="bg-[#2A1F18] text-[#EFE6DA] border-t border-[#B08D57]/25 mt-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-14 pb-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand Column */}
@@ -23,22 +23,22 @@ export const Footer: React.FC = () => {
               <img
                 src={STORE_INFO.logo}
                 alt={STORE_INFO.fullTitle}
-                className="w-12 h-12 rounded-full object-cover border border-[#B8925A]/50"
+                className="w-12 h-12 rounded-full object-cover border border-[#B08D57]/60"
               />
               <div>
-                <div className="text-lg font-extrabold text-white">{STORE_INFO.arabicName}</div>
-                <div className="text-[11px] tracking-[0.2em] uppercase text-[#D4B584]">
-                  {STORE_INFO.name}
+                <div className="font-en-serif text-xl tracking-[0.2em] uppercase text-white">
+                  RUBA BOUTIQUE
                 </div>
+                <div className="text-xs text-[#D8BC8A] font-medium">بوتيك ربى • السعودية</div>
               </div>
             </div>
-            <p className="text-sm leading-7 text-[#B8AFA4]">{STORE_INFO.tagline}</p>
+            <p className="text-sm leading-7 text-[#CFC2B4]">{STORE_INFO.tagline}</p>
             <div className="flex items-center gap-2.5 pt-1">
               <a
                 href={STORE_INFO.contact.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2.5 rounded-xl bg-white/5 border border-white/10 hover:border-[#B8925A] hover:text-[#D4B584] transition-colors"
+                className="p-2.5 rounded-full bg-white/8 border border-white/12 hover:border-[#D8BC8A] hover:text-[#D8BC8A] transition-colors"
                 aria-label="واتساب"
               >
                 <MessageCircle className="w-4 h-4" />
@@ -47,7 +47,7 @@ export const Footer: React.FC = () => {
                 href={STORE_INFO.contact.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2.5 rounded-xl bg-white/5 border border-white/10 hover:border-[#B8925A] hover:text-[#D4B584] transition-colors"
+                className="p-2.5 rounded-full bg-white/8 border border-white/12 hover:border-[#D8BC8A] hover:text-[#D8BC8A] transition-colors"
                 aria-label="إنستغرام"
               >
                 <Instagram className="w-4 h-4" />
@@ -56,7 +56,7 @@ export const Footer: React.FC = () => {
                 href={STORE_INFO.contact.tiktok}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-3 py-2 rounded-xl bg-white/5 border border-white/10 hover:border-[#B8925A] hover:text-[#D4B584] transition-colors text-xs font-semibold"
+                className="px-3.5 py-2 rounded-full bg-white/8 border border-white/12 hover:border-[#D8BC8A] hover:text-[#D8BC8A] transition-colors text-xs font-semibold"
                 aria-label="تيك توك"
               >
                 TikTok
@@ -66,8 +66,8 @@ export const Footer: React.FC = () => {
 
           {/* Categories & Brands */}
           <div className="space-y-3">
-            <h3 className="text-sm font-bold text-[#D4B584]">الأقسام والمجموعات</h3>
-            <ul className="space-y-2 text-sm text-[#C7BFB5]">
+            <h3 className="text-sm font-bold text-[#D8BC8A]">الأقسام والمجموعات</h3>
+            <ul className="space-y-2 text-sm text-[#D8CDBE]">
               {MAIN_CATEGORIES.map((c) => (
                 <li key={c.id}>
                   <button
@@ -95,8 +95,8 @@ export const Footer: React.FC = () => {
 
           {/* Policies & Info */}
           <div className="space-y-3">
-            <h3 className="text-sm font-bold text-[#D4B584]">روابط مهمة والسياسات</h3>
-            <ul className="space-y-2 text-sm text-[#C7BFB5]">
+            <h3 className="text-sm font-bold text-[#D8BC8A]">روابط مهمة والسياسات</h3>
+            <ul className="space-y-2 text-sm text-[#D8CDBE]">
               <li>
                 <button
                   type="button"
@@ -147,29 +147,29 @@ export const Footer: React.FC = () => {
 
           {/* Contact & Official Link */}
           <div className="space-y-3">
-            <h3 className="text-sm font-bold text-[#D4B584]">التواصل والمتجر الرسمي</h3>
-            <div className="space-y-2.5 text-sm text-[#C7BFB5]">
+            <h3 className="text-sm font-bold text-[#D8BC8A]">التواصل والمتجر الرسمي</h3>
+            <div className="space-y-2.5 text-sm text-[#D8CDBE]">
               <a
                 href={STORE_INFO.contact.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2.5 hover:text-white transition-colors"
               >
-                <MessageCircle className="w-4 h-4 text-[#D4B584]" />
+                <MessageCircle className="w-4 h-4 text-[#D8BC8A]" />
                 <span dir="ltr">{STORE_INFO.contact.phone}</span>
               </a>
               <a
                 href={`tel:${STORE_INFO.contact.phone}`}
                 className="flex items-center gap-2.5 hover:text-white transition-colors"
               >
-                <Phone className="w-4 h-4 text-[#D4B584]" />
+                <Phone className="w-4 h-4 text-[#D8BC8A]" />
                 <span dir="ltr">{STORE_INFO.contact.phoneDisplay}</span>
               </a>
               <a
                 href={`mailto:${STORE_INFO.contact.email}`}
                 className="flex items-center gap-2.5 hover:text-white transition-colors"
               >
-                <Mail className="w-4 h-4 text-[#D4B584]" />
+                <Mail className="w-4 h-4 text-[#D8BC8A]" />
                 <span>{STORE_INFO.contact.email}</span>
               </a>
             </div>
@@ -177,7 +177,7 @@ export const Footer: React.FC = () => {
               href={STORE_INFO.sallaUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-3 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#B8925A] text-[#141312] text-xs font-bold hover:bg-[#D4B584] transition-colors"
+              className="mt-3 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#B08D57] text-white text-xs font-bold hover:bg-[#C9A770] transition-colors"
             >
               <span>الانتقال لمتجر سلة الرسمي</span>
               <ExternalLink className="w-3.5 h-3.5" />
@@ -185,18 +185,18 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        {/* Clear Demo Disclaimer */}
-        <div className="mt-10 p-4 rounded-2xl bg-white/[0.04] border border-[#B8925A]/25 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[#C7BFB5]">
+        {/* Clear Preview Disclaimer */}
+        <div className="mt-10 p-4 rounded-2xl bg-white/[0.05] border border-[#D8BC8A]/20 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[#D8CDBE]">
           <div className="flex items-start gap-2.5">
-            <ShieldCheck className="w-4 h-4 text-[#D4B584] shrink-0 mt-0.5" />
+            <ShieldCheck className="w-4 h-4 text-[#D8BC8A] shrink-0 mt-0.5" />
             <p className="leading-6">
-              <strong className="text-white">تنويه هام:</strong> هذه نسخة تصميم وتجربة تصفح تجريبية فقط لمتجر{' '}
-              <strong className="text-[#D4B584]">Ruba boutique</strong>، ولا تُعد قناة بيع رسمية ولا تجمع أي بيانات دفع أو طلبات. تتم جميع عمليات الشراء الفعلية مباشرةً عبر المتجر الرسمي في سلة.
+              <strong className="text-white">تنويه:</strong> هذه معاينة مقترحة للهوية البصرية لمتجر{' '}
+              <strong className="text-[#D8BC8A]">Ruba Boutique</strong> ولا تجمع أي بيانات دفع أو طلبات. تتم جميع عمليات الشراء الفعلية عبر المتجر الرسمي في سلة.
             </p>
           </div>
         </div>
 
-        <div className="mt-6 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#8E857B]">
+        <div className="mt-6 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#A89A8D]">
           <span>© 2026 {STORE_INFO.fullTitle} — جميع حقوق الصور والمنتجات محفوظة لأصحابها.</span>
           <span>السوق المستهدف: {STORE_INFO.market}</span>
         </div>

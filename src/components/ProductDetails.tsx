@@ -12,9 +12,10 @@ import {
   Share2,
 } from 'lucide-react';
 import type { Product } from '../types/store';
-import { STORE_INFO, formatPrice, getRelatedProducts } from '../data/store';
+import { STORE_INFO, getRelatedProducts } from '../data/store';
 import { useStore } from '../context/StoreContext';
 import { ProductGrid } from './ProductGrid';
+import { PriceDisplay } from './SarSymbol';
 
 interface ProductDetailsProps {
   product: Product;
@@ -169,18 +170,22 @@ export const ProductDetails: React.FC<ProductDetailsProps> = ({ product }) => {
             </h1>
 
             {/* Price Block */}
-            <div className="p-4 sm:p-5 rounded-2xl bg-white border border-[#EAE2D6] flex flex-wrap items-baseline justify-between gap-3">
+            <div className="p-4 sm:p-5 rounded-2xl bg-white border border-[#E7DEC9] flex flex-wrap items-baseline justify-between gap-3">
               <div className="flex items-baseline gap-3 tabular-nums">
-                <span className="text-2xl sm:text-3xl font-extrabold text-[#141312]">
-                  {formatPrice(product.price)}
-                </span>
+                <PriceDisplay
+                  amount={product.price}
+                  className="text-2xl sm:text-3xl font-extrabold text-[#2A1F18]"
+                  symbolClassName="w-5 h-5 text-[#8C6A37]"
+                />
                 {product.regularPrice && product.regularPrice > product.price && (
-                  <span className="text-base line-through text-[#9A9086]">
-                    {formatPrice(product.regularPrice)}
-                  </span>
+                  <PriceDisplay
+                    amount={product.regularPrice}
+                    className="text-base line-through text-[#9A9086]"
+                    symbolClassName="w-3.5 h-3.5"
+                  />
                 )}
               </div>
-              <span className="text-xs text-[#6E655D]">السعر الأصلي من متجر سلة</span>
+              <span className="text-xs text-[#726356]">السعر الأصلي من متجر سلة</span>
             </div>
           </div>
 
