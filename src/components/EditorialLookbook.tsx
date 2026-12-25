@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowLeft } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
+import { ALL_PRODUCTS } from '../data/store';
 
 /**
  * Editorial Lookbook Showcase directly inspired by luxury Saudi perfume storefronts (LUMÉ / ABAQ):
@@ -8,6 +9,8 @@ import { useStore } from '../context/StoreContext';
  */
 export const EditorialLookbook: React.FC = () => {
   const { navigate } = useStore();
+  const sakuraBoxImg =
+    ALL_PRODUCTS.find((p) => p.id === '1654408982')?.images[0] || './images/editorial-perfumes.jpg';
 
   return (
     <section className="max-w-7xl mx-auto px-3 sm:px-6 py-8 sm:py-12 space-y-4 sm:space-y-5">
@@ -96,12 +99,12 @@ export const EditorialLookbook: React.FC = () => {
           className="group relative rounded-[1.75rem] overflow-hidden aspect-[4/3] bg-[#E8DEC9] border border-[#E2D6C3] shadow-sm hover:shadow-xl transition-all duration-500 text-right cursor-pointer"
         >
           <img
-            src="https://cdn.files.salla.network/homepage/64357463/629d85a8-1660-4812-9957-3ec7284a0283.webp"
+            src={sakuraBoxImg}
             alt="البكجات وبوكسات الإهداء"
             loading="lazy"
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#2A1F18]/78 via-[#2A1F18]/15 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#2A1F18]/78 via-[#2A1F18]/18 to-transparent" />
           <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#FBF8F3]/92 text-[#2A1F18] text-xs font-extrabold shadow-sm">
             وفّري حتى 38%
           </div>
