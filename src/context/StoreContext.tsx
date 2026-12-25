@@ -30,6 +30,8 @@ interface StoreContextValue {
   setMobileMenuOpen: (open: boolean) => void;
   quickViewProductId: string | null;
   setQuickViewProductId: (id: string | null) => void;
+  isAudioPlaying: boolean;
+  toggleAudio: () => void;
   toast: ToastMessage | null;
 }
 
@@ -130,7 +132,29 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   const [isSearchOpen, setSearchOpen] = useState(false);
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [quickViewProductId, setQuickViewProductId] = useState<string | null>(null);
+  const [isAudioPlaying, setIsAudioPlaying] = useState(false);
+  const audioRef = React.useRef<HTMLAudioElement | null>(null);
   const [toast, setToast] = useState<ToastMessage | null>(null);
+
+  const toggleAudio = () => {
+    const el = audioRef.current;
+    if (!el) return;
+    if (isAudioPlaying) {
+      el.pause();
+      setIsAudioPlaying(false);
+    } else {
+      el.volume = 0.55;
+      el.muted = false;
+      const playPromise = el.play();
+      if (playPromise) {
+        playPromise
+          .then(() => setIsAudioPlaying(true))
+          .catch(() => setIsAudioPlaying(false));
+      } else {
+        setIsAudioPlaying(true);
+      }
+    }
+  };
 
   useEffect(() => {
     const onHashChange = () => {
@@ -271,9 +295,18 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         setMobileMenuOpen,
         quickViewProductId,
         setQuickViewProductId,
+        isAudioPlaying,
+        toggleAudio,
         toast,
       }}
     >
+      <audio
+        ref={audioRef}
+        src="./audio/boutique-ambience.wav"
+        loop
+        playsInline
+        preload="auto"
+      />
       {children}
     </StoreContext.Provider>
   );

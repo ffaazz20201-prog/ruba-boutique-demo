@@ -8,6 +8,8 @@ import {
   ChevronDown,
   MessageCircle,
   ExternalLink,
+  Volume2,
+  VolumeX,
 } from 'lucide-react';
 import { BRAND_CATEGORIES, MAIN_CATEGORIES, STORE_INFO } from '../data/store';
 import { useStore } from '../context/StoreContext';
@@ -23,6 +25,8 @@ export const Header: React.FC = () => {
     setSearchOpen,
     isMobileMenuOpen,
     setMobileMenuOpen,
+    isAudioPlaying,
+    toggleAudio,
   } = useStore();
 
   const [openDropdown, setOpenDropdown] = useState<'categories' | 'brands' | null>(null);
@@ -194,6 +198,25 @@ export const Header: React.FC = () => {
 
         {/* Left: Refined Minimal Action Icons */}
         <div className="flex items-center gap-1 sm:gap-2">
+          <button
+            id="header-audio-btn"
+            type="button"
+            onClick={toggleAudio}
+            className={`p-2 sm:p-2.5 rounded-full border transition-all cursor-pointer ${
+              isAudioPlaying
+                ? 'bg-[#3B2E26] text-[#D8BC8A] border-[#3B2E26]'
+                : 'bg-white/80 text-[#5C4E42] border-[#E6DCCB] hover:border-[#B08D57]'
+            }`}
+            aria-label={isAudioPlaying ? 'إيقاف موسيقى البوتيك' : 'تشغيل موسيقى البوتيك'}
+            title={isAudioPlaying ? 'إيقاف صوت البوتيك' : 'تشغيل صوت البوتيك'}
+          >
+            {isAudioPlaying ? (
+              <Volume2 className="w-4 h-4 stroke-[1.8]" />
+            ) : (
+              <VolumeX className="w-4 h-4 stroke-[1.75]" />
+            )}
+          </button>
+
           <button
             id="header-search-btn"
             type="button"

@@ -6,6 +6,8 @@ import {
   Pause,
   Play,
   Sparkles,
+  Volume2,
+  VolumeX,
   Eye,
 } from 'lucide-react';
 import { ALL_PRODUCTS, STATS, STORE_INFO } from '../data/store';
@@ -29,33 +31,33 @@ interface HeroSlide {
 
 const SLIDES: HeroSlide[] = [
   {
-    id: 'boutique',
-    eyebrowEn: 'RUBA ATELIER • LUXURY PERFUMES & CARE',
+    id: 'cinema',
+    eyebrowEn: 'RUBA BOUTIQUE • العرض الحي للبوتيك',
     title: 'فخامة العطر وصفاء العناية',
     accentTitle: 'في بوتيك ربى',
     subtitle:
-      'دار مختارة تضم أرقى البراندات في العطور الفاخرة، طقوس العناية الطبيعية بالشعر والجسم، وبوكسات الإهداء المميزة.',
+      'تشكيلة أصلية مختارة من عطور جيلان، لونيسا، حنا لها، وسولڤي — شحن خلال 24 ساعة بالرياض وتوصيل مجاني فوق 200 ريال.',
     ctaLabel: `استكشفي المجموعة (${STATS.totalExtracted})`,
     ctaAction: 'products',
-    mediaType: 'image',
-    image: './images/atelier-hero.jpg',
-    spotlightProductId: '1654408982',
-    tabLabel: 'البوتيك',
-  },
-  {
-    id: 'cinema',
-    eyebrowEn: 'LIVE BOUTIQUE FILM • العرض الحي',
-    title: 'تفاصيل تروي قصة أناقتك',
-    accentTitle: 'بلمسة راقية تدوم',
-    subtitle:
-      'تشكيلة أصلية من عطور جيلان، لونيسا، حنا لها، وسولڤي — شحن خلال 24 ساعة بالرياض وتوصيل مجاني فوق 200 ريال.',
-    ctaLabel: 'عروض الشهر والبكجات',
-    ctaAction: 'offers',
     mediaType: 'video',
     image: './images/atelier-hero.jpg',
-    videoUrl: 'https://selia-tech.github.io/videos/video-2026-02-21T21-44-48-408Z-04f2nh.MP4',
+    videoUrl: './video/boutique-model.mp4',
+    spotlightProductId: '1654408982',
+    tabLabel: 'فيديو البوتيك',
+  },
+  {
+    id: 'boutique',
+    eyebrowEn: 'RUBA ATELIER • دار العطور والعناية',
+    title: 'عالمٌ من الفخامة الهادئة',
+    accentTitle: 'بلمسة راقية تدوم',
+    subtitle:
+      'دار مختارة تضم أرقى البراندات في العطور الفاخرة، طقوس العناية الطبيعية بالشعر والجسم، وبوكسات الإهداء المميزة.',
+    ctaLabel: 'عروض الشهر والبكجات',
+    ctaAction: 'offers',
+    mediaType: 'image',
+    image: './images/atelier-hero.jpg',
     spotlightProductId: '412882',
-    tabLabel: 'العرض الحي',
+    tabLabel: 'البوتيك',
   },
   {
     id: 'perfumes',
@@ -88,7 +90,7 @@ const SLIDES: HeroSlide[] = [
 ];
 
 export const HeroSection: React.FC = () => {
-  const { navigate, setQuickViewProductId } = useStore();
+  const { navigate, setQuickViewProductId, isAudioPlaying, toggleAudio } = useStore();
   const [activeIdx, setActiveIdx] = useState(0);
   const [paused, setPaused] = useState(false);
   const [videoFailed, setVideoFailed] = useState(false);
@@ -97,7 +99,7 @@ export const HeroSection: React.FC = () => {
     if (paused) return;
     const timer = window.setInterval(() => {
       setActiveIdx((prev) => (prev + 1) % SLIDES.length);
-    }, 7000);
+    }, 8000);
     return () => window.clearInterval(timer);
   }, [paused, activeIdx]);
 
@@ -123,8 +125,8 @@ export const HeroSection: React.FC = () => {
 
   return (
     <section className="max-w-7xl mx-auto px-3 sm:px-6 pt-4 sm:pt-6">
-      <div className="relative overflow-hidden rounded-[1.75rem] sm:rounded-[2.25rem] bg-[#2A1F18] text-[#FBF8F3] min-h-[500px] sm:min-h-[590px] lg:min-h-[630px] flex flex-col justify-between shadow-xl shadow-[#2A1F18]/12 border border-[#DFD4C4]">
-        {/* Full-Bleed Sunlit Animated Media Layer */}
+      <div className="relative overflow-hidden rounded-[1.75rem] sm:rounded-[2.25rem] bg-[#2A1F18] text-[#FBF8F3] min-h-[520px] sm:min-h-[600px] lg:min-h-[640px] flex flex-col justify-between shadow-xl shadow-[#2A1F18]/12 border border-[#DFD4C4]">
+        {/* Full-Bleed Animated Media Layer (Original Model Video FIRST!) */}
         <div className="absolute inset-0">
           {SLIDES.map((slide, idx) => {
             const isActive = idx === activeIdx;
@@ -145,7 +147,7 @@ export const HeroSection: React.FC = () => {
                     playsInline
                     preload="auto"
                     onError={() => setVideoFailed(true)}
-                    className="w-full h-full object-cover scale-[1.03]"
+                    className="w-full h-full object-cover object-center"
                   />
                 ) : (
                   <img
@@ -159,9 +161,9 @@ export const HeroSection: React.FC = () => {
             );
           })}
 
-          {/* Warm Espresso Gradient Veil — preserves sunlit architectural glow on the left while keeping RTL typography razor-clear */}
-          <div className="absolute inset-0 z-20 bg-gradient-to-l from-[#2A1F18]/88 via-[#2A1F18]/58 to-[#2A1F18]/20" />
-          <div className="absolute inset-0 z-20 bg-gradient-to-t from-[#2A1F18]/85 via-transparent to-[#2A1F18]/25" />
+          {/* Lighter Warm Espresso Readability Gradient so the model video stays bright & clear */}
+          <div className="absolute inset-0 z-20 bg-gradient-to-l from-[#2A1F18]/80 via-[#2A1F18]/45 to-[#2A1F18]/12" />
+          <div className="absolute inset-0 z-20 bg-gradient-to-t from-[#2A1F18]/80 via-transparent to-[#2A1F18]/20" />
         </div>
 
         {/* Main Editorial Content */}
@@ -169,25 +171,25 @@ export const HeroSection: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-end w-full">
             {/* Primary RTL Copy */}
             <div key={current.id} className="lg:col-span-7 space-y-4 sm:space-y-5 animate-fade-up">
-              <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#FBF8F3]/12 backdrop-blur-md border border-[#D8BC8A]/40">
+              <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#FBF8F3]/14 backdrop-blur-md border border-[#D8BC8A]/45">
                 <img
                   src={STORE_INFO.logo}
                   alt={STORE_INFO.fullTitle}
                   className="w-5 h-5 rounded-full object-cover border border-[#D8BC8A]/60"
                 />
-                <span className="font-en-serif text-[11px] sm:text-xs font-semibold tracking-[0.22em] uppercase text-[#F2DEC0]">
+                <span className="font-en-serif text-[11px] sm:text-xs font-semibold tracking-[0.2em] uppercase text-[#F2DEC0]">
                   {current.eyebrowEn}
                 </span>
               </div>
 
-              <h1 className="text-3xl sm:text-5xl lg:text-[52px] font-extrabold leading-[1.2] text-white">
+              <h1 className="text-3xl sm:text-5xl lg:text-[52px] font-extrabold leading-[1.2] text-white drop-shadow-xs">
                 {current.title}
                 <span className="block font-serif-ar font-normal text-[#E7CCA0] mt-1 text-3xl sm:text-5xl lg:text-[54px]">
                   {current.accentTitle}
                 </span>
               </h1>
 
-              <p className="text-sm sm:text-base leading-8 text-[#F2EAE0]/95 max-w-lg font-light">
+              <p className="text-sm sm:text-base leading-8 text-[#F5EFE7] max-w-lg font-light">
                 {current.subtitle}
               </p>
 
@@ -285,10 +287,10 @@ export const HeroSection: React.FC = () => {
           </div>
         </div>
 
-        {/* Bottom Chapter Progress Bar + Controls */}
+        {/* Bottom Chapter Progress Bar + Luxury Ambient Audio Toggle */}
         <div className="relative z-30 px-5 sm:px-10 lg:px-14 pb-5 pt-2">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-white/15 pt-4">
-            <div className="grid grid-cols-4 gap-2.5 sm:gap-4 flex-1 max-w-2xl">
+            <div className="grid grid-cols-4 gap-2 sm:gap-4 flex-1 max-w-2xl">
               {SLIDES.map((s, idx) => {
                 const active = idx === activeIdx;
                 return (
@@ -322,10 +324,40 @@ export const HeroSection: React.FC = () => {
             </div>
 
             <div className="flex items-center gap-2 self-end sm:self-auto">
+              {/* Boutique Ambient Audio Button */}
+              <button
+                id="hero-audio-toggle"
+                type="button"
+                onClick={toggleAudio}
+                className={`inline-flex items-center gap-2 px-3.5 h-9 rounded-full border text-xs font-bold transition-all cursor-pointer ${
+                  isAudioPlaying
+                    ? 'bg-[#D8BC8A] text-[#2A1F18] border-[#D8BC8A] shadow-md'
+                    : 'bg-white/15 hover:bg-white/25 border-white/25 text-white'
+                }`}
+                aria-label={isAudioPlaying ? 'إيقاف صوت البوتيك' : 'تشغيل صوت البوتيك'}
+              >
+                {isAudioPlaying ? (
+                  <>
+                    <span className="inline-flex items-end gap-[2px] h-3" aria-hidden="true">
+                      <span className="w-[2.5px] h-3 bg-[#2A1F18] rounded-full eq-bar-1" />
+                      <span className="w-[2.5px] h-3 bg-[#2A1F18] rounded-full eq-bar-2" />
+                      <span className="w-[2.5px] h-3 bg-[#2A1F18] rounded-full eq-bar-3" />
+                    </span>
+                    <Volume2 className="w-3.5 h-3.5" />
+                    <span>صوت البوتيك</span>
+                  </>
+                ) : (
+                  <>
+                    <VolumeX className="w-3.5 h-3.5" />
+                    <span>تشغيل الصوت</span>
+                  </>
+                )}
+              </button>
+
               <button
                 type="button"
                 onClick={() => setPaused((p) => !p)}
-                className="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 border border-white/20 flex items-center justify-center text-white transition-colors cursor-pointer"
+                className="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 border border-white/20 flex items-center justify-center text-white transition-colors cursor-pointer"
                 aria-label={paused ? 'استئناف العرض' : 'إيقاف العرض مؤقتاً'}
               >
                 {paused ? <Play className="w-3.5 h-3.5" /> : <Pause className="w-3.5 h-3.5" />}
@@ -333,7 +365,7 @@ export const HeroSection: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setActiveIdx((p) => (p - 1 + SLIDES.length) % SLIDES.length)}
-                className="w-8 h-8 rounded-full bg-white/15 hover:bg-[#FBF8F3] hover:text-[#2A1F18] border border-white/20 flex items-center justify-center text-white transition-colors cursor-pointer"
+                className="w-9 h-9 rounded-full bg-white/15 hover:bg-[#FBF8F3] hover:text-[#2A1F18] border border-white/20 flex items-center justify-center text-white transition-colors cursor-pointer"
                 aria-label="الشريحة السابقة"
               >
                 <ChevronRight className="w-4 h-4" />
@@ -341,7 +373,7 @@ export const HeroSection: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setActiveIdx((p) => (p + 1) % SLIDES.length)}
-                className="w-8 h-8 rounded-full bg-white/15 hover:bg-[#FBF8F3] hover:text-[#2A1F18] border border-white/20 flex items-center justify-center text-white transition-colors cursor-pointer"
+                className="w-9 h-9 rounded-full bg-white/15 hover:bg-[#FBF8F3] hover:text-[#2A1F18] border border-white/20 flex items-center justify-center text-white transition-colors cursor-pointer"
                 aria-label="الشريحة التالية"
               >
                 <ChevronLeft className="w-4 h-4" />
