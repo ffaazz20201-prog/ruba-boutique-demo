@@ -95,6 +95,7 @@ export const HeroSection: React.FC = () => {
   const [paused, setPaused] = useState(false);
   const [muted, setMuted] = useState(true);
   const [videoFailed, setVideoFailed] = useState(false);
+  const videoRef = React.useRef<HTMLVideoElement | null>(null);
 
   useEffect(() => {
     if (paused) return;
@@ -103,6 +104,30 @@ export const HeroSection: React.FC = () => {
     }, 7000);
     return () => window.clearInterval(timer);
   }, [paused, activeIdx]);
+
+  // Keep video muted whenever user leaves the video slide
+  useEffect(() => {
+    if (SLIDES[activeIdx].mediaType !== 'video' && videoRef.current) {
+      videoRef.current.muted = true;
+      setMuted(true);
+    }
+  }, [activeIdx]);
+
+  const toggleMute = () => {
+    const nextMuted = !muted;
+    setMuted(nextMuted);
+    const v = videoRef.current;
+    if (v) {
+      v.muted = nextMuted;
+      v.volume = 1;
+      if (!nextMuted) {
+        setPaused(true);
+        v.play().catch(() => {
+          // fallback if browser blocks unmuted playback
+        });
+      }
+    }
+  };
 
   const current = SLIDES[activeIdx];
   const spotlightProduct =
@@ -140,12 +165,14 @@ export const HeroSection: React.FC = () => {
               >
                 {slide.mediaType === 'video' && slide.videoUrl && !videoFailed ? (
                   <video
+                    ref={videoRef}
                     src={slide.videoUrl}
                     poster={slide.image}
                     autoPlay
                     loop
                     muted={muted}
                     playsInline
+                    preload="auto"
                     onError={() => setVideoFailed(true)}
                     className="w-full h-full object-cover scale-[1.03]"
                   />
@@ -327,8 +354,12 @@ export const HeroSection: React.FC = () => {
               {current.mediaType === 'video' && !videoFailed && (
                 <button
                   type="button"
-                  onClick={() => setMuted((m) => !m)}
-                  className="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 border border-white/20 flex items-center justify-center text-white transition-colors cursor-pointer"
+                  onClick={toggleMute}
+                  className={`w-8 h-8 rounded-full border flex items-center justify-center transition-colors cursor-pointer ${
+                    !muted
+                      ? 'bg-[#D8BC8A] text-[#2A1F18] border-[#D8BC8A]'
+                      : 'bg-white/15 hover:bg-white/25 border-white/20 text-white'
+                  }`}
                   aria-label={muted ? 'تشغيل الصوت' : 'كتم الصوت'}
                 >
                   {muted ? <VolumeX className="w-3.5 h-3.5" /> : <Volume2 className="w-3.5 h-3.5" />}
