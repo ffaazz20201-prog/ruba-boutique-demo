@@ -16,7 +16,7 @@ export const AnnouncementBar: React.FC = () => {
         </div>
         <div className="flex items-center gap-2 text-[11px] sm:text-xs text-[#D4B584]">
           <Sparkles className="w-3 h-3 shrink-0" />
-          <span>نسخة عرض تجريبية</span>
+          <span>معاينة الهوية الجديدة</span>
           <a
             href={STORE_INFO.sallaUrl}
             target="_blank"
