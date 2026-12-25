@@ -6,8 +6,6 @@ import {
   Pause,
   Play,
   Sparkles,
-  Volume2,
-  VolumeX,
   Eye,
 } from 'lucide-react';
 import { ALL_PRODUCTS, STATS, STORE_INFO } from '../data/store';
@@ -93,9 +91,7 @@ export const HeroSection: React.FC = () => {
   const { navigate, setQuickViewProductId } = useStore();
   const [activeIdx, setActiveIdx] = useState(0);
   const [paused, setPaused] = useState(false);
-  const [muted, setMuted] = useState(true);
   const [videoFailed, setVideoFailed] = useState(false);
-  const videoRef = React.useRef<HTMLVideoElement | null>(null);
 
   useEffect(() => {
     if (paused) return;
@@ -104,30 +100,6 @@ export const HeroSection: React.FC = () => {
     }, 7000);
     return () => window.clearInterval(timer);
   }, [paused, activeIdx]);
-
-  // Keep video muted whenever user leaves the video slide
-  useEffect(() => {
-    if (SLIDES[activeIdx].mediaType !== 'video' && videoRef.current) {
-      videoRef.current.muted = true;
-      setMuted(true);
-    }
-  }, [activeIdx]);
-
-  const toggleMute = () => {
-    const nextMuted = !muted;
-    setMuted(nextMuted);
-    const v = videoRef.current;
-    if (v) {
-      v.muted = nextMuted;
-      v.volume = 1;
-      if (!nextMuted) {
-        setPaused(true);
-        v.play().catch(() => {
-          // fallback if browser blocks unmuted playback
-        });
-      }
-    }
-  };
 
   const current = SLIDES[activeIdx];
   const spotlightProduct =
@@ -165,12 +137,11 @@ export const HeroSection: React.FC = () => {
               >
                 {slide.mediaType === 'video' && slide.videoUrl && !videoFailed ? (
                   <video
-                    ref={videoRef}
                     src={slide.videoUrl}
                     poster={slide.image}
                     autoPlay
                     loop
-                    muted={muted}
+                    muted
                     playsInline
                     preload="auto"
                     onError={() => setVideoFailed(true)}
@@ -351,20 +322,6 @@ export const HeroSection: React.FC = () => {
             </div>
 
             <div className="flex items-center gap-2 self-end sm:self-auto">
-              {current.mediaType === 'video' && !videoFailed && (
-                <button
-                  type="button"
-                  onClick={toggleMute}
-                  className={`w-8 h-8 rounded-full border flex items-center justify-center transition-colors cursor-pointer ${
-                    !muted
-                      ? 'bg-[#D8BC8A] text-[#2A1F18] border-[#D8BC8A]'
-                      : 'bg-white/15 hover:bg-white/25 border-white/20 text-white'
-                  }`}
-                  aria-label={muted ? 'تشغيل الصوت' : 'كتم الصوت'}
-                >
-                  {muted ? <VolumeX className="w-3.5 h-3.5" /> : <Volume2 className="w-3.5 h-3.5" />}
-                </button>
-              )}
               <button
                 type="button"
                 onClick={() => setPaused((p) => !p)}
