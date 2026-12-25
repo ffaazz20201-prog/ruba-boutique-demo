@@ -7,6 +7,9 @@ import {
   Gift,
   Percent,
   ExternalLink,
+  ShieldCheck,
+  Truck,
+  Award,
 } from 'lucide-react';
 import {
   BRAND_CATEGORIES,
@@ -19,7 +22,9 @@ import {
 } from '../data/store';
 import { useStore } from '../context/StoreContext';
 import { HeroSection } from '../components/HeroSection';
+import { LuxuryMarquee } from '../components/LuxuryMarquee';
 import { CategorySection } from '../components/CategorySection';
+import { ScentFinder } from '../components/ScentFinder';
 import { ProductGrid } from '../components/ProductGrid';
 
 export const HomePage: React.FC = () => {
@@ -35,10 +40,52 @@ export const HomePage: React.FC = () => {
 
   return (
     <div>
-      {/* 1. Editorial Luxury Hero */}
+      {/* 1. Full-Bleed Cinematic Animated Hero (Boutique Flagship + Live Store Video + Editorial Slides) */}
       <HeroSection />
 
-      {/* 2. Shop by Category */}
+      {/* 2. Continuous Luxury Motion Marquee */}
+      <LuxuryMarquee />
+
+      {/* 3. Luxury Value Guarantees Strip */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-10">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5 sm:gap-5">
+          {[
+            {
+              icon: Truck,
+              title: 'توصيل فاخر وسريع',
+              sub: 'خلال 24 ساعة في الرياض • ومجاني فوق 200 ر.س',
+            },
+            {
+              icon: Award,
+              title: 'براندات مختارة بعناية',
+              sub: 'عطور جيلان، لونيسا، حنا لها، وسولڤي الأصلية',
+            },
+            {
+              icon: ShieldCheck,
+              title: 'ثقة وسياسة واضحة',
+              sub: 'روابط شراء رسمية مباشرة لمتجر سلة وتواصل فوري',
+            },
+          ].map((item) => {
+            const Icon = item.icon;
+            return (
+              <div
+                key={item.title}
+                className="flex items-center gap-4 p-4 sm:p-5 rounded-2xl bg-white border border-[#EAE2D6] shadow-xs"
+              >
+                <div className="w-11 h-11 rounded-2xl bg-[#11100F] text-[#DFC291] flex items-center justify-center shrink-0 border border-[#C5A065]/40">
+                  <Icon className="w-5 h-5" />
+                </div>
+                <div>
+                  <div className="text-sm font-extrabold text-[#11100F]">{item.title}</div>
+                  <div className="text-xs text-[#6E655D] mt-0.5">{item.sub}</div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* 4. Shop by Category */}
       <CategorySection
         title="تسوقي حسب الفئة"
         subtitle="أقسام منظمة بعناية للوصول السريع للعطور، العناية بالشعر والجسم، وبكجات التوفير"
@@ -47,25 +94,66 @@ export const HomePage: React.FC = () => {
         showAllLink
       />
 
-      {/* 3. Best Offers Showcase */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+      {/* 5. Interactive Guided Scent & Care Finder */}
+      <ScentFinder />
+
+      {/* 6. Editorial Full-Width Perfume Campaign Banner */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-6">
+        <div className="group relative rounded-[2rem] overflow-hidden bg-[#11100F] min-h-[340px] sm:min-h-[400px] flex items-center border border-[#C5A065]/30 shadow-xl">
+          <img
+            src="./images/editorial-perfumes.jpg"
+            alt="عطور جيلان الفاخرة في بوتيك ربى"
+            loading="lazy"
+            className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+          />
+          <div className="absolute inset-0 bg-gradient-to-l from-[#11100F]/92 via-[#11100F]/65 to-transparent" />
+          <div className="relative z-10 p-7 sm:p-12 max-w-xl space-y-4">
+            <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-[0.16em] text-[#DFC291] uppercase">
+              <Sparkles className="w-3.5 h-3.5" />
+              <span>SIGNATURE FRAGRANCE HOUSE</span>
+            </div>
+            <h2 className="text-2xl sm:text-4xl font-extrabold text-white leading-tight">
+              عطور جيلان الفاخرة
+              <span className="block font-serif-ar font-normal text-[#DFC291] mt-1">
+                بصمة عطرية لا تُنسى
+              </span>
+            </h2>
+            <p className="text-sm text-[#DED6CC] leading-7">
+              من «قريسا» و«تيليا» إلى «أرونكا» و«عبق نجد» — عطور مختارة بعناية للجنسين بثبات فائق وحضور راقٍ.
+            </p>
+            <div className="pt-1">
+              <button
+                type="button"
+                onClick={() => navigate({ page: 'category', categoryId: 'c306891615' })}
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-l from-[#C5A065] to-[#DFC291] text-[#11100F] text-sm font-extrabold hover:brightness-110 transition-all cursor-pointer"
+              >
+                <span>اكتشفي مجموعة العطور</span>
+                <ArrowLeft className="w-4 h-4" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 7. Best Offers Showcase */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
         <div className="flex flex-wrap items-end justify-between gap-4 mb-7">
           <div>
-            <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-[0.12em] text-[#9A7440] uppercase mb-1">
+            <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-[0.12em] text-[#946F39] uppercase mb-1">
               <Percent className="w-3.5 h-3.5" />
-              <span>SPECIAL OFFERS</span>
+              <span>MONTHLY EXCLUSIVE OFFERS</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#141312]">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#11100F]">
               أفضل العروض وخصومات الشهر
             </h2>
             <p className="text-sm text-[#6E655D] mt-1">
-              عروض حقيقية بأسعارها المخفضة مباشرة من متجر Ruba boutique
+              تخفيضات حقيقية تصل إلى 38% بأسعارها المعلنة مباشرة في متجر Ruba boutique
             </p>
           </div>
           <button
             type="button"
             onClick={() => navigate({ page: 'offers' })}
-            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#141312] text-[#FAF7F2] text-xs sm:text-sm font-bold hover:bg-[#8F6D3B] transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#11100F] text-[#FAF7F2] text-xs sm:text-sm font-bold hover:bg-[#946F39] transition-colors cursor-pointer"
           >
             <span>عرض كل العروض والبكجات</span>
             <ArrowLeft className="w-4 h-4" />
@@ -75,26 +163,26 @@ export const HomePage: React.FC = () => {
         <ProductGrid products={offers} />
       </section>
 
-      {/* 4. Curated Brands (Dark Contrast Band) */}
-      <div className="bg-[#1A1816] text-white my-8 py-4">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
+      {/* 8. Curated Brands (Dark Obsidian Couture Band) */}
+      <div className="bg-[#151312] text-white my-8 py-4 border-y border-[#C5A065]/20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
           <div className="flex flex-wrap items-end justify-between gap-4 mb-8">
             <div>
-              <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-[0.14em] text-[#D4B584] uppercase mb-1">
+              <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-[0.14em] text-[#DFC291] uppercase mb-1">
                 <Sparkles className="w-3.5 h-3.5" />
-                <span>SIGNATURE BRANDS</span>
+                <span>CURATED LUXURY BRANDS</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
                 تصفحي من خلال العلامات التجارية
               </h2>
               <p className="text-sm text-[#BFB6AA] mt-1">
-                براندات مختارة بعناية وجودة عالية في العطور والعناية الطبيعية
+                أربع علامات مختارة بعناية وجودة عالية في العطور والعناية الطبيعية
               </p>
             </div>
             <button
               type="button"
               onClick={() => navigate({ page: 'brands' })}
-              className="inline-flex items-center gap-1.5 text-sm font-bold text-[#D4B584] hover:text-white transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-sm font-bold text-[#DFC291] hover:text-white transition-colors cursor-pointer"
             >
               <span>استعراض جميع الماركات</span>
               <ArrowLeft className="w-4 h-4" />
@@ -107,7 +195,7 @@ export const HomePage: React.FC = () => {
                 key={brand.id}
                 type="button"
                 onClick={() => navigate({ page: 'brands', brandId: brand.id })}
-                className="group relative rounded-3xl overflow-hidden bg-[#24211E] border border-white/10 hover:border-[#B8925A] transition-all duration-300 text-right cursor-pointer"
+                className="group relative rounded-3xl overflow-hidden bg-[#221F1D] border border-white/10 hover:border-[#C5A065] transition-all duration-300 text-right cursor-pointer"
               >
                 <div className="aspect-square overflow-hidden">
                   <img
@@ -116,15 +204,20 @@ export const HomePage: React.FC = () => {
                     loading="lazy"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#141312]/90 via-[#141312]/20 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#11100F]/92 via-[#11100F]/20 to-transparent" />
                 </div>
-                <div className="absolute bottom-0 inset-x-0 p-4 sm:p-5">
-                  <h3 className="text-base sm:text-lg font-extrabold text-white">
-                    {brand.displayName}
-                  </h3>
-                  <p className="text-xs text-[#D4B584] tabular-nums mt-0.5">
-                    {brand.productCount} منتج متاح
-                  </p>
+                <div className="absolute bottom-0 inset-x-0 p-4 sm:p-5 flex items-end justify-between gap-2">
+                  <div>
+                    <h3 className="text-base sm:text-lg font-extrabold text-white">
+                      {brand.displayName}
+                    </h3>
+                    <p className="text-xs text-[#DFC291] tabular-nums mt-0.5">
+                      {brand.productCount} منتج متاح
+                    </p>
+                  </div>
+                  <span className="w-8 h-8 rounded-full bg-white/12 text-white flex items-center justify-center group-hover:bg-[#C5A065] group-hover:text-[#11100F] transition-colors shrink-0">
+                    <ArrowLeft className="w-4 h-4" />
+                  </span>
                 </div>
               </button>
             ))}
@@ -132,89 +225,125 @@ export const HomePage: React.FC = () => {
         </div>
       </div>
 
-      {/* 5. Luxury Bundles & Gift Boxes */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
+      {/* 9. Editorial Botanical Rituals Split Story Banner */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 rounded-[2rem] overflow-hidden bg-white border border-[#E6DDD0] shadow-sm">
+          <div className="lg:col-span-6 relative min-h-[260px] sm:min-h-[340px] overflow-hidden">
+            <img
+              src="./images/editorial-rituals.jpg"
+              alt="طقوس العناية الطبيعية بالشعر والجسم"
+              loading="lazy"
+              className="w-full h-full object-cover hover:scale-105 transition-transform duration-1000"
+            />
+          </div>
+          <div className="lg:col-span-6 p-7 sm:p-10 lg:p-12 flex flex-col justify-center space-y-5 bg-gradient-to-bl from-[#FAF7F2] to-white">
+            <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-[0.14em] text-[#946F39] uppercase">
+              <Gift className="w-3.5 h-3.5" />
+              <span>BOTANICAL CARE & GIFT BOXES</span>
+            </div>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#11100F] leading-snug">
+              طقوس عناية طبيعية متكاملة وبوكسات إهداء فاخرة
+            </h2>
+            <p className="text-sm leading-8 text-[#595048]">
+              اجمعي بين فوائد الحناء والسدر بالزيوت الطبيعية ومجموعات «ساكورا» و«روز فانيلا» و«تيليا» في روتين يومي ناعم يمنحك إشراقة وترطيباً يدوم، مع توفير يصل إلى 100 ريال على البوكسات.
+            </p>
+            <div className="flex flex-wrap gap-3 pt-1">
+              <button
+                type="button"
+                onClick={() => navigate({ page: 'category', categoryId: 'c123519033' })}
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#11100F] text-[#FAF7F2] text-sm font-bold hover:bg-[#946F39] transition-colors cursor-pointer"
+              >
+                <span>تصفحي البكجات والبوكسات</span>
+                <ArrowLeft className="w-4 h-4" />
+              </button>
+              <button
+                type="button"
+                onClick={() => navigate({ page: 'category', categoryId: 'c1096201511' })}
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-[#DFD5C6] text-[#11100F] text-sm font-bold hover:border-[#C5A065] transition-colors cursor-pointer"
+              >
+                <span>العناية بالشعر والجسم</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 10. Luxury Bundles & Gift Boxes Grid */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-10">
         <div className="flex flex-wrap items-end justify-between gap-4 mb-7">
           <div>
-            <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-[0.12em] text-[#9A7440] uppercase mb-1">
+            <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-[0.12em] text-[#946F39] uppercase mb-1">
               <Gift className="w-3.5 h-3.5" />
               <span>GIFT BOXES & BUNDLES</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#141312]">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#11100F]">
               البكجات ومجموعات الإهداء
             </h2>
-            <p className="text-sm text-[#6E655D] mt-1">
-              روتين متكامل وبوكسات فاخرة للإهداء أو العناية اليومية بأسعار توفيرية
-            </p>
           </div>
           <button
             type="button"
             onClick={() => navigate({ page: 'category', categoryId: 'c123519033' })}
-            className="inline-flex items-center gap-1.5 text-sm font-bold text-[#8F6D3B] hover:text-[#141312] cursor-pointer"
+            className="inline-flex items-center gap-1.5 text-sm font-bold text-[#946F39] hover:text-[#11100F] cursor-pointer"
           >
             <span>جميع البكجات</span>
             <ArrowLeft className="w-4 h-4" />
           </button>
         </div>
-
         <ProductGrid products={bundles} />
       </section>
 
-      {/* 6. Perfumes Section */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+      {/* 11. Perfumes & Natural Care Grids */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-8">
         <div className="flex flex-wrap items-end justify-between gap-4 mb-7">
           <div>
-            <div className="text-xs font-bold tracking-[0.12em] text-[#9A7440] uppercase mb-1">
+            <div className="text-xs font-bold tracking-[0.12em] text-[#946F39] uppercase mb-1">
               FRAGRANCE COLLECTION
             </div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#141312]">
-              عطور جيلان والمعطرات المختارة
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#11100F]">
+              الأكثر تميزاً من عطور جيلان
             </h2>
           </div>
           <button
             type="button"
             onClick={() => navigate({ page: 'category', categoryId: 'c306891615' })}
-            className="inline-flex items-center gap-1.5 text-sm font-bold text-[#8F6D3B] hover:text-[#141312] cursor-pointer"
+            className="inline-flex items-center gap-1.5 text-sm font-bold text-[#946F39] hover:text-[#11100F] cursor-pointer"
           >
-            <span>تصفح كل العطور</span>
+            <span>تصفحي كل العطور</span>
             <ArrowLeft className="w-4 h-4" />
           </button>
         </div>
-
         <ProductGrid products={perfumes} />
       </section>
 
-      {/* 7. Natural Hair & Body Care Section */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-8">
         <div className="flex flex-wrap items-end justify-between gap-4 mb-7">
           <div>
-            <div className="text-xs font-bold tracking-[0.12em] text-[#9A7440] uppercase mb-1">
+            <div className="text-xs font-bold tracking-[0.12em] text-[#946F39] uppercase mb-1">
               NATURAL CARE RITUALS
             </div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#141312]">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#11100F]">
               العناية الطبيعية بالشعر والجسم
             </h2>
           </div>
           <button
             type="button"
             onClick={() => navigate({ page: 'category', categoryId: 'c1096201511' })}
-            className="inline-flex items-center gap-1.5 text-sm font-bold text-[#8F6D3B] hover:text-[#141312] cursor-pointer"
+            className="inline-flex items-center gap-1.5 text-sm font-bold text-[#946F39] hover:text-[#11100F] cursor-pointer"
           >
             <span>عرض قسم العناية</span>
             <ArrowLeft className="w-4 h-4" />
           </button>
         </div>
-
         <ProductGrid products={hairAndBody} />
       </section>
 
-      {/* 8. Real FAQs Section */}
+      {/* 12. Real FAQs Section */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
         <div className="text-center space-y-2 mb-8">
-          <div className="text-xs font-bold tracking-[0.14em] text-[#9A7440] uppercase">
+          <div className="text-xs font-bold tracking-[0.14em] text-[#946F39] uppercase">
             FREQUENTLY ASKED QUESTIONS
           </div>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#141312]">الأسئلة الشائعة</h2>
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#11100F]">الأسئلة الشائعة</h2>
         </div>
 
         <div className="space-y-3">
@@ -228,11 +357,11 @@ export const HomePage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setOpenFaq(isOpen ? null : idx)}
-                  className="w-full px-5 py-4 flex items-center justify-between gap-4 text-right font-bold text-sm sm:text-base text-[#141312] hover:bg-[#FAF7F2]/60 transition-colors cursor-pointer"
+                  className="w-full px-5 py-4 flex items-center justify-between gap-4 text-right font-bold text-sm sm:text-base text-[#11100F] hover:bg-[#FAF7F2]/60 transition-colors cursor-pointer"
                 >
                   <span>{faq.question}</span>
                   <ChevronDown
-                    className={`w-5 h-5 text-[#9A7440] shrink-0 transition-transform ${
+                    className={`w-5 h-5 text-[#946F39] shrink-0 transition-transform ${
                       isOpen ? 'rotate-180' : ''
                     }`}
                   />
@@ -248,11 +377,11 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* 9. Concierge & WhatsApp CTA */}
+      {/* 13. Boutique Concierge & WhatsApp CTA */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-4">
-        <div className="rounded-3xl bg-gradient-to-l from-[#141312] via-[#1F1C19] to-[#2B241D] text-white p-7 sm:p-10 border border-[#B8925A]/30 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+        <div className="rounded-[2rem] bg-gradient-to-l from-[#11100F] via-[#1E1B18] to-[#2B231B] text-white p-7 sm:p-10 border border-[#C5A065]/35 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-xl">
           <div className="space-y-2 max-w-2xl">
-            <div className="text-xs font-bold tracking-[0.14em] text-[#D4B584] uppercase">
+            <div className="text-xs font-bold tracking-[0.14em] text-[#DFC291] uppercase">
               BOUTIQUE CONCIERGE
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold">
@@ -267,7 +396,7 @@ export const HomePage: React.FC = () => {
               href={STORE_INFO.contact.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#25D366] text-[#141312] text-sm font-extrabold hover:bg-[#3CE078] transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#25D366] text-[#11100F] text-sm font-extrabold hover:bg-[#3CE078] transition-colors"
             >
               <MessageCircle className="w-4 h-4" />
               <span>تواصلي عبر واتساب</span>
@@ -279,7 +408,7 @@ export const HomePage: React.FC = () => {
               className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-white/10 border border-white/15 text-white text-sm font-bold hover:bg-white/15 transition-colors"
             >
               <span>زيارة المتجر الرسمي</span>
-              <ExternalLink className="w-4 h-4 text-[#D4B584]" />
+              <ExternalLink className="w-4 h-4 text-[#DFC291]" />
             </a>
           </div>
         </div>

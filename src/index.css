@@ -5,14 +5,15 @@
   --font-display: "Tajawal", "IBM Plex Sans Arabic", sans-serif;
   --font-serif: "Amiri", Georgia, serif;
 
-  --color-obsidian: #141312;
-  --color-charcoal: #1E1C1A;
+  --color-obsidian: #11100F;
+  --color-charcoal: #1D1B19;
   --color-cream: #FAF7F2;
   --color-sand: #F2ECE2;
-  --color-gold: #B8925A;
-  --color-gold-light: #D4B584;
-  --color-gold-dark: #8F6D3B;
+  --color-gold: #C5A065;
+  --color-gold-light: #DFC291;
+  --color-gold-dark: #946F39;
   --color-blush: #EADCE3;
+  --color-blush-deep: #C9A9B8;
   --color-ink: #1F1B18;
   --color-taupe: #6E655D;
 }
@@ -45,7 +46,7 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* Subtle luxury scrollbar */
+/* Luxury Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
@@ -58,14 +59,28 @@
   border-radius: 999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #B8925A;
+  background: #C5A065;
 }
 
-/* Smooth fade-in animation */
+/* Cinematic Ken Burns Hero Zoom */
+@keyframes kenBurns {
+  0% {
+    transform: scale(1.0) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.11) translate3d(-1.5%, -1%, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurns 14s ease-out forwards;
+}
+
+/* Smooth Fade-Up Entrance */
 @keyframes fadeUp {
   from {
     opacity: 0;
-    transform: translateY(10px);
+    transform: translateY(14px);
   }
   to {
     opacity: 1;
@@ -74,14 +89,73 @@
 }
 
 .animate-fade-up {
-  animation: fadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-/* Hide scrollbars on horizontal chip strips */
+/* Hero Slide Progress Bar */
+@keyframes progressFill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-progress-fill {
+  transform-origin: right center;
+  animation: progressFill 7s linear forwards;
+}
+
+/* Seamless Luxury Marquee (LTR track inside RTL container for consistent CSS transform) */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.marquee-wrap:hover .animate-marquee {
+  animation-play-state: paused;
+}
+
+/* Gentle Float for Luxury Spotlight Cards */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+/* Hide scrollbars on horizontal carousels & chip strips */
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ken-burns,
+  .animate-marquee,
+  .animate-float-slow,
+  .animate-fade-up,
+  .animate-progress-fill {
+    animation: none !important;
+  }
 }

@@ -9,13 +9,13 @@ interface ProductCardProps {
 }
 
 export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
-  const { navigate, addToCart, isWishlisted, toggleWishlist } = useStore();
+  const { navigate, addToCart, isWishlisted, toggleWishlist, setQuickViewProductId } = useStore();
   const liked = isWishlisted(product.id);
   const mainImg = product.images[0];
   const hoverImg = product.images[1];
 
   return (
-    <article className="group bg-white rounded-3xl border border-[#EAE2D6] hover:border-[#B8925A]/70 shadow-xs hover:shadow-xl hover:shadow-[#141312]/5 transition-all duration-300 flex flex-col overflow-hidden">
+    <article className="group bg-white rounded-3xl border border-[#EAE2D6] hover:border-[#C5A065]/80 shadow-xs hover:shadow-xl hover:shadow-[#11100F]/8 hover:-translate-y-0.5 transition-all duration-300 flex flex-col overflow-hidden">
       {/* Image Frame */}
       <div className="relative aspect-[4/4.2] bg-[#F7F3EC] overflow-hidden">
         <button
@@ -47,17 +47,17 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         {/* Badges (Top Right in RTL) */}
         <div className="absolute top-3 right-3 flex flex-col items-start gap-1.5 pointer-events-none">
           {!product.inStock && (
-            <span className="px-2.5 py-1 rounded-full bg-[#141312]/90 text-white text-[11px] font-bold">
+            <span className="px-2.5 py-1 rounded-full bg-[#11100F]/90 text-white text-[11px] font-bold">
               نفذت الكمية
             </span>
           )}
           {product.discountPercent && product.discountPercent > 0 && (
-            <span className="px-2.5 py-1 rounded-full bg-[#B8925A] text-[#141312] text-[11px] font-extrabold tabular-nums shadow-sm">
+            <span className="px-2.5 py-1 rounded-full bg-[#C5A065] text-[#11100F] text-[11px] font-extrabold tabular-nums shadow-sm">
               خصم {product.discountPercent}%
             </span>
           )}
           {!product.discountPercent && product.isOffer && (
-            <span className="px-2.5 py-1 rounded-full bg-[#141312] text-[#D4B584] text-[11px] font-bold">
+            <span className="px-2.5 py-1 rounded-full bg-[#11100F] text-[#DFC291] text-[11px] font-bold">
               عرض الشهر
             </span>
           )}
@@ -74,12 +74,22 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
           onClick={() => toggleWishlist(product.id)}
           className={`absolute top-3 left-3 w-9 h-9 rounded-full flex items-center justify-center backdrop-blur-md transition-all cursor-pointer ${
             liked
-              ? 'bg-[#141312] text-[#D4B584]'
-              : 'bg-white/85 text-[#5C534B] hover:bg-[#141312] hover:text-white'
+              ? 'bg-[#11100F] text-[#DFC291]'
+              : 'bg-white/85 text-[#5C534B] hover:bg-[#11100F] hover:text-white'
           }`}
           aria-label={liked ? 'إزالة من المفضلة' : 'إضافة للمفضلة'}
         >
           <Heart className={`w-4 h-4 ${liked ? 'fill-current' : ''}`} />
+        </button>
+
+        {/* Instant Quick View Pill on Hover (Desktop) */}
+        <button
+          type="button"
+          onClick={() => setQuickViewProductId(product.id)}
+          className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#11100F]/85 backdrop-blur-md text-[#FAF7F2] border border-[#C5A065]/40 text-[11px] font-bold absolute bottom-3 left-1/2 -translate-x-1/2 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 hover:bg-[#C5A065] hover:text-[#11100F] cursor-pointer whitespace-nowrap"
+        >
+          <Eye className="w-3.5 h-3.5" />
+          <span>معاينة سريعة</span>
         </button>
       </div>
 

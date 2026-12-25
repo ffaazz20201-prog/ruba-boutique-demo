@@ -28,6 +28,8 @@ interface StoreContextValue {
   setSearchOpen: (open: boolean) => void;
   isMobileMenuOpen: boolean;
   setMobileMenuOpen: (open: boolean) => void;
+  quickViewProductId: string | null;
+  setQuickViewProductId: (id: string | null) => void;
   toast: ToastMessage | null;
 }
 
@@ -127,6 +129,7 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   const [isWishlistOpen, setWishlistOpen] = useState(false);
   const [isSearchOpen, setSearchOpen] = useState(false);
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [quickViewProductId, setQuickViewProductId] = useState<string | null>(null);
   const [toast, setToast] = useState<ToastMessage | null>(null);
 
   useEffect(() => {
@@ -136,6 +139,7 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       setWishlistOpen(false);
       setSearchOpen(false);
       setMobileMenuOpen(false);
+      setQuickViewProductId(null);
       window.scrollTo({ top: 0, behavior: 'smooth' });
     };
     window.addEventListener('hashchange', onHashChange);
@@ -265,6 +269,8 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         setSearchOpen,
         isMobileMenuOpen,
         setMobileMenuOpen,
+        quickViewProductId,
+        setQuickViewProductId,
         toast,
       }}
     >
